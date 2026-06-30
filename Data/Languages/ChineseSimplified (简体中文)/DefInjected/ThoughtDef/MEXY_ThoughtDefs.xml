@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- Solringen Buff Thought -->
+    <MiliraExpandedXY_Solringen_Buff_Thought.stages.0.label>太阳之轮-宁静</MiliraExpandedXY_Solringen_Buff_Thought.stages.0.label>
+    <MiliraExpandedXY_Solringen_Buff_Thought.stages.0.description>我感受到我的内心无比的平和与安宁。</MiliraExpandedXY_Solringen_Buff_Thought.stages.0.description>
+
+    <!-- Vitality Restored Thought -->
+    <MEXY_VitalityRestored_Thought.stages.0.label>活力充盈</MEXY_VitalityRestored_Thought.stages.0.label>
+    <MEXY_VitalityRestored_Thought.stages.0.description>我的身体正处于前所未有的良好状态，我感到无尽的活力正从身体中涌现出来。</MEXY_VitalityRestored_Thought.stages.0.description>
+</LanguageData>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MEXY_DroneTacticEditor_CraftingAssist.label>辅助制造</MEXY_DroneTacticEditor_CraftingAssist.label>
+  <MEXY_DroneTacticEditor_CraftingAssist.description>仅在主人站在工作台前执行制造配方时，协助推进当前制造工作。</MEXY_DroneTacticEditor_CraftingAssist.description>
+</LanguageData>

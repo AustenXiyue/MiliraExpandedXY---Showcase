@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <MEXY_DeepVeinExtractor_StatusRunning>Status: Running</MEXY_DeepVeinExtractor_StatusRunning>
+  <MEXY_DeepVeinExtractor_StatusStopped>Status: Stopped</MEXY_DeepVeinExtractor_StatusStopped>
+  <MEXY_DeepVeinExtractor_StatusReserveLow>Status: Deep vein reserve low</MEXY_DeepVeinExtractor_StatusReserveLow>
+  <MEXY_DeepVeinExtractor_TargetOre>Target ore: {0}</MEXY_DeepVeinExtractor_TargetOre>
+  <MEXY_DeepVeinExtractor_PortionsPerDay>Output cycles: {0}/day</MEXY_DeepVeinExtractor_PortionsPerDay>
+  <MEXY_DeepVeinExtractor_Progress>Current cycle progress: {0}%</MEXY_DeepVeinExtractor_Progress>
+  <MEXY_DeepVeinExtractor_ReserveInspect>Map deep vein reserve: {0}/{1}</MEXY_DeepVeinExtractor_ReserveInspect>
+  <MEXY_DeepVeinExtractor_SelectTarget>Select target ore: {0}</MEXY_DeepVeinExtractor_SelectTarget>
+  <MEXY_DeepVeinExtractor_SelectTargetDesc>Choose which deep-drill resource this extractor will produce.</MEXY_DeepVeinExtractor_SelectTargetDesc>
+  <MEXY_DeepVeinExtractor_NoValidTarget>No valid target ore configured.</MEXY_DeepVeinExtractor_NoValidTarget>
+  <MEXY_DeepVeinExtractor_GizmoTarget>Target {0}</MEXY_DeepVeinExtractor_GizmoTarget>
+  <MEXY_DeepVeinExtractor_GizmoCycles>Cycles {0}/day</MEXY_DeepVeinExtractor_GizmoCycles>
+  <MEXY_DeepVeinExtractor_GizmoProgress>Mining progress {0}</MEXY_DeepVeinExtractor_GizmoProgress>
+  <MEXY_DeepVeinExtractor_GizmoReserve>Deep vein reserve {0}/{1}</MEXY_DeepVeinExtractor_GizmoReserve>
+  <MEXY_DeepVeinExtractor_GizmoReserveMissing>No map reserve data.</MEXY_DeepVeinExtractor_GizmoReserveMissing>
+  <MEXY_DeepVeinExtractor_GizmoReserveTooltip>Reserve: {0}/{1}. Recovers {2}/day. Each output consumes {3}.</MEXY_DeepVeinExtractor_GizmoReserveTooltip>
+  <MEXY_AutoDeepVeinBreaker_StatusRunning>Status: Running</MEXY_AutoDeepVeinBreaker_StatusRunning>
+  <MEXY_AutoDeepVeinBreaker_StatusStopped>Status: Stopped</MEXY_AutoDeepVeinBreaker_StatusStopped>
+  <MEXY_AutoDeepVeinBreaker_StatusReserveLow>Status: Deep vein reserve low</MEXY_AutoDeepVeinBreaker_StatusReserveLow>
+  <MEXY_AutoDeepVeinBreaker_PortionsPerDay>Output cycles: {0}/day</MEXY_AutoDeepVeinBreaker_PortionsPerDay>
+  <MEXY_AutoDeepVeinBreaker_Progress>Current cycle progress: {0}%</MEXY_AutoDeepVeinBreaker_Progress>
+  <MEXY_AutoDeepVeinBreaker_ReserveInspect>Map deep vein reserve: {0}/{1}</MEXY_AutoDeepVeinBreaker_ReserveInspect>
+  <MEXY_AutoDeepVeinBreaker_GizmoCycles>Cycles {0}/day</MEXY_AutoDeepVeinBreaker_GizmoCycles>
+  <MEXY_AutoDeepVeinBreaker_GizmoProgress>Mining progress {0}</MEXY_AutoDeepVeinBreaker_GizmoProgress>
+  <MEXY_AutoDeepVeinBreaker_GizmoReserve>Deep vein reserve {0}/{1}</MEXY_AutoDeepVeinBreaker_GizmoReserve>
+  <MEXY_AutoDeepVeinBreaker_GizmoReserveMissing>No map reserve data.</MEXY_AutoDeepVeinBreaker_GizmoReserveMissing>
+  <MEXY_AutoDeepVeinBreaker_GizmoReserveTooltip>Reserve: {0}/{1}. Recovers {2}/day. Each output consumes {3}. The breaker runs only above {4} reserve.</MEXY_AutoDeepVeinBreaker_GizmoReserveTooltip>
+</LanguageData>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="BedWithQualityBase">
+        <defName>MiliraExpandedXY_SmartBed</defName>
+        <label>smart bed</label>
+        <description>An intelligent bed with embedded care systems. It is used like a normal bed, but provides the same medical support baseline as a hospital bed while dramatically improving rest speed.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Building/LE/SmartBed</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+            <drawSize>(2,2)</drawSize>
+            <damageData>
+                <rect>(0,0.05,1,1.95)</rect>
+            </damageData>
+        </graphicData>
+        <statBases>
+            <MaxHitPoints>220</MaxHitPoints>
+            <WorkToBuild>3600</WorkToBuild>
+            <Mass>40</Mass>
+            <Flammability>0.8</Flammability>
+            <BedRestEffectiveness>2.0</BedRestEffectiveness>
+            <Comfort>3</Comfort>
+            <ImmunityGainSpeedFactor>1.11</ImmunityGainSpeedFactor>
+            <MedicalTendQualityOffset>0.10</MedicalTendQualityOffset>
+            <SurgerySuccessChanceFactor>1.1</SurgerySuccessChanceFactor>
+        </statBases>
+        <comps>
+            <li Class="CompProperties_AffectedByFacilities">
+                <linkableFacilities>
+                    <li>VitalsMonitor</li>
+                    <li>EndTable</li>
+                    <li>Dresser</li>
+                    <li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator</li>
+                </linkableFacilities>
+            </li>
+        </comps>
+        <size>(1,2)</size>
+        <costList>
+            <Milira_SplendidSteel>120</Milira_SplendidSteel>
+            <Milira_FeatherThread>60</Milira_FeatherThread>
+            <Milira_SolarCrystal>4</Milira_SolarCrystal>
+        </costList>
+        <building>
+            <bed_showSleeperBody>False</bed_showSleeperBody>
+            <bed_healPerDay>10</bed_healPerDay>
+            <bed_defaultMedical>false</bed_defaultMedical>
+            <buildingSizeCategory>Small</buildingSizeCategory>
+            <paintable>true</paintable>
+        </building>
+        <fillPercent>0.4</fillPercent>
+        <pathCost>42</pathCost>
+        <leaveResourcesWhenKilled>True</leaveResourcesWhenKilled>
+        <staticSunShadowHeight>0.17</staticSunShadowHeight>
+        <designationHotKey>Misc2</designationHotKey>
+        <uiOrder>2015</uiOrder>
+        <researchPrerequisites>
+            <li>HospitalBed</li>
+            <li>MEXY_IntelligentPhysiologicalRegulation</li>
+        </researchPrerequisites>
+        <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+        <techLevel>Industrial</techLevel>
+        <uiIconScale>0.90</uiIconScale>
+    </ThingDef>
+
+    <ThingDef ParentName="BedWithQualityBase">
+        <defName>MiliraExpandedXY_SmartHospitalBed</defName>
+        <label>smart care hospital bed</label>
+        <description>An advanced intelligent medical bed. It combines accelerated rest with surgical guidance and enhanced recovery systems, greatly improving treatment outcomes.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Building/LE/SmartHospitalBed</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+            <drawSize>(2,2)</drawSize>
+        </graphicData>
+        <castEdgeShadows>True</castEdgeShadows>
+        <statBases>
+            <MaxHitPoints>260</MaxHitPoints>
+            <WorkToBuild>5200</WorkToBuild>
+            <Mass>45</Mass>
+            <Flammability>0.6</Flammability>
+            <BedRestEffectiveness>2.0</BedRestEffectiveness>
+            <Comfort>3</Comfort>
+            <ImmunityGainSpeedFactor>1.5</ImmunityGainSpeedFactor>
+            <MedicalTendQualityOffset>0.20</MedicalTendQualityOffset>
+            <SurgerySuccessChanceFactor>2.5</SurgerySuccessChanceFactor>
+        </statBases>
+        <comps>
+            <li Class="CompProperties_AffectedByFacilities">
+                <linkableFacilities>
+                    <li>VitalsMonitor</li>
+                    <li>EndTable</li>
+                    <li>Dresser</li>
+                    <li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator</li>
+                </linkableFacilities>
+            </li>
+            <li Class="CompProperties_Refuelable">
+                <compClass>MiliraExpandedXY.Buildings.CompRefuelable_NoTime</compClass>
+                <fuelCapacity>20</fuelCapacity>
+                <fuelConsumptionRate>0</fuelConsumptionRate>
+                <fuelFilter>
+                    <thingDefs>
+                        <li>MEXY_LifeEssenceUnit</li>
+                    </thingDefs>
+                </fuelFilter>
+                <initialFuelPercent>0</initialFuelPercent>
+                <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+                <autoRefuelPercent>0.25</autoRefuelPercent>
+                <fuelLabel>life essence unit</fuelLabel>
+                <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+                <drawOutOfFuelOverlay>false</drawOutOfFuelOverlay>
+            </li>
+        </comps>
+        <size>(1,2)</size>
+        <costList>
+            <Milira_SunPlateSteel>25</Milira_SunPlateSteel>
+            <Milira_SplendidSteel>140</Milira_SplendidSteel>
+            <Milira_FeatherThread>90</Milira_FeatherThread>
+            <Milira_SolarCrystal>8</Milira_SolarCrystal>
+            <MEXY_LifeEssenceUnit>25</MEXY_LifeEssenceUnit>
+        </costList>
+        <building>
+            <bed_showSleeperBody>False</bed_showSleeperBody>
+            <bed_healPerDay>20</bed_healPerDay>
+            <bed_defaultMedical>true</bed_defaultMedical>
+            <buildingSizeCategory>Small</buildingSizeCategory>
+            <paintable>true</paintable>
+        </building>
+        <fillPercent>0.4</fillPercent>
+        <pathCost>42</pathCost>
+        <leaveResourcesWhenKilled>True</leaveResourcesWhenKilled>
+        <staticSunShadowHeight>0.17</staticSunShadowHeight>
+        <designationHotKey>Misc5</designationHotKey>
+        <uiOrder>2021</uiOrder>
+        <researchPrerequisites>
+            <li>HospitalBed</li>
+            <li>MultiAnalyzer</li>
+            <li>MEXY_UniversalizedCare</li>
+        </researchPrerequisites>
+        <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+        <techLevel>Spacer</techLevel>
+        <uiIconScale>0.90</uiIconScale>
+    </ThingDef>
+
+</Defs>

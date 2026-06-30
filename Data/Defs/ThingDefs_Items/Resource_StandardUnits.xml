@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!-- Capacity-unit items. -->
+    <ThingDef ParentName="MEXY_ResourceBase">
+        <defName>MEXY_StandardMatterUnit</defName>
+        <label>standard matter unit</label>
+        <description>Placeholder item for a standard matter capacity unit. Gameplay properties may be added later.</description>
+        <statBases>
+            <MarketValue>8</MarketValue>
+        </statBases>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Item/StandardMatterUnit</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_ResourceBase">
+        <defName>MEXY_HighEnergyMatterUnit</defName>
+        <label>high-energy matter unit</label>
+        <description>Placeholder item for a high-energy matter capacity unit. Gameplay properties may be added later.</description>
+        <researchPrerequisites>
+            <li>MEXY_EnergyBodyStasis</li>
+        </researchPrerequisites>
+        <statBases>
+            <MarketValue>120</MarketValue>
+        </statBases>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Item/HighEnergyMatterUnit</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_ResourceBase">
+        <defName>MEXY_LifeEssenceUnit</defName>
+        <label>life essence unit</label>
+        <description>Placeholder item for a life-essence capacity unit. Gameplay properties may be added later.</description>
+        <thingClass>Medicine</thingClass>
+        <healthAffectsPrice>false</healthAffectsPrice>
+        <uiIconForStackCount>1</uiIconForStackCount>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Item/LifeEssenceUnit</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+            <drawSize>1</drawSize>
+        </graphicData>
+        <statBases>
+            <MedicalPotency>1.00</MedicalPotency>
+            <MedicalQualityMax>1.00</MedicalQualityMax>
+        </statBases>
+        <thingCategories>
+            <li>Medicine</li>
+        </thingCategories>
+        <orderedTakeGroup>Medicine</orderedTakeGroup>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_ResourceBase">
+        <defName>MEXY_StandardMemoryStorageUnit</defName>
+        <label>standard memory storage unit</label>
+        <description>Placeholder item for a standard memory storage unit. Gameplay properties may be added later.</description>
+        <thingClass>MiliraExpandedXY.Buildings.StandardMemoryStorageUnit</thingClass>
+        <stackLimit>1</stackLimit>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Item/MemoryStorageUnit</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_ResourceBase">
+        <defName>MEXY_SoulAscensionSynchronizer</defName>
+        <label>soul ascension synchronizer</label>
+        <description>A dormant synchronization device that can be surgically implanted to stabilize consciousness and preserve skill memory during essence-cultivated resurrection.</description>
+        <stackLimit>1</stackLimit>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Item/SoulAscensionSynchronizer</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_ResourceBase">
+        <defName>MEXY_ResonanceImplant</defName>
+        <label>resonance chip</label>
+        <description>A compact implantable chip designed to convert psylink resonance into dedicated gravity drone carrier capacity. Once installed, its stored drone loadout and behavior settings can be modified at a Milira universal workbench.</description>
+        <stackLimit>1</stackLimit>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Item/ResonanceImplant</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="GeneSetHolderBase" MayRequire="Ludeon.RimWorld.Biotech">
+        <defName>MEXY_CultivatedXenogerm</defName>
+        <label>cultivated xenogerm</label>
+        <description>A directed xenogerm cultivated from life essence. It can contain multiple selected xenogenes and implant them together through the standard xenogerm implantation procedure.</description>
+        <thingClass>Xenogerm</thingClass>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <inspectorTabs>
+            <li>ITab_Genes</li>
+        </inspectorTabs>
+        <graphicData>
+            <texPath>Things/Item/Special/Xenogerm</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(0.85, 0.85)</drawSize>
+        </graphicData>
+        <statBases>
+            <MarketValue>20</MarketValue>
+        </statBases>
+        <descriptionHyperlinks>
+            <ThingDef>MEXY_GeneCultivator</ThingDef>
+            <ThingDef>Xenogerm</ThingDef>
+        </descriptionHyperlinks>
+    </ThingDef>
+
+</Defs>

@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  
+    <!-- EN: Battle Suit: Artemis -->
+    <MEXY_FieldManipulating.label>场操控</MEXY_FieldManipulating.label>
+    <!-- EN: Study the combat uniform of the Sky Elves. -->
+    <MEXY_FieldManipulating.description>研究在受控环境下间接操纵和重塑量子场的方法，实现对物质和能量流动的影响。</MEXY_FieldManipulating.description>
+
+    <MEXY_AdvancedSpaceTheory.label>高等空间理论</MEXY_AdvancedSpaceTheory.label>
+    <MEXY_AdvancedSpaceTheory.description>研究在受控环境下间接操纵和重塑量子场的方法，实现对物质和能量流动的影响。</MEXY_AdvancedSpaceTheory.description>
+
+    <MEXY_SpaceWarping.label>空间卷曲</MEXY_SpaceWarping.label>
+    <MEXY_SpaceWarping.description>开发可控的空间卷曲技术，用于塑造紧凑而稳定的空间承载结构，解锁空间折叠器 MK I。</MEXY_SpaceWarping.description>
+
+    <MEXY_SubspaceCutting.label>子空间切割</MEXY_SubspaceCutting.label>
+    <MEXY_SubspaceCutting.description>将空间卷曲技术细化为精密的子空间切割工艺，使更强的空间折叠装置能够被制造，解锁空间折叠器 MK II。</MEXY_SubspaceCutting.description>
+
+    <MEXY_SpaceFolderShaping.label>空间塑形</MEXY_SpaceFolderShaping.label>
+    <MEXY_SpaceFolderShaping.description>开发用于高容量空间折叠装置的进阶空间塑形方法，解锁空间折叠器 MK III。</MEXY_SpaceFolderShaping.description>
+
+    <MEXY_SpacePhaseInterference.label>相位干涉</MEXY_SpacePhaseInterference.label>
+    <MEXY_SpacePhaseInterference.description>开发用于精确相位空间打击系统的应用型相位干涉方法，解锁上界裁决。</MEXY_SpacePhaseInterference.description>
+
+    <MEXY_MappingReconstruction.label>映射重建</MEXY_MappingReconstruction.label>
+    <MEXY_MappingReconstruction.description>开发高速空间映射重建技术，使折叠空间加速炮能够稳定投射压缩空间弹道。</MEXY_MappingReconstruction.description>
+
+    <MEXY_SmartMaterials.label>智能材料</MEXY_SmartMaterials.label>
+    <MEXY_SmartMaterials.description>研究能够响应灵能与场反馈的自适应材料结构，使先进装置在变化条件下保持稳定与精确。</MEXY_SmartMaterials.description>
+
+    <MEXY_EnergyBodyStasis.label>能量体静滞</MEXY_EnergyBodyStasis.label>
+    <MEXY_EnergyBodyStasis.description>开发用于稳定高能物质体的约束方法，使高能物质单元能够被安全储存与使用。</MEXY_EnergyBodyStasis.description>
+
+    <MEXY_HighEnergyFieldConfinement.label>高能场域约束</MEXY_HighEnergyFieldConfinement.label>
+    <MEXY_HighEnergyFieldConfinement.description>开发能够长期约束高能场域的稳定系统，使聚变反应堆能够在可控条件下持续运行。</MEXY_HighEnergyFieldConfinement.description>
+
+    <MEXY_ConstrainedEnergyWeaponization.label>约束能武器化</MEXY_ConstrainedEnergyWeaponization.label>
+    <MEXY_ConstrainedEnergyWeaponization.description>将基本力操作与高能物质约束技术结合，用于制造可控释放约束能的武器系统，解锁湮灭风暴。</MEXY_ConstrainedEnergyWeaponization.description>
+
+    <MEXY_ShapedEnergyField.label>塑能场域</MEXY_ShapedEnergyField.label>
+    <MEXY_ShapedEnergyField.description>开发将约束能塑造成稳定锋刃与相位扰动武器形态的场域技术，解锁裂隙锋刃。</MEXY_ShapedEnergyField.description>
+
+    <MEXY_BasicForceManipulation.label>基本力操作</MEXY_BasicForceManipulation.label>
+    <MEXY_BasicForceManipulation.description>研究对基本力相互作用进行稳定约束与精密塑形的方法，解锁作为终极加工台的粒子构筑机。</MEXY_BasicForceManipulation.description>
+
+    <MEXY_MassWeaving.label>质量编织</MEXY_MassWeaving.label>
+    <MEXY_MassWeaving.description>开发正式型物质分解与重组平台所需的质量编织技术，使标准物质单元能够在大型装置中稳定拆解与重构。</MEXY_MassWeaving.description>
+
+    <MEXY_MatterConstruction.label>物质构筑</MEXY_MatterConstruction.label>
+    <MEXY_MatterConstruction.description>开发紧凑型物质构筑框架，并建立以标准物质单元为核心的转化系统。</MEXY_MatterConstruction.description>
+
+    <MEXY_MassExtraction.label>质量提取</MEXY_MassExtraction.label>
+    <MEXY_MassExtraction.description>开发可从受控场结构中抽取原始质量并转化为标准物质单元的自动化系统，解锁自运行质量抽取装置。</MEXY_MassExtraction.description>
+
+    <MEXY_DeepVeinExtraction.label>深层矿脉提取</MEXY_DeepVeinExtraction.label>
+    <MEXY_DeepVeinExtraction.description>开发用于提取与破采深层矿脉的自动化系统，解锁两种深层矿脉装置。</MEXY_DeepVeinExtraction.description>
+
+    <MEXY_SpaceMaterialsScience.label>空间材料学</MEXY_SpaceMaterialsScience.label>
+    <MEXY_SpaceMaterialsScience.description>研究将空间场控制结构嵌入高密度合金与织物的方法，使重力织构材料能够稳定维持局部重力应力。</MEXY_SpaceMaterialsScience.description>
+
+    <MEXY_IterativeArtificialIntelligence.label>迭代性人工智能</MEXY_IterativeArtificialIntelligence.label>
+    <MEXY_IterativeArtificialIntelligence.description>研究能够反复评估场反馈、修正控制模式并支持自适应防御系统的迭代性人工智能模型。</MEXY_IterativeArtificialIntelligence.description>
+
+    <MEXY_DroneTemplateFirepower.label>智能模板-火力</MEXY_DroneTemplateFirepower.label>
+    <MEXY_DroneTemplateFirepower.description>编译火力控制模板，解锁火力-速射型、火力-校射型和火力-音爆型无人机执行模块。</MEXY_DroneTemplateFirepower.description>
+
+    <MEXY_DroneTemplateLongbow.label>智能模板-长弓</MEXY_DroneTemplateLongbow.label>
+    <MEXY_DroneTemplateLongbow.description>将火力模板扩展为远程长弓弹道例程，解锁长弓-内爆型、长弓-高爆型和长弓-集束型执行模块。</MEXY_DroneTemplateLongbow.description>
+
+    <MEXY_DroneTemplateGuard.label>智能模板-近卫</MEXY_DroneTemplateGuard.label>
+    <MEXY_DroneTemplateGuard.description>开发近卫机动与控场模板，解锁近卫-骑枪型爆破模块和近卫-长剑型控制模块。</MEXY_DroneTemplateGuard.description>
+
+    <MEXY_DroneTemplateHeavenlyPunishment.label>智能模板-天罚</MEXY_DroneTemplateHeavenlyPunishment.label>
+    <MEXY_DroneTemplateHeavenlyPunishment.description>整合长弓制导、折叠空间弹道与力场衰变逻辑，解锁天罚系列执行模块。</MEXY_DroneTemplateHeavenlyPunishment.description>
+
+    <MEXY_DroneTemplateConstruction.label>智能模板-工造</MEXY_DroneTemplateConstruction.label>
+    <MEXY_DroneTemplateConstruction.description>编译工程支援模板，解锁工造-建设型和工造-匠艺型无人机执行模块。</MEXY_DroneTemplateConstruction.description>
+
+    <MEXY_DroneTemplateSunring.label>智能模板-日轮</MEXY_DroneTemplateSunring.label>
+    <MEXY_DroneTemplateSunring.description>编译日轮投射模板，解锁日轮-棱镜型和日轮-光晕型执行模块。</MEXY_DroneTemplateSunring.description>
+
+    <MEXY_DroneTemplateForceField.label>智能模板-力场</MEXY_DroneTemplateForceField.label>
+    <MEXY_DroneTemplateForceField.description>编译力场支援模板，解锁力场-护盾型和力场-壁垒型执行模块。</MEXY_DroneTemplateForceField.description>
+
+    <MEXY_DroneTemplateResurrection.label>智能模板-苏生</MEXY_DroneTemplateResurrection.label>
+    <MEXY_DroneTemplateResurrection.description>编译战地护理与复苏模板，解锁苏生-急救型和苏生-疗愈型执行模块。</MEXY_DroneTemplateResurrection.description>
+
+    <MEXY_BasicGennary.label>初级格纳库</MEXY_BasicGennary.label>
+    <MEXY_BasicGennary.description>建立用于收纳与调度紧凑战术智能核心的初级格纳库，解锁第一代无人机携行具。</MEXY_BasicGennary.description>
+
+    <MEXY_MindDirectedResonance.label>思维定向共振</MEXY_MindDirectedResonance.label>
+    <MEXY_MindDirectedResonance.description>建立面向无人机载机系统的思维共振定向协议，解锁共振芯片的制作与植入手术。</MEXY_MindDirectedResonance.description>
+
+    <MEXY_IntelligentShieldCore.label>智能化护盾核心</MEXY_IntelligentShieldCore.label>
+    <MEXY_IntelligentShieldCore.description>将思维定向共振与晶格化生命能反馈整合进护盾核心架构，解锁两种智能护盾。</MEXY_IntelligentShieldCore.description>
+
+    <MEXY_MindThread.label>思维线程</MEXY_MindThread.label>
+    <MEXY_MindThread.description>建立共振芯片的思维线程化路由，解锁 Gravity II 无人机平台。</MEXY_MindThread.description>
+
+    <MEXY_AdvancedMentalProjection.label>高阶精神投射</MEXY_AdvancedMentalProjection.label>
+    <MEXY_AdvancedMentalProjection.description>开发高阶精神投射路由，解锁 Gravity III 无人机平台。</MEXY_AdvancedMentalProjection.description>
+
+    <MEXY_AdvancedGennary.label>进阶格纳库</MEXY_AdvancedGennary.label>
+    <MEXY_AdvancedGennary.description>将格纳库扩展为可编译空间支援例程的进阶储存与调度体系；与空间卷曲联动后解锁第二代无人机携行具。</MEXY_AdvancedGennary.description>
+
+    <MEXY_HighOrderGennary.label>高阶格纳库</MEXY_HighOrderGennary.label>
+    <MEXY_HighOrderGennary.description>开发整合子空间路由能力的高阶格纳库控制层；与子空间切割联动后解锁第三代无人机携行具。</MEXY_HighOrderGennary.description>
+
+    <MEXY_CompiledIntelligence.label>编译智能</MEXY_CompiledIntelligence.label>
+    <MEXY_CompiledIntelligence.description>编译第二代标准无人机平台智能，解锁 Matter II 与 Vector II 无人机平台。</MEXY_CompiledIntelligence.description>
+
+    <MEXY_HighEnergyPlatform.label>高能平台</MEXY_HighEnergyPlatform.label>
+    <MEXY_HighEnergyPlatform.description>开发高能平台控制框架，解锁 Matter III 与 Vector III 无人机平台。</MEXY_HighEnergyPlatform.description>
+
+    <MEXY_ConsciousnessTheory.label>意识体理论</MEXY_ConsciousnessTheory.label>
+    <MEXY_ConsciousnessTheory.description>研究意识体的结构与共振规律，为稳定的灵能调谐接口奠定理论基础。</MEXY_ConsciousnessTheory.description>
+
+    <MEXY_LifeEngineering.label>生命工程</MEXY_LifeEngineering.label>
+    <MEXY_LifeEngineering.description>研究在高等生物学与灵能层面对生命系统进行解析、引导与重构的受控方法。</MEXY_LifeEngineering.description>
+
+    <MEXY_LatticedLifeEnergy.label>晶格化生命能</MEXY_LatticedLifeEnergy.label>
+    <MEXY_LatticedLifeEnergy.description>将生命能流约束为稳定的晶格化结构，使启明晶核能够被合成；与能量体静滞技术结合后，可进一步制造过载晶核。</MEXY_LatticedLifeEnergy.description>
+
+    <MEXY_MindInterface.label>心灵接口</MEXY_MindInterface.label>
+    <MEXY_MindInterface.description>开发将晶格化生命能反馈转化为稳定灵能调谐控制的共振式心灵接口，解锁灵能调谐器。</MEXY_MindInterface.description>
+
+    <MEXY_GodEquation.label>上帝方程</MEXY_GodEquation.label>
+    <MEXY_GodEquation.description>将生命系统的复杂变量归纳为可控方程，建立可提取的生命源质模式，解锁生命源质提取器。</MEXY_GodEquation.description>
+
+    <MEXY_LifeMiracle.label>生命奇迹</MEXY_LifeMiracle.label>
+    <MEXY_LifeMiracle.description>将晶格化生命能结构与生命方程建模结合，使奇迹晶核能够作为稳定的苏生生命能载体被制造。</MEXY_LifeMiracle.description>
+
+    <MEXY_IntelligentPhysiologicalRegulation.label>智能生理调节</MEXY_IntelligentPhysiologicalRegulation.label>
+    <MEXY_IntelligentPhysiologicalRegulation.description>开发嵌入式生理监测与护理调节系统，使智能床能够主动调节休息恢复环境，并提供基础医疗辅助。</MEXY_IntelligentPhysiologicalRegulation.description>
+
+    <MEXY_UniversalizedCare.label>通用化护理</MEXY_UniversalizedCare.label>
+    <MEXY_UniversalizedCare.description>将生命方程分析与智能护理调节系统整合为通用化医疗支持环境，解锁智能护理医疗床。</MEXY_UniversalizedCare.description>
+
+    <MEXY_EvolutionCatalysis.label>演进催化</MEXY_EvolutionCatalysis.label>
+    <MEXY_EvolutionCatalysis.description>将生命方程模型用于加速并稳定定向基因演进，解锁基因归档与基因培育装置。</MEXY_EvolutionCatalysis.description>
+
+    <MEXY_ControlledCultivation.label>受控培育</MEXY_ControlledCultivation.label>
+    <MEXY_ControlledCultivation.description>稳定生命源质培育参数，使生物成长过程能够被精确控制，解锁生化培育模块。</MEXY_ControlledCultivation.description>
+
+    <!-- EN: Battle Suit: Artemis -->
+    <MEXY_FieldDisturbance.label>场扰动</MEXY_FieldDisturbance.label>
+    <!-- EN: Study the combat uniform of the Sky Elves. -->
+    <MEXY_FieldDisturbance.description>研究在非稳态场域中产生精确干涉的技术，进一步拓展可操纵范围。</MEXY_FieldDisturbance.description>
+    
+    <!-- EN: Battle Suit: Artemis -->
+    <MEXY_SpaceShaping.label>空间塑形</MEXY_SpaceShaping.label>
+    <!-- EN: Study the combat uniform of the Sky Elves. -->
+    <MEXY_SpaceShaping.description>研究扭曲和塑造空间场域的技术，允许在局部制造空间畸变。</MEXY_SpaceShaping.description>
+    
+    <!-- EN: Battle Suit: Artemis -->
+    <MEXY_DimensionalFolding.label>维度折叠</MEXY_DimensionalFolding.label>
+    <!-- EN: Study the combat uniform of the Sky Elves. -->
+    <MEXY_DimensionalFolding.description>研究基于空间流形的折叠技术，允许对空间维度施加极端的影响。</MEXY_DimensionalFolding.description>
+    
+    <!-- EN: Battle Suit: Artemis -->
+    <MEXY_PsyDomainSpatialInterference.label>灵域空间干涉</MEXY_PsyDomainSpatialInterference.label>
+    <!-- EN: Study the combat uniform of the Sky Elves. -->
+    <MEXY_PsyDomainSpatialInterference.description>开发以灵能力量驱动的空间干涉机制，允许意识体通过特定设备的辅助将灵能进行调率-放大，并通过投射的方式对现实空间进行局部干涉。</MEXY_PsyDomainSpatialInterference.description>
+    
+    <!-- EN: Battle Suit: Artemis -->
+    <MEXY_GuardianOfEthereal.label>天界穹顶</MEXY_GuardianOfEthereal.label>
+    <!-- EN: Study the combat uniform of the Sky Elves. -->
+    <MEXY_GuardianOfEthereal.description>构建以致密材料为结构，在协议约束下运行的灵能构装体，内部人工智能模拟的意识体可以操作庞大的灵能并进行广域的现实干涉。</MEXY_GuardianOfEthereal.description>
+    
+    <!-- EN: Battle Suit: Artemis -->
+    <MEXY_SentientAegisFramework.label>智能护盾架构</MEXY_SentientAegisFramework.label>
+    <!-- EN: Study the combat uniform of the Sky Elves. -->
+    <MEXY_SentientAegisFramework.description>制造需要和使用者建立精神共联的自适应护盾网络，可感知来袭能量并实时再分配能量焦点，最大化防护效果。</MEXY_SentientAegisFramework.description>
+    
+    <!-- EN: Battle Suit: Artemis -->
+    <MEXY_PhaseInterference.label>相位干涉</MEXY_PhaseInterference.label>
+    <!-- EN: Study the combat uniform of the Sky Elves. -->
+    <MEXY_PhaseInterference.description>研究空间相位之间的干涉模式。</MEXY_PhaseInterference.description>
+    
+    <!-- EN: Battle Suit: Artemis -->
+    <MEXY_ConsciousnessResonanceProtocol.label>意识共振协议</MEXY_ConsciousnessResonanceProtocol.label>
+    <!-- EN: Study the combat uniform of the Sky Elves. -->
+    <MEXY_ConsciousnessResonanceProtocol.description>建立知性意识体和目标基质进行同步的规范协议，实现深度共振。</MEXY_ConsciousnessResonanceProtocol.description>
+    
+    <!-- EN: Battle Suit: Artemis -->
+    <MEXY_MindAttunementInterface.label>心灵调谐接口</MEXY_MindAttunementInterface.label>
+    <!-- EN: Study the combat uniform of the Sky Elves. -->
+    <MEXY_MindAttunementInterface.description>构建调谐精神频率的精神接口，将心灵命令放大并转换为精确的场调制信号。</MEXY_MindAttunementInterface.description>
+    
+    <!-- EN: Battle Suit: Artemis -->
+    <MEXY_CognitiveSurgeResonance.label>精神波形共振</MEXY_CognitiveSurgeResonance.label>
+    <!-- EN: Study the combat uniform of the Sky Elves. -->
+    <MEXY_CognitiveSurgeResonance.description>通过共振对意识体的精神进行调谐，如潮汐浪涌般对心灵力量进行集中增幅。</MEXY_CognitiveSurgeResonance.description>
+    
+    <!-- EN: Battle Suit: Artemis -->
+    <MEXY_NeuralLinkArmature.label>精神链接架构</MEXY_NeuralLinkArmature.label>
+    <!-- EN: Study the combat uniform of the Sky Elves. -->
+    <MEXY_NeuralLinkArmature.description>构建知性意识体和特定硬件基质的混合框架，允许个体对无机质进行深度的干涉。</MEXY_NeuralLinkArmature.description>
+    
+    
+    <!-- EN: Battle Suit: Artemis -->
+    <MEXY_WeaverOfLife.label>生命编织</MEXY_WeaverOfLife.label>
+    <!-- EN: Study the combat uniform of the Sky Elves. -->
+    <MEXY_WeaverOfLife.description>将精炼生命源质模式编织为稳定的修复性基质，解锁源质培育仓。</MEXY_WeaverOfLife.description>
+
+    <!-- EN: Battle Suit: Artemis -->
+    <MEXY_SanctisOracle.label>上界神谕</MEXY_SanctisOracle.label>
+    <!-- EN: Study the combat uniform of the Sky Elves. -->
+    <MEXY_SanctisOracle.description>灵能科技的重大突破，随着知性生命与灵能领域的链接规律被初步揭示，新的灵能产物允许对生命体达成如同神迹般的效果。</MEXY_SanctisOracle.description>
+
+    <!-- EN: Battle Suit: Artemis -->
+    <MEXY_CognitiveDelugeStabilization.label>稳态心灵洪流</MEXY_CognitiveDelugeStabilization.label>
+    <!-- EN: Study the combat uniform of the Sky Elves. -->
+    <MEXY_CognitiveDelugeStabilization.description>研究如何在对知性意识体的心灵能量进行高振幅的波形共振后，如释放灾厄洪流般，对过度增幅的失稳心灵能量进行可控的释放。</MEXY_CognitiveDelugeStabilization.description>
+
+
+
+
+
+
+
+</LanguageData>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <MiliraExpandedXY_AutoMatterExtractor.label>self-running matter extractor</MiliraExpandedXY_AutoMatterExtractor.label>
+  <MiliraExpandedXY_AutoMatterExtractor.description>An automated matter extractor that produces five standard matter units per day at baseline speed. A pawn can operate it to accelerate production based on deep drilling speed.</MiliraExpandedXY_AutoMatterExtractor.description>
+  <MiliraExpandedXY_DeepVeinExtractor.label>deep vein extractor</MiliraExpandedXY_DeepVeinExtractor.label>
+  <MiliraExpandedXY_DeepVeinExtractor.description>An automated deep-vein extraction array that consumes local deep-vein reserve to produce selected deep-drill resources at a controlled rate.</MiliraExpandedXY_DeepVeinExtractor.description>
+  <MiliraExpandedXY_AutoDeepVeinBreaker.label>deep vein fracture miner</MiliraExpandedXY_AutoDeepVeinBreaker.label>
+  <MiliraExpandedXY_AutoDeepVeinBreaker.description>A fully automated deep-vein fracture mining device. It consumes 4000 W continuously and produces random deep-drill resources without pawn operation.</MiliraExpandedXY_AutoDeepVeinBreaker.description>
+  <MiliraExpandedXY_LifeEssenceExtractor.label>life essence extractor</MiliraExpandedXY_LifeEssenceExtractor.label>
+  <MiliraExpandedXY_LifeEssenceExtractor.description>A stationary bio-extraction platform that converts stored nutrition-bearing matter into condensed life essence units. Its input filter starts empty and must be configured before colonists will load materials.</MiliraExpandedXY_LifeEssenceExtractor.description>
+  <MiliraExpandedXY_MatterDecomposer.label>matter decomposer</MiliraExpandedXY_MatterDecomposer.label>
+  <MiliraExpandedXY_MatterDecomposer.description>A large stationary decomposition platform. It disassembles eligible items and converts their value into internal standard matter units.</MiliraExpandedXY_MatterDecomposer.description>
+  <MiliraExpandedXY_PortableMatterDecomposer.label>portable matter decomposer</MiliraExpandedXY_PortableMatterDecomposer.label>
+  <MiliraExpandedXY_PortableMatterDecomposer.description>A compact and minifiable decomposition unit. It can be uninstalled and redeployed, but only supports raw resources and suffers extra conversion loss.</MiliraExpandedXY_PortableMatterDecomposer.description>
+  <MiliraExpandedXY_MatterRecomposer.label>matter recomposer</MiliraExpandedXY_MatterRecomposer.label>
+  <MiliraExpandedXY_MatterRecomposer.description>A large stationary reconfiguration platform. It reconstructs items by consuming standard matter units.</MiliraExpandedXY_MatterRecomposer.description>
+  <MiliraExpandedXY_PortableMatterRecomposer.label>portable matter recomposer</MiliraExpandedXY_PortableMatterRecomposer.label>
+  <MiliraExpandedXY_PortableMatterRecomposer.description>A compact and minifiable reconfiguration unit. It can be uninstalled and redeployed, but only supports reconstruction of raw resources.</MiliraExpandedXY_PortableMatterRecomposer.description>
+  <MiliraExpandedXY_SmartBed.label>smart bed</MiliraExpandedXY_SmartBed.label>
+  <MiliraExpandedXY_SmartBed.description>An intelligent bed with embedded care systems. It is used like a normal bed, but provides the same medical support baseline as a hospital bed while dramatically improving rest speed.</MiliraExpandedXY_SmartBed.description>
+  <MiliraExpandedXY_SmartHospitalBed.label>smart care hospital bed</MiliraExpandedXY_SmartHospitalBed.label>
+  <MiliraExpandedXY_SmartHospitalBed.description>An advanced intelligent medical bed. It combines accelerated rest with surgical guidance and enhanced recovery systems, greatly improving treatment outcomes.</MiliraExpandedXY_SmartHospitalBed.description>
+  <MEXY_GeneCultivator.label>gene cultivator</MEXY_GeneCultivator.label>
+  <MEXY_GeneCultivator.description>A directed gene cultivation platform. It consumes life essence units to grow implantable xenogerms for selected genes.</MEXY_GeneCultivator.description>
+  <MEXY_EssenceCultivationPod.label>essence cultivation pod</MEXY_EssenceCultivationPod.label>
+  <MEXY_EssenceCultivationPod.description>A life essence cultivation chamber. It can suspend a living pawn for a three-day healing cycle equivalent to a healer mech serum, or cultivate a corpse for resurrection.</MEXY_EssenceCultivationPod.description>
+  <MEXY_BioCultivationModule.label>bio cultivation module</MEXY_BioCultivationModule.label>
+  <MEXY_BioCultivationModule.description>A compact life-essence biocultivation module. It grows Codex-recorded animals internally, then either converts adults into meat and leather or keeps producing regular animal byproducts.</MEXY_BioCultivationModule.description>
+  <MEXY_CultivatedXenogerm.label>cultivated xenogerm</MEXY_CultivatedXenogerm.label>
+  <MEXY_CultivatedXenogerm.description>An implantable xenogerm cultivated from selected genes. It can contain multiple gene templates and implants them together.</MEXY_CultivatedXenogerm.description>
+</LanguageData>

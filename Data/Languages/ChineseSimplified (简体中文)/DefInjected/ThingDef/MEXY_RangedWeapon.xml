@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <MEXY_FoldedSpaceAccelerator.label>折叠空间加速炮</MEXY_FoldedSpaceAccelerator.label>
+  <MEXY_FoldedSpaceAccelerator.description>一种基于致密晶格材料的空间折叠加速武器。发射时，弹丸会沿着被压缩的空间映射路径形成重力井轨迹并撕裂路径上的物质；阻能编程弹丸则会在命中时瞬间展开极端不稳定空间场域，将剩余动能直接映射并释放到目标体内。\n需要灵能调谐器作为主控来切换射击模式。</MEXY_FoldedSpaceAccelerator.description>
+  <MEXY_FoldedSpaceAccelerator.tools.barrel.label>枪身结构</MEXY_FoldedSpaceAccelerator.tools.barrel.label>
+  <MEXY_FoldedSpaceAccelerator.verbs.Verb_Shoot.label>折叠空间加速炮</MEXY_FoldedSpaceAccelerator.verbs.Verb_Shoot.label>
+
+  <MEXY_Aetherim_Judicator.label>上界裁决</MEXY_Aetherim_Judicator.label>
+  <MEXY_Aetherim_Judicator.description>由卡利多执行机关委托研制的一款小型化相位空间武器。发射时，能量束会在出膛的瞬间“沉入”相位空间，并在极短时间内抵达目标位置；随后，由内置智能体引导能量束“上浮”并精准命中。\n由于能量流直接穿越常规防御，该武器几乎无法被拦截——但每次发射前都必须进行长时间的相位路径计算，因而瞄准准备时间显著延长。 \n需要灵能调谐器作为主控来切换射击模式。</MEXY_Aetherim_Judicator.description>
+  <MEXY_Aetherim_Judicator.tools.barrel.label>枪身结构</MEXY_Aetherim_Judicator.tools.barrel.label>
+  <MEXY_Aetherim_Judicator.verbs.Verb_Shoot.label>上界裁决</MEXY_Aetherim_Judicator.verbs.Verb_Shoot.label>
+
+  <MEXY_Annihilation_Storm.label>湮灭风暴</MEXY_Annihilation_Storm.label>
+  <MEXY_Annihilation_Storm.description>基于精神链接架构设计的能量武器，使用者会和该武器产生深度精神共联，当该武器进行过载能量释放和高速发射后，可以消耗使用者的灵能，塑性并替代损坏的枪身结构，并在短暂的稳定后转化为原生材料。 \n需要灵能调谐器作为主控来切换射击模式。</MEXY_Annihilation_Storm.description>
+  <MEXY_Annihilation_Storm.tools.barrel.label>枪身结构</MEXY_Annihilation_Storm.tools.barrel.label>
+  <MEXY_Annihilation_Storm.verbs.Verb_Shoot.label>湮灭风暴</MEXY_Annihilation_Storm.verbs.Verb_Shoot.label>
+
+  <MEXY_Luxplume_Array_Prototype.label>辉光阵列 原型体</MEXY_Luxplume_Array_Prototype.label>
+  <MEXY_Luxplume_Array_Prototype.description>通过灵能材料和致密材料制作成的仿翼结构装置，使用者可以通过该装置将灵能进行更稳定且更可控的释放\n\n该原型体仅包含2个通用技能</MEXY_Luxplume_Array_Prototype.description>
+  
+
+  <MEXY_Luxplume_Array.label>辉光阵列</MEXY_Luxplume_Array.label>
+  <MEXY_Luxplume_Array.description>通过灵能材料和致密材料制作成的仿翼结构装置，使用者可以通过该装置将灵能进行更稳定且更可控的释放\n\n辉光阵列基础附带4个通用技能，更多高级技能需要佩戴米莉拉近战武器才可以解锁:\n骑枪\n大剑\n战刀\n战矛\n战镰\n战锤</MEXY_Luxplume_Array.description>
+  
+
+  <MEXY_Psyonic_Tuner_Prototype.label>灵能调谐器 原型体</MEXY_Psyonic_Tuner_Prototype.label>
+  <MEXY_Psyonic_Tuner_Prototype.description>和佩戴者进行精神深度绑定的灵能装置，当前缺乏作为主控核心的启明晶核，但仍然拥有较少的容量和回复速度，且可以作为平台使用。</MEXY_Psyonic_Tuner_Prototype.description>
+  
+
+  <MEXY_Psyonic_Tuner.label>灵能调谐器</MEXY_Psyonic_Tuner.label>
+  <MEXY_Psyonic_Tuner.description>和佩戴者进行精神深度绑定的灵能装置，其内部存在附属于佩戴者的子意识体，可以为佩戴者提供精神力并平复精神过热。作为通用平台，可以对大量灵能设备进行控制。\n调谐器会绑定佩戴者，并且需要持续佩戴一定时间才能和佩戴者实现完全的精神同调(随时间增长容量，直到上限)\n充能速度受到佩戴者的精神力回复速度影响，当佩戴者冥想时，恢复速度更高，若佩戴者此时精神力全满，则进一步加速。</MEXY_Psyonic_Tuner.description>
+  
+
+  <MEXY_CognitiveDelugeRegulator.label>心灵涌浪单元</MEXY_CognitiveDelugeRegulator.label>
+  <MEXY_CognitiveDelugeRegulator.description>对佩戴者的精神进行增幅，如同潮汐在平静的海面上制造海啸般，让平缓的精神循环进入常态的错峰高能输出。该装置可以持续调控并中和这种状态下带来的精神失调。\n该装置能够显著提升佩戴者释放米莉拉灵能战技时的伤害，同时解锁技能:\n"天穹陨落"-将佩戴者的精神浪涌增幅到峰值，并辅助引导洪灾级别的心灵能量对现实进行可控干涉。</MEXY_CognitiveDelugeRegulator.description>
+
+  <MEXY_Space_Folder_Prototype.label>空间折叠器 原型体</MEXY_Space_Folder_Prototype.label>
+  <MEXY_Space_Folder_Prototype.description>尚未完成空间焦点压缩的半成品，但仍然具有一定的空间优化功能</MEXY_Space_Folder_Prototype.description>
+  
+  <MEXY_Space_Folder_I.label>空间折叠器 mk.1</MEXY_Space_Folder_I.label>
+  <MEXY_Space_Folder_I.description>通过致密材料在内部形成压缩空间焦点，极大的减少佩戴者的重量负担。</MEXY_Space_Folder_I.description>
+  
+
+  <MEXY_Space_Folder_II.label>空间折叠器 mk.2</MEXY_Space_Folder_II.label>
+  <MEXY_Space_Folder_II.description>通过致密材料在内部形成压缩空间焦点，极大的减少佩戴者的重量负担。</MEXY_Space_Folder_II.description>
+  
+
+  <MEXY_Space_Folder_III.label>空间折叠器 mk.3</MEXY_Space_Folder_III.label>
+  <MEXY_Space_Folder_III.description>通过致密材料在内部形成压缩空间焦点，极大的减少佩戴者的重量负担。</MEXY_Space_Folder_III.description>
+  
+
+  <MEXY_ShieldCore_Prototype.label>护盾-原型体</MEXY_ShieldCore_Prototype.label>
+  <MEXY_ShieldCore_Prototype.description>该原型体的容量有限，且恢复速度较慢。</MEXY_ShieldCore_Prototype.description>
+  
+
+  <MEXY_ShieldCore_Melee.label>智能护盾-谐振</MEXY_ShieldCore_Melee.label>
+  <MEXY_ShieldCore_Melee.description>链接佩戴者的精神频率，投射自适应护盾网络，内部包含的人工智能可以监控佩戴者的健康状态，缓冲单元允许佩戴者过载其意识体灵能\n\n谐振型号\n该型号拥有较高防护容量以及回复速度，但无法使用远程武器。 \n需要灵能调谐器作为主控来激活共振模式。(激活共振模式后，持续击杀敌人可以获取额外的增幅并回复调谐器的充能)</MEXY_ShieldCore_Melee.description>
+  
+
+  <MEXY_ShieldCore_Ranged.label>智能护盾-调率</MEXY_ShieldCore_Ranged.label>
+  <MEXY_ShieldCore_Ranged.description>链接佩戴者的精神频率，投射自适应护盾网络，内部包含的人工智能可以监控佩戴者的健康状态，缓冲单元允许佩戴者过载其意识体灵能。\n需要灵能调谐器作为主控来激活共振模式。(激活共振模式后，持续击杀敌人可以获取额外的增幅并回复调谐器的充能)</MEXY_ShieldCore_Ranged.description>
+
+  <MEXY_SanctisSigil.label>圣印记-天界</MEXY_SanctisSigil.label>
+  <MEXY_SanctisSigil.description>基于神谕晶核的尖端灵能装置，其在强化佩戴者灵能力量的同时，允许以使用者通过精神力为媒介，直接对周围的生物和空间进行干涉与操纵；\n佩戴者允许消耗充能释放以下技能：\n\n死者复生：\n通过消耗大量神谕能量，逆向塑造死者的身体，完整的重塑死者的躯体和精神；重新凝聚后的灵魂会陷入一段时间的恍惚症状，时间取决于死者尸体的损坏程度。\n\n空间折跃：\n运用神谕能量，将目标与其周围掉落的物品转移到指定位置\n\n天界圣盾：\n瞬间制造一面由神谕能量构成的护盾，在持续期间，拦截所有敌对单位的投射物\n\n上界守护：\n将神谕能量汇聚在目标体表，产生一层可以直接吸收伤害的防护盾</MEXY_SanctisSigil.description>
+
+  <MEXY_EidolonSigil.label>圣印记-苏生</MEXY_EidolonSigil.label>
+  <MEXY_EidolonSigil.description>基于奇迹晶核的灵能装置，其内部充盈的生命能量可以改善佩戴者的生理状态，同时允许佩戴者通过精神力对这些能量进行调配；\n佩戴者允许消耗充能释放以下技能：\n\n超速再生：\n将生命能量注入目标体内，并自动修复目标受损的身体部位，但无法治愈如疾病或不可逆心智损伤。\n\n战地急救：\n运用生命能量，对目标的所有伤口进行高质量的包扎。\n\n活力回复：\n运用生命能量，恢复目标的生理需求和精神，同时稳定目标的心智状态\n\n作物催熟：\n运用生命能量，促进作物的生长与成熟。</MEXY_EidolonSigil.description>
+
+  <MEXY_DroneCarrierApparel_TierOne.label>无人机格纳库Mk. I</MEXY_DroneCarrierApparel_TierOne.label>
+  <MEXY_DroneCarrierApparel_TierOne.description>可穿戴的无人机载机装置，具备基础无人机存储容量和能源数据。其搭载的无人机配置与行为设置可以在米莉拉通用工作台处修改。</MEXY_DroneCarrierApparel_TierOne.description>
+  <MEXY_DroneCarrierApparel_TierTwo.label>无人机格纳库Mk. II</MEXY_DroneCarrierApparel_TierTwo.label>
+  <MEXY_DroneCarrierApparel_TierTwo.description>可穿戴的无人机载机装置，具备提升后的无人机存储容量和能源数据。其搭载的无人机配置与行为设置可以在米莉拉通用工作台处修改。</MEXY_DroneCarrierApparel_TierTwo.description>
+  <MEXY_DroneCarrierApparel_TierThree.label>无人机格纳库Mk. III</MEXY_DroneCarrierApparel_TierThree.label>
+  <MEXY_DroneCarrierApparel_TierThree.description>可穿戴的无人机载机装置，具备高阶无人机存储容量和能源数据。其搭载的无人机配置与行为设置可以在米莉拉通用工作台处修改。</MEXY_DroneCarrierApparel_TierThree.description>
+  <MEXY_IntegratedTacticalGear_Apparel.label>特种战术携行具</MEXY_IntegratedTacticalGear_Apparel.label>
+  <SpaceFolderContainer.label>未完成的空间折叠器</SpaceFolderContainer.label>
+
+</LanguageData>

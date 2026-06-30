@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  
+    <AbilityDef Name="MEXY_Luxplume_PawnFlyer_Base" Abstract="True">
+        <abilityClass>MiliraExpandedXY.Abilities.LuxPlumeSkill_Ability</abilityClass>
+        <category>Psychic</category>
+        <defName>MEXY_Luxplume_PawnFlyer_Base</defName>
+        <label>AAA</label>
+        <description>AAA</description>
+        <level>1</level>
+        <iconPath>MiliraExpandedXY/UI/Skill/LuxPlumeScatter</iconPath>
+        <aiCanUse>false</aiCanUse>
+        <statBases>
+            <Ability_EntropyGain>1</Ability_EntropyGain>
+            <Ability_PsyfocusCost>0.01</Ability_PsyfocusCost>
+        </statBases>
+        <verbProperties>
+            <verbClass>MiliraExpandedXY.Abilities.Lux_PawnFlyer_Verb_CastAbility</verbClass>
+            <label>jump</label>
+            <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+            <warmupTime>0.1</warmupTime>
+            <range>40.1</range>
+            <requireLineOfSight>true</requireLineOfSight>
+            <flightEffecterDef>Milira_BurstFly</flightEffecterDef>
+            <soundCast></soundCast>
+            <soundLanding></soundLanding>
+            <targetParams>
+                <canTargetLocations>true</canTargetLocations>
+                <canTargetPawns>true</canTargetPawns>
+                <canTargetBuildings>true</canTargetBuildings>
+            </targetParams>
+        </verbProperties>
+        <jobDef>CastJump</jobDef>
+        <comps></comps>
+        <modExtensions></modExtensions>
+    </AbilityDef>
+
+    <MiliraExpandedXY.LuxPlumeSkill_AbilityDef ParentName="MEXY_Luxplume_PawnFlyer_Base">
+        <defName>MEXY_Base_Luxplume_Skyfaller</defName>
+        <label>Aes-Feather Scatter</label>
+        <description>The user synchronizes their mind with the Luxplume array to generate a variable number of wing-shaped particle beams (based on psychic sensitivity), launches them into the atmosphere, then guides their descent onto the target area to inflict area damage.</description>
+        <iconPath>MiliraExpandedXY/UI/Skill/LuxPlumeScatter</iconPath>
+        <level>3</level>
+        <cooldownTicksRange>180</cooldownTicksRange>
+        <displayOrder>264</displayOrder>
+        <statBases>
+            <Ability_EntropyGain>20</Ability_EntropyGain>
+            <Ability_PsyfocusCost>0.3</Ability_PsyfocusCost>
+        </statBases>
+        <verbProperties>
+            <warmupTime>0.1</warmupTime>
+            <range>80.1</range>
+            <requireLineOfSight>false</requireLineOfSight>
+        </verbProperties>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_LuxPlumeFeather_CompAbilityEffect"></li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.AbilityVerb_ModExtension">
+                <PawnFlyer>MEXY_FeatherProjectile_PawnFlyer</PawnFlyer>
+                <RequirePawnAbleToStand>false</RequirePawnAbleToStand>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_AbilityLeaf_Default</nodePresetDef>
+
+                <mainNodeKey>MEXY_Ability_Main_LuxPlume</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_Skyfaller</specificNodeKey>
+
+                <stableKey>Ability.LuxPlumeScatter</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>EntropyGain</fieldId>
+                        <type>Float</type>
+                        <defaultFloat>60</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>psyFocusConsumption</fieldId>
+                        <type>Percent</type>
+                        <defaultFloat>0.7</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </MiliraExpandedXY.LuxPlumeSkill_AbilityDef>
+
+
+    <MiliraExpandedXY.LuxPlumeSkill_AbilityDef ParentName="MEXY_Luxplume_PawnFlyer_Base">
+        <defName>MEXY_BurstMove_LuxPlume_Advanced</defName>
+        <label>Aes-Phase Jump</label>
+        <description>Release energy wings via the Luxplume array, flapping them while expelling a stream of particles rearward to generate thrust, enabling rapid displacement.</description>
+        <iconPath>MiliraExpandedXY/UI/Skill/LuxPlumeMove</iconPath>
+        <level>1</level>
+        <cooldownTicksRange>30</cooldownTicksRange>
+        <displayOrder>260</displayOrder>
+        <statBases>
+            <Ability_EntropyGain>0</Ability_EntropyGain>
+            <Ability_PsyfocusCost>0.1</Ability_PsyfocusCost>
+        </statBases>
+        <verbProperties>
+            <warmupTime>0.1</warmupTime>
+            <range>60.1</range>
+        </verbProperties>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_LuxPlumeMove_CompAbilityEffect"></li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.AbilityVerb_ModExtension">
+                <PawnFlyer>MEXY_BurstMove_PawnFlyer</PawnFlyer>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_AbilityLeaf_Default</nodePresetDef>
+                <mainNodeKey>MEXY_Ability_Main_LuxPlume</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_Move</specificNodeKey>
+                <stableKey>Ability.LuxPlumeMove</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>EntropyGain</fieldId>
+                        <type>Float</type>
+                        <defaultFloat>0</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>psyFocusConsumption</fieldId>
+                        <type>Percent</type>
+                        <defaultFloat>0.1</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </MiliraExpandedXY.LuxPlumeSkill_AbilityDef>
+
+    
+    <MiliraExpandedXY.LuxPlumeSkill_AbilityDef ParentName="MEXY_Luxplume_PawnFlyer_Base">
+        <defName>MEXY_BurstEnergy_LuxPlume_Advanced</defName>
+        <label>Aes-Energy Over-Explosion</label>
+        <description>Temporarily overload the conductive system of the Luxplume array to release a controlled high-energy explosion nearby, dealing area damage.</description>
+        <iconPath>MiliraExpandedXY/UI/Skill/LuxPlumeExplosion</iconPath>
+        <targetRequired>False</targetRequired>
+        <level>2</level>
+        <cooldownTicksRange>120</cooldownTicksRange>
+        <displayOrder>261</displayOrder>
+        <statBases>
+            <Ability_EntropyGain>15</Ability_EntropyGain>
+            <Ability_PsyfocusCost>0.075</Ability_PsyfocusCost>
+        </statBases>
+        <verbProperties>
+            <warmupTime>0.1</warmupTime>
+            <range>4</range>
+        </verbProperties>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.AbilityVerb_ModExtension">
+                <PawnFlyer>MEXY_BurstEnergy_PawnFlyer</PawnFlyer>
+                <RequirePawnAbleToStand>false</RequirePawnAbleToStand>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_AbilityLeaf_Default</nodePresetDef>
+                <mainNodeKey>MEXY_Ability_Main_LuxPlume</mainNodeKey>
+
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_EnergyBurst</specificNodeKey>
+
+                <stableKey>Ability.BurstEnergy</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>EntropyGain</fieldId>
+                        <type>Float</type>
+                        <defaultFloat>30</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>psyFocusConsumption</fieldId>
+                        <type>Percent</type>
+                        <defaultFloat>0.2</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </MiliraExpandedXY.LuxPlumeSkill_AbilityDef>
+
+    
+    <MiliraExpandedXY.LuxPlumeSkill_AbilityDef ParentName="MEXY_Luxplume_PawnFlyer_Base">
+        <defName>MEXY_RoundSlash_LuxPlume_Advanced</defName>
+        <label>Aes-Wing Strike</label>
+        <description>Redirect the Luxplume array’s conductive energy into user's wings, constraining the particle stream into high-energy wing blades, and execute a rapid spinning slash.</description>
+        <iconPath>MiliraExpandedXY/UI/Skill/LuxPlumeStrike</iconPath>
+        <level>2</level>
+        <cooldownTicksRange>120</cooldownTicksRange>
+        <displayOrder>262</displayOrder>
+        <statBases>
+            <Ability_EntropyGain>15</Ability_EntropyGain>
+            <Ability_PsyfocusCost>0.1</Ability_PsyfocusCost>
+        </statBases>
+        <verbProperties>
+            <warmupTime>0.1</warmupTime>
+            <range>40.1</range>
+            <requireLineOfSight>false</requireLineOfSight>
+        </verbProperties>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_LuxPlumeSlash_CompAbilityEffect"></li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.AbilityVerb_ModExtension">
+                <PawnFlyer>MEXY_RoundSlash_PawnFlyer</PawnFlyer>
+                <RequirePawnAbleToStand>false</RequirePawnAbleToStand>
+                <ignoreRange>true</ignoreRange>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_AbilityLeaf_Default</nodePresetDef>
+                <mainNodeKey>MEXY_Ability_Main_LuxPlume</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_Slash</specificNodeKey>
+                <stableKey>Ability.LuxPlumeSlash</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>EntropyGain</fieldId>
+                        <type>Float</type>
+                        <defaultFloat>30</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>psyFocusConsumption</fieldId>
+                        <type>Percent</type>
+                        <defaultFloat>0.3</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </MiliraExpandedXY.LuxPlumeSkill_AbilityDef>
+
+
+
+
+</Defs>

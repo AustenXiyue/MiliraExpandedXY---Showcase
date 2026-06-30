@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+    <defName>MEXY_DroneTacticEditor_ShieldNodeProjection</defName>
+    <label>Shield Node Projection</label>
+    <description>Creates a shield node hub or supports existing shield nodes, depending on mode.</description>
+    <tacticId>ShieldNodeProjection</tacticId>
+    <computingUnitCost>1</computingUnitCost>
+    <fields>
+      <li>
+        <key>tactic.shieldNode.manualMode</key>
+        <label>MEXY_DroneEditorParameter_ShieldNodeHubMode_Label</label>
+        <description>MEXY_DroneEditorParameter_ShieldNodeHubMode_Description</description>
+        <fieldType>Bool</fieldType>
+        <defaultValue>False</defaultValue>
+        <scope>Tactic</scope>
+      </li>
+      <li>
+        <key>tactic.shieldNode.preferLowMemberCount</key>
+        <label>MEXY_DroneEditorParameter_ShieldNodeBalanceSupportLoad_Label</label>
+        <description>MEXY_DroneEditorParameter_ShieldNodeBalanceSupportLoad_Description</description>
+        <fieldType>Bool</fieldType>
+        <defaultValue>True</defaultValue>
+        <scope>Tactic</scope>
+      </li>
+      <li>
+        <key>tactic.shieldNode.maxCandidateDistanceCells</key>
+        <label>Max Candidate Distance Cells</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>50</defaultValue>
+        <minValue>0</minValue>
+        <maxValue>999</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.refreshIntervalTicks</key>
+        <label>Refresh Interval Ticks</label>
+        <fieldType>Int</fieldType>
+        <defaultValue>30</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>99999</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.maxOwnerDistanceCells</key>
+        <label>Max Owner Distance</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>36</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>999</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.nodeRadiusCells</key>
+        <label>Node Radius</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>7.5</defaultValue>
+        <minValue>0.5</minValue>
+        <maxValue>20</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.maxMembers</key>
+        <label>Max Supporters</label>
+        <fieldType>Int</fieldType>
+        <defaultValue>6</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>6</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.strengthPerDrone</key>
+        <label>Strength Per Drone</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>1000</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>999999</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.rechargePerDronePerTick</key>
+        <label>Recharge Per Drone/Tick</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>1</defaultValue>
+        <minValue>0</minValue>
+        <maxValue>999999</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.breakPenalty</key>
+        <label>Break Penalty</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>1500</defaultValue>
+        <minValue>0</minValue>
+        <maxValue>999999</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+    </fields>
+  </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+
+  <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+    <defName>MEXY_DroneTacticEditor_AutoShieldNodeProjection</defName>
+    <label>Shield Node Subgroup Support</label>
+    <description>Supports existing shield nodes, with optional automatic joining.</description>
+    <tacticId>AutoShieldNodeProjection</tacticId>
+    <computingUnitCost>1</computingUnitCost>
+    <fields>
+      <li>
+          <key>tactic.shieldNode.preferLowMemberCount</key>
+          <label>MEXY_DroneEditorParameter_ShieldNodeBalanceSupportLoad_Label</label>
+          <description>MEXY_DroneEditorParameter_ShieldNodeBalanceSupportLoad_Description</description>
+          <fieldType>Bool</fieldType>
+          <defaultValue>True</defaultValue>
+          <scope>Tactic</scope>
+      </li>
+      <li>
+          <key>tactic.shieldNode.maxCandidateDistanceCells</key>
+          <label>Max Candidate Distance Cells</label>
+          <fieldType>Float</fieldType>
+          <defaultValue>50</defaultValue>
+          <minValue>0</minValue>
+          <maxValue>999</maxValue>
+          <scope>Tactic</scope>
+          <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.refreshIntervalTicks</key>
+        <label>Refresh Interval Ticks</label>
+        <fieldType>Int</fieldType>
+        <defaultValue>30</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>99999</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.maxOwnerDistanceCells</key>
+        <label>Max Owner Distance</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>36</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>999</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.nodeRadiusCells</key>
+        <label>Node Radius</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>7.5</defaultValue>
+        <minValue>0.5</minValue>
+        <maxValue>20</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.maxMembers</key>
+        <label>Max Supporters</label>
+        <fieldType>Int</fieldType>
+        <defaultValue>6</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>6</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.strengthPerDrone</key>
+        <label>Strength Per Drone</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>1000</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>999999</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.rechargePerDronePerTick</key>
+        <label>Recharge Per Drone/Tick</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>1</defaultValue>
+        <minValue>0</minValue>
+        <maxValue>999999</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.breakPenalty</key>
+        <label>Break Penalty</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>1500</defaultValue>
+        <minValue>0</minValue>
+        <maxValue>999999</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+    </fields>
+  </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+
+  <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+    <defName>MEXY_DroneTacticEditor_ManualShieldNodeProjection</defName>
+    <label>Shield Node Hub Projection</label>
+    <description>Manually creates and maintains a primary shield node hub.</description>
+    <tacticId>ManualShieldNodeProjection</tacticId>
+    <computingUnitCost>1</computingUnitCost>
+    <fields>
+      <li>
+          <key>tactic.shieldNode.maxCandidateDistanceCells</key>
+          <label>Max Candidate Distance Cells</label>
+          <fieldType>Float</fieldType>
+          <defaultValue>50</defaultValue>
+          <minValue>0</minValue>
+          <maxValue>999</maxValue>
+          <scope>Tactic</scope>
+          <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.refreshIntervalTicks</key>
+        <label>Refresh Interval Ticks</label>
+        <fieldType>Int</fieldType>
+        <defaultValue>30</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>99999</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.maxOwnerDistanceCells</key>
+        <label>Max Owner Distance</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>36</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>999</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.nodeRadiusCells</key>
+        <label>Node Radius</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>7.5</defaultValue>
+        <minValue>0.5</minValue>
+        <maxValue>20</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.maxMembers</key>
+        <label>Max Supporters</label>
+        <fieldType>Int</fieldType>
+        <defaultValue>6</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>6</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.strengthPerDrone</key>
+        <label>Strength Per Drone</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>1000</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>999999</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.rechargePerDronePerTick</key>
+        <label>Recharge Per Drone/Tick</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>1</defaultValue>
+        <minValue>0</minValue>
+        <maxValue>999999</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+      <li>
+        <key>tactic.shieldNode.breakPenalty</key>
+        <label>Break Penalty</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>1500</defaultValue>
+        <minValue>0</minValue>
+        <maxValue>999999</maxValue>
+        <scope>Tactic</scope>
+        <isVisible>false</isVisible>
+      </li>
+    </fields>
+  </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+</Defs>

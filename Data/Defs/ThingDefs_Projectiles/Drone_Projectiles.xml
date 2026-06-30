@@ -1,0 +1,510 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!-- Mechanism projectile: ScalableDroneBullet + MEXY_SolarErosion.
+         ExecuteModule params own damage, penetration, stoppingPower, and speed.
+         XML projectile stats are fallback values only. -->
+    <ThingDef ParentName="BaseBullet">
+        <defName>MEXY_DroneBullet_Base</defName>
+        <thingClass>MiliraExpandedXY.ScalableDroneBullet</thingClass>
+        <label>Solaris Beam</label>
+        <projectile>
+            <damageDef>MEXY_SolarErosion</damageDef>
+            <damageAmountBase>18</damageAmountBase>
+            <armorPenetrationBase>0.45</armorPenetrationBase>
+            <stoppingPower>3</stoppingPower>
+            <speed>80</speed>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/temp/PBase</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <color>(1, 0.92, 0.55, 1)</color>
+            <drawSize>2, 2</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseBullet">
+        <defName>MEXY_DroneBullet_Rapid</defName>
+        <thingClass>MiliraExpandedXY.ScalableDroneBullet</thingClass>
+        <label>Rapid Solaris Beam</label>
+        <projectile>
+            <damageDef>MEXY_SolarErosion</damageDef>
+            <damageAmountBase>8</damageAmountBase>
+            <armorPenetrationBase>0.28</armorPenetrationBase>
+            <stoppingPower>2</stoppingPower>
+            <speed>80</speed>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/temp/PBase</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <color>(1, 0.92, 0.55, 1)</color>
+            <drawSize>2, 2</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseBullet">
+        <defName>MEXY_DroneBullet_Precision_Calibration</defName>
+        <thingClass>MiliraExpandedXY.ScalableDroneBullet</thingClass>
+        <label>Precision Calibration Beam</label>
+        <projectile>
+            <damageDef>MEXY_SolarErosion</damageDef>
+            <damageAmountBase>18</damageAmountBase>
+            <armorPenetrationBase>0.45</armorPenetrationBase>
+            <stoppingPower>3</stoppingPower>
+            <speed>150</speed>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/temp/PPercision</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <color>(1, 0.92, 0.55, 1)</color>
+            <drawSize>2, 2</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseBullet">
+        <defName>MEXY_DroneBullet_Precision_Rail</defName>
+        <thingClass>MiliraExpandedXY.ScalableDroneBullet</thingClass>
+        <label>Precision Rail Beam</label>
+        <projectile>
+            <damageDef>MEXY_SolarErosion</damageDef>
+            <damageAmountBase>18</damageAmountBase>
+            <armorPenetrationBase>0.45</armorPenetrationBase>
+            <stoppingPower>3</stoppingPower>
+            <speed>250</speed>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/temp/PPercision</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <color>(1, 0.92, 0.55, 1)</color>
+            <drawSize>2, 2</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <!-- Mechanism projectile: LongbowArmorPiercing_Bullet + standard longbow damage. -->
+    <ThingDef ParentName="BaseBullet">
+        <defName>MEXY_DroneBullet_LongbowAPIII</defName>
+        <thingClass>MiliraExpandedXY.LongbowArmorPiercing_Bullet</thingClass>
+        <label>Longbow Armor Piercing III</label>
+        <projectile>
+            <damageDef>MEXY_LongbowArmorPiercing</damageDef>
+            <damageAmountBase>1</damageAmountBase>
+            <armorPenetrationBase>1.00</armorPenetrationBase>
+            <stoppingPower>4.8</stoppingPower>
+            <speed>120</speed>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/temp/PLongbow</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <color>(1, 0.92, 0.55, 1)</color>
+            <drawSize>2, 2</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <!-- Mechanism projectile: LongbowArmorPiercing_Bullet + specialized longbow damage. -->
+    <ThingDef ParentName="BaseBullet">
+        <defName>MEXY_DroneBullet_LongbowAPSpecialized</defName>
+        <thingClass>MiliraExpandedXY.LongbowArmorPiercing_Bullet</thingClass>
+        <label>Longbow Armor Piercing Specialized</label>
+        <projectile>
+            <damageDef>MEXY_LongbowArmorPiercingSpecialized</damageDef>
+            <damageAmountBase>1</damageAmountBase>
+            <armorPenetrationBase>1.00</armorPenetrationBase>
+            <stoppingPower>4.8</stoppingPower>
+            <speed>120</speed>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/temp/PLongbow</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <color>(1, 0.92, 0.55, 1)</color>
+            <drawSize>2, 2</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <!-- Mechanism projectile: LongbowHighExplosive_Bullet + MEXY_Heliolysis location burst. -->
+    <ThingDef ParentName="BaseBullet">
+        <defName>MEXY_DroneBullet_LongbowHE</defName>
+        <thingClass>MiliraExpandedXY.LongbowHighExplosive_Bullet</thingClass>
+        <label>Longbow High Explosive</label>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <damageAmountBase>16</damageAmountBase>
+            <armorPenetrationBase>0.45</armorPenetrationBase>
+            <stoppingPower>3.5</stoppingPower>
+            <speed>120</speed>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/temp/PLongbow</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <color>(1, 0.92, 0.55, 1)</color>
+            <drawSize>2, 2</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <!-- Mechanism projectile: LongbowCluster_Bullet + delayed clustered MEXY_Heliolysis bursts. -->
+    <ThingDef ParentName="BaseBullet">
+        <defName>MEXY_DroneBullet_LongbowCluster</defName>
+        <thingClass>MiliraExpandedXY.LongbowCluster_Bullet</thingClass>
+        <label>Longbow Cluster</label>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <damageAmountBase>16</damageAmountBase>
+            <armorPenetrationBase>0.45</armorPenetrationBase>
+            <stoppingPower>3.5</stoppingPower>
+            <speed>120</speed>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/temp/PLongbow</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <color>(1, 0.92, 0.55, 1)</color>
+            <drawSize>2, 2</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <!-- Mechanism projectile: SonicSuppressionDroneBullet + MEXY_SonicSuppression. -->
+    <ThingDef ParentName="BaseBullet">
+        <defName>MEXY_DroneBullet_SonicSuppression</defName>
+        <thingClass>MiliraExpandedXY.SonicSuppressionDroneBullet</thingClass>
+        <label>Sonic Suppression Round</label>
+        <projectile>
+            <damageDef>MEXY_SolarErosion</damageDef>
+            <damageAmountBase>0</damageAmountBase>
+            <armorPenetrationBase>0</armorPenetrationBase>
+            <stoppingPower>0</stoppingPower>
+            <speed>120</speed>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/temp/PSonic</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <color>(1, 0.92, 0.55, 1)</color>
+            <drawSize>2, 2</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <!-- Mechanism projectile: folded-space programmed gravity trail for Skyfall - Longsky Arrow. -->
+    <ThingDef ParentName="BaseBullet">
+        <defName>MEXY_DroneBullet_SkyfallLongSkyArrow</defName>
+        <thingClass>MiliraExpandedXY.GravityWellTrailProjectile</thingClass>
+        <label>Skyfall Longsky Arrow</label>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <explosionRadius>2.5</explosionRadius>
+            <damageAmountBase>100</damageAmountBase>
+            <armorPenetrationBase>2</armorPenetrationBase>
+            <stoppingPower>0</stoppingPower>
+            <speed>800</speed>
+            <soundExplode>Explosion_Bomb</soundExplode>
+            <flyOverhead>false</flyOverhead>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/temp/PSkyarrow</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <color>(1, 0.92, 0.55, 1)</color>
+            <drawSize>2, 2</drawSize>
+        </graphicData>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <useSpeed>true</useSpeed>
+                <useRandomTimeOffset>false</useRandomTimeOffset>
+                <useRandomTargetOffset>false</useRandomTargetOffset>
+                <trackFleckInfos />
+                <gravityTrailMoteDef>MEXY_FoldedSpaceAccelerator_TrailMote</gravityTrailMoteDef>
+                <gravityTrailWidth>0.3</gravityTrailWidth>
+                <gravityTrailHoldTicks>0</gravityTrailHoldTicks>
+                <gravityTrailFadeTicks>60</gravityTrailFadeTicks>
+                <gravityTrailMinRefraction>-0.25</gravityTrailMinRefraction>
+                <gravityTrailPenetrationBudget>125</gravityTrailPenetrationBudget>
+                <gravityTrailCellCost>0</gravityTrailCellCost>
+                <gravityTrailPawnCost>0</gravityTrailPawnCost>
+                <gravityTrailBuildingCost>0</gravityTrailBuildingCost>
+                <gravityTrailMiniExplosionRadius>0.5</gravityTrailMiniExplosionRadius>
+                <gravityTrailMiniExplosionDamage>3</gravityTrailMiniExplosionDamage>
+                <gravityTrailMiniExplosionArmorPenetration>0</gravityTrailMiniExplosionArmorPenetration>
+                <gravityTrailMaxDistance>60</gravityTrailMaxDistance>
+                <gravityTrailInterceptProjectiles>true</gravityTrailInterceptProjectiles>
+                <gravityTrailProgrammedSingleHit>true</gravityTrailProgrammedSingleHit>
+                <gravityTrailProgrammedDamagePoolMultiplier>1</gravityTrailProgrammedDamagePoolMultiplier>
+                <gravityTrailProgrammedDamageDef>MEXY_FoldedSpaceKineticMapping</gravityTrailProgrammedDamageDef>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <!-- Mechanism projectile: force-field decay payload against vanilla shields. -->
+    <ThingDef ParentName="BaseBullet">
+        <defName>MEXY_DroneBullet_ForceDecay</defName>
+        <thingClass>MiliraExpandedXY.ForceDecayDroneBullet</thingClass>
+        <label>Force Decay Round</label>
+        <projectile>
+            <damageDef>MEXY_DecayEnergy</damageDef>
+            <damageAmountBase>0</damageAmountBase>
+            <armorPenetrationBase>999</armorPenetrationBase>
+            <stoppingPower>0</stoppingPower>
+            <speed>120</speed>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/temp/PDecay</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <color>(1, 0.92, 0.55, 1)</color>
+            <drawSize>2, 2</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MoteBase">
+        <defName>MEXY_Mote_AutoPierceLine_Gold</defName>
+        <thingClass>MiliraExpandedXY.Effects.PierceEffectLine_Mote</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <drawOffscreen>true</drawOffscreen>
+        <mote>
+            <fadeInTime>0</fadeInTime>
+            <solidTime>99999</solidTime>
+            <fadeOutTime>0</fadeOutTime>
+            <growthRate>0</growthRate>
+        </mote>
+        <graphicData>
+            <renderQueue>9910</renderQueue>
+            <texPath>MiliraExpandedXY/Effect/drone/PE2Gold</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(1, 1)</drawSize>
+            <color>(1, 1, 1, 1)</color>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MoteBase">
+        <defName>MEXY_Mote_AutoPierceLine_Red</defName>
+        <thingClass>MiliraExpandedXY.Effects.PierceEffectLine_Mote</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <drawOffscreen>true</drawOffscreen>
+        <mote>
+            <fadeInTime>0</fadeInTime>
+            <solidTime>99999</solidTime>
+            <fadeOutTime>0</fadeOutTime>
+            <growthRate>0</growthRate>
+        </mote>
+        <graphicData>
+            <renderQueue>9910</renderQueue>
+            <texPath>MiliraExpandedXY/Effect/drone/PE2Red</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(1, 1)</drawSize>
+            <color>(1, 1, 1, 1)</color>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MoteBase">
+        <defName>MEXY_Mote_ScythePierceLine_Gold</defName>
+        <thingClass>MiliraExpandedXY.Effects.ScythePierceEffectLine_Mote</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <drawOffscreen>true</drawOffscreen>
+        <mote>
+            <fadeInTime>0</fadeInTime>
+            <solidTime>99999</solidTime>
+            <fadeOutTime>0</fadeOutTime>
+            <growthRate>0</growthRate>
+        </mote>
+        <graphicData>
+            <renderQueue>9910</renderQueue>
+            <texPath>MiliraExpandedXY/Effect/drone/PE2Gold</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(1, 1)</drawSize>
+            <color>(1, 1, 1, 1)</color>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MoteBase">
+        <defName>MEXY_Mote_ScythePierceLine_Red</defName>
+        <thingClass>MiliraExpandedXY.Effects.ScythePierceEffectLine_Mote</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <drawOffscreen>true</drawOffscreen>
+        <mote>
+            <fadeInTime>0</fadeInTime>
+            <solidTime>99999</solidTime>
+            <fadeOutTime>0</fadeOutTime>
+            <growthRate>0</growthRate>
+        </mote>
+        <graphicData>
+            <renderQueue>9910</renderQueue>
+            <texPath>MiliraExpandedXY/Effect/drone/PE2Red</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(1, 1)</drawSize>
+            <color>(1, 1, 1, 1)</color>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MoteBase">
+        <defName>MEXY_Mote_ScythePierceLine_Blue</defName>
+        <thingClass>MiliraExpandedXY.Effects.ScythePierceEffectLine_Mote</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <drawOffscreen>true</drawOffscreen>
+        <mote>
+            <fadeInTime>0</fadeInTime>
+            <solidTime>99999</solidTime>
+            <fadeOutTime>0</fadeOutTime>
+            <growthRate>0</growthRate>
+        </mote>
+        <graphicData>
+            <renderQueue>9910</renderQueue>
+            <texPath>MiliraExpandedXY/Effect/drone/PE2Blue</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(1, 1)</drawSize>
+            <color>(1, 1, 1, 1)</color>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MoteBase">
+        <defName>MEXY_Mote_AutoPierceLine_Blue</defName>
+        <thingClass>MiliraExpandedXY.Effects.PierceEffectLine_Mote</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <drawOffscreen>true</drawOffscreen>
+        <mote>
+            <fadeInTime>0</fadeInTime>
+            <solidTime>99999</solidTime>
+            <fadeOutTime>0</fadeOutTime>
+            <growthRate>0</growthRate>
+        </mote>
+        <graphicData>
+            <renderQueue>9910</renderQueue>
+            <texPath>MiliraExpandedXY/Effect/drone/PE2Blue</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(1, 1)</drawSize>
+            <color>(1, 1, 1, 1)</color>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MoteBase">
+        <defName>MEXY_Mote_AutoPierceHit_Gold</defName>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <drawOffscreen>true</drawOffscreen>
+        <mote>
+            <fadeInTime>0</fadeInTime>
+            <solidTime>0.08</solidTime>
+            <fadeOutTime>0.25</fadeOutTime>
+            <growthRate>0</growthRate>
+        </mote>
+        <graphicData>
+            <renderQueue>9901</renderQueue>
+            <texPath>MiliraExpandedXY/Effect/drone/PEHitGold</texPath>
+            <graphicClass>Graphic_Mote</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(5, 5)</drawSize>
+            <color>(1, 1, 1, 1)</color>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MoteBase">
+        <defName>MEXY_Mote_AutoPierceHit_Red</defName>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <drawOffscreen>true</drawOffscreen>
+        <mote>
+            <fadeInTime>0</fadeInTime>
+            <solidTime>0.08</solidTime>
+            <fadeOutTime>0.25</fadeOutTime>
+            <growthRate>0</growthRate>
+        </mote>
+        <graphicData>
+            <renderQueue>9901</renderQueue>
+            <texPath>MiliraExpandedXY/Effect/drone/PEHitRed</texPath>
+            <graphicClass>Graphic_Mote</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(5, 5)</drawSize>
+            <color>(1, 1, 1, 1)</color>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MoteBase">
+        <defName>MEXY_Mote_AutoPierceHit_Blue</defName>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <drawOffscreen>true</drawOffscreen>
+        <mote>
+            <fadeInTime>0</fadeInTime>
+            <solidTime>0.08</solidTime>
+            <fadeOutTime>0.25</fadeOutTime>
+            <growthRate>0</growthRate>
+        </mote>
+        <graphicData>
+            <renderQueue>9901</renderQueue>
+            <texPath>MiliraExpandedXY/Effect/drone/PEHitBlue</texPath>
+            <graphicClass>Graphic_Mote</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(5, 5)</drawSize>
+            <color>(1, 1, 1, 1)</color>
+        </graphicData>
+    </ThingDef>
+
+
+    <ThingDef ParentName="MoteBase">
+        <defName>MEXY_Mote_ForceDecayWave</defName>
+        <thingClass>MiliraExpandedXY.Effects.ForceDecayWave_Mote</thingClass>
+        <altitudeLayer>LightingOverlay</altitudeLayer>
+        <drawOffscreen>true</drawOffscreen>
+        <mote>
+            <fadeInTime>0.1</fadeInTime>
+            <solidTime>0.1</solidTime>
+            <fadeOutTime>0.3</fadeOutTime>
+        </mote>
+        <graphicData>
+            <texPath>Things/Mote/RedLineGlow</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteMultiplyAddCircular</shaderType>
+            <shaderParameters>
+                <_DistortionTex>/Things/Mote/RadiationDistortion_A</_DistortionTex>
+                <_texAScale>0.5</_texAScale>
+                <_texBScale>2</_texBScale>
+                <_texAScrollSpeed>0</_texAScrollSpeed>
+                <_texBScrollSpeed>-0.4</_texBScrollSpeed>
+                <_Intensity>0.5</_Intensity>
+                <_InnerFadeAmount>0</_InnerFadeAmount>
+                <_DistortionIntensity>0.5</_DistortionIntensity>
+                <_TexAScaleDivisorPerProgress>1.5</_TexAScaleDivisorPerProgress>
+            </shaderParameters>
+            <drawSize>(1, 1)</drawSize>
+            <color>(0.25, 0.85, 1, .85)</color>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MoteBase">
+        <defName>MEXY_ForceDecayFlashShieldBreak</defName>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <thingClass>MoteAttached</thingClass>
+        <mote>
+            <fadeInTime>0.06</fadeInTime>
+            <solidTime>0.1</solidTime>
+            <fadeOutTime>0.5</fadeOutTime>
+        </mote>
+        <graphicData>
+            <texPath>Things/Mote/ShieldBubble_BrokenFlash</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <color>(0.25, 0.85, 1, .85)</color>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MoteBase">
+        <defName>MEXY_ForceDecayCracksShieldBreak</defName>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <thingClass>MoteAttached</thingClass>
+        <mote>
+            <fadeInTime>0.01</fadeInTime>
+            <solidTime>0.2</solidTime>
+            <fadeOutTime>0.03</fadeOutTime>
+        </mote>
+        <graphicData>
+            <texPath>Things/Mote/ShieldBubble_BrokenCracks</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <color>(0.25, 0.85, 1, .85)</color>
+        </graphicData>
+    </ThingDef>
+
+</Defs>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <MEXY_StandardMatterUnit.label>标准物质单元</MEXY_StandardMatterUnit.label>
+  <MEXY_HighEnergyMatterUnit.label>高能物质单元</MEXY_HighEnergyMatterUnit.label>
+  <MEXY_HighEnergyMatterUnit.description>被静滞约束的高能物质单元，可作为先进设备和武装系统的高密度能量材料。</MEXY_HighEnergyMatterUnit.description>
+  <MEXY_LifeEssenceUnit.label>生命源质</MEXY_LifeEssenceUnit.label>
+  <MEXY_LifeEssenceUnit.description>凝缩的生命源质单位。可作为基因培育装置的消耗材料，也可像普通医药一样用于医疗。</MEXY_LifeEssenceUnit.description>
+  <MEXY_CultivatedXenogerm.label>培育异种胚</MEXY_CultivatedXenogerm.label>
+  <MEXY_CultivatedXenogerm.description>由选定基因培育出的可植入异种胚。它可以包含多组基因模板，并在植入时一次性写入。</MEXY_CultivatedXenogerm.description>
+  <MEXY_StandardMemoryStorageUnit.label>&#26631;&#20934;&#35760;&#24518;&#23384;&#20648;&#21333;&#20803;</MEXY_StandardMemoryStorageUnit.label>
+  <MEXY_StandardMemoryStorageUnit.description>&#29992;&#20110;&#23384;&#20648;&#25216;&#33021;&#35760;&#24518;&#30340;&#26631;&#20934;&#21333;&#20803;. &#21487;&#30001; pawn &#20351;&#29992;&#20197;&#33719;&#24471;&#20854;&#20013;&#30340;&#25216;&#33021;&#32463;&#39564;.</MEXY_StandardMemoryStorageUnit.description>
+  <MEXY_SoulAscensionSynchronizer.label>&#28789;&#39746;&#19978;&#34892;&#21516;&#27493;&#35013;&#32622;</MEXY_SoulAscensionSynchronizer.label>
+  <MEXY_SoulAscensionSynchronizer.description>&#19968;&#31181;&#21487;&#36890;&#36807;&#25163;&#26415;&#26893;&#20837;&#30340;&#21516;&#27493;&#35013;&#32622;&#65292;&#29992;&#20110;&#31283;&#23450;&#24847;&#35782;&#24182;&#22312;&#28304;&#36136;&#22521;&#32946;&#22797;&#27963;&#26102;&#20445;&#30041;&#25216;&#33021;&#35760;&#24518;&#12290;</MEXY_SoulAscensionSynchronizer.description>
+  <MEXY_ResonanceImplant.label>共振芯片</MEXY_ResonanceImplant.label>
+  <MEXY_ResonanceImplant.description>可通过手术植入的紧凑共振芯片，用于将启灵神经共振转化为重力无人机的专用载机容量。植入后，其搭载的无人机配置与行为设置可以在米莉拉通用工作台处修改。</MEXY_ResonanceImplant.description>
+</LanguageData>

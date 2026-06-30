@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="MEXY_ApparelBaseNoQuality">
+        <defName>MEXY_EidolonSigil</defName>
+        <label>Eidolon Sigil</label>
+        <description>A mystical sigil infused with regenerative energy that can bestow miraculous healing powers upon allies. The sigil channels the power of Miracle Crystals to grant rapid regeneration to wounded targets.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Apparel/SancticGuard</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1</drawSize>
+        </graphicData>
+        <recipeMaker Inherit="false">
+            <recipeUsers Inherit="false" />
+        </recipeMaker>
+        <costList>
+            <ComponentSpacer>2</ComponentSpacer>
+            <MEXY_GravilatticeAlloy>30</MEXY_GravilatticeAlloy>
+            <MEXY_MiracleCrystal>3</MEXY_MiracleCrystal>
+        </costList>
+        <statBases>
+            <WorkToMake>10000</WorkToMake>
+        </statBases>
+        <equippedStatOffsets>
+            <RestFallRateFactor>-0.2</RestFallRateFactor>
+            <JoyFallRateFactor>-0.2</JoyFallRateFactor>
+            <MedicalTendQuality>0.5</MedicalTendQuality>
+        </equippedStatOffsets>
+        <apparel>
+            <layers>
+                <li>MEXY_Sigil</li>
+            </layers>
+        </apparel>
+        <comps>
+            <li Class="MiliraExpandedXY.SharedChargeGizmoComp_Props">
+                <maxCharges>80</maxCharges>
+                <initialCharges>30</initialCharges>
+                <ammoDef>MEXY_MiracleCrystal</ammoDef>
+                <chargesPerAmmo>10</chargesPerAmmo>
+                <overchargeStrategy>Refuse</overchargeStrategy>
+                <baseReloadTicks>30</baseReloadTicks>
+                <soundReload>Standard_Reload</soundReload>
+                <hotKey>Misc5</hotKey>
+                <chargeNoun>charge</chargeNoun>
+                <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+                <maxReloadConfigurable>true</maxReloadConfigurable>
+                <showResourceBar>true</showResourceBar>
+                <verbGizmoDesc>Miracle Crystal powered healing system with regeneration enhancement.</verbGizmoDesc>
+                <verbGizmoOverrideColor>(0.2,1,0.2)</verbGizmoOverrideColor>
+                
+                <gizmos>
+                    <li Class="MiliraExpandedXY.RegenerationGizmoEntry">
+                        <labelKey>MEXY_EidolonSigil_Regeneration</labelKey>
+                        <descKey>MEXY_EidolonSigil_Regeneration_Desc</descKey>
+                        <iconPath>MiliraExpandedXY/Item/MiracleCrystal</iconPath>
+                        <chargeCost>10</chargeCost>
+                        <range>20</range>
+                        <regenerationAmount>50</regenerationAmount>
+                        <order>995</order>
+                        <jobTicks>60</jobTicks>
+                    </li>
+                    <li Class="MiliraExpandedXY.BandageWoundsGizmoEntry">
+                        <labelKey>MEXY_EidolonSigil_BandageWounds</labelKey>
+                        <descKey>MEXY_EidolonSigil_BandageWounds_Desc</descKey>
+                        <iconPath>MiliraExpandedXY/Item/MiracleCrystal</iconPath>
+                        <chargeCost>2</chargeCost>
+                        <range>80</range>
+                        <minTendQuality>2.0</minTendQuality>
+                        <maxTendQuality>4.0</maxTendQuality>
+                        <order>994</order>
+                        <jobTicks>1</jobTicks>
+                    </li>
+                    <li Class="MiliraExpandedXY.RestoreVitalityGizmoEntry">
+                        <labelKey>MEXY_EidolonSigil_RestoreVitality</labelKey>
+                        <descKey>MEXY_EidolonSigil_RestoreVitality_Desc</descKey>
+                        <iconPath>MiliraExpandedXY/Item/MiracleCrystal</iconPath>
+                        <chargeCost>4</chargeCost>
+                        <range>20</range>
+                        <moodBonus>20</moodBonus>
+                        <moodDurationHours>24</moodDurationHours>
+                        <order>993</order>
+                        <jobTicks>120</jobTicks>
+                    </li>
+                    <li Class="MiliraExpandedXY.AccelerateCropsGizmoEntry">
+                        <labelKey>MEXY_EidolonSigil_AccelerateCrops</labelKey>
+                        <descKey>MEXY_EidolonSigil_AccelerateCrops_Desc</descKey>
+                        <iconPath>MiliraExpandedXY/Item/MiracleCrystal</iconPath>
+                        <chargeCost>5</chargeCost>
+                        <range>15</range>
+                        <accelerationRadius>4</accelerationRadius>
+                        <totalGrowthDays>80</totalGrowthDays>
+                        <order>992</order>
+                        <jobTicks>240</jobTicks>
+                    </li>
+                </gizmos>
+            </li>
+        </comps>
+    </ThingDef>
+
+</Defs>

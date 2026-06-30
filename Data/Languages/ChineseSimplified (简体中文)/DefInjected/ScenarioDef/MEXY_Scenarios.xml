@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Milira's Solitary Travel Adventure -->
+  <MEXY_Scenarios.label>米莉拉探索队</MEXY_Scenarios.label>
+  <!-- EN: The daily drifting clouds and the rising and setting of the sun eventually become tiresome. After reading all the books in the library, the young Milira decides to leave the Cradol where she has lived for over a century and go to the ground to explore the things described in the books alone. -->
+  <MEXY_Scenarios.description>来自卡利多的探索队</MEXY_Scenarios.description>
+  <!-- EN: The daily drifting clouds and the rising and setting of the sun eventually become tiresome. After reading all the books in the library, the young Milira decides to leave the Cradol where she has lived for over a century and go to the ground to explore the things described in the books alone. -->
+  <MEXY_Scenarios.scenario.description>来自卡利多的探索队</MEXY_Scenarios.scenario.description>
+  <!-- EN: Milira's Solitary Travel Adventure -->
+  <MEXY_Scenarios.scenario.name>米莉拉探索队</MEXY_Scenarios.scenario.name>
+  <!-- EN: The young Milira leaves Cradol and heads to the ground alone. -->
+  <MEXY_Scenarios.scenario.summary>来自卡利多的探索队</MEXY_Scenarios.scenario.summary>
+
+  <MEXY_Scenarios_HighVoidSignal.label>米莉拉探索队：虚空信号</MEXY_Scenarios_HighVoidSignal.label>
+  <MEXY_Scenarios_HighVoidSignal.description>一支来自卡利多的先遣探索队，降落在虚空浓度异常浓厚且机械族信号极强的星球区域。</MEXY_Scenarios_HighVoidSignal.description>
+  <MEXY_Scenarios_HighVoidSignal.scenario.description>一支来自卡利多的先遣探索队，降落在虚空浓度异常浓厚且机械族信号极强的星球区域。</MEXY_Scenarios_HighVoidSignal.scenario.description>
+  <MEXY_Scenarios_HighVoidSignal.scenario.name>米莉拉探索队：虚空信号</MEXY_Scenarios_HighVoidSignal.scenario.name>
+  <MEXY_Scenarios_HighVoidSignal.scenario.summary>装备充足的米莉拉先遣队，面对持续累积的异象威胁。</MEXY_Scenarios_HighVoidSignal.scenario.summary>
+  
+</LanguageData>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- Codex window -->
+  <MEXY_Codex_WindowTitle>Codex</MEXY_Codex_WindowTitle>
+  <MEXY_Codex_OpenButton>Codex</MEXY_Codex_OpenButton>
+  <MEXY_Codex_TabDefault>Default</MEXY_Codex_TabDefault>
+  <MEXY_Codex_TabRecords>Records</MEXY_Codex_TabRecords>
+  <MEXY_Codex_SelectEntryHint>Select an entry from the list to view details.</MEXY_Codex_SelectEntryHint>
+  <MEXY_Codex_All>All</MEXY_Codex_All>
+  <MEXY_Codex_FilterDefaultInfo>Default view: entries in current category.</MEXY_Codex_FilterDefaultInfo>
+  <MEXY_Codex_FilterRecordsInfo>Unlocked in this category: {0}/{1} ({2})</MEXY_Codex_FilterRecordsInfo>
+  <MEXY_Codex_FilterVisibleInfo>Visible entries: {0}/{1}</MEXY_Codex_FilterVisibleInfo>
+  <MEXY_Codex_FilterUnlockedOff>Show all</MEXY_Codex_FilterUnlockedOff>
+  <MEXY_Codex_FilterUnlockedOn>Unlocked only</MEXY_Codex_FilterUnlockedOn>
+  <MEXY_Codex_FilterFavoriteOff>Show favorites</MEXY_Codex_FilterFavoriteOff>
+  <MEXY_Codex_FilterFavoriteOn>Favorites only</MEXY_Codex_FilterFavoriteOn>
+  <MEXY_Codex_SortLabelAsc>Name ↑</MEXY_Codex_SortLabelAsc>
+  <MEXY_Codex_SortLabelDesc>Name ↓</MEXY_Codex_SortLabelDesc>
+  <MEXY_Codex_SortDiscovery>Discovery</MEXY_Codex_SortDiscovery>
+  <MEXY_Codex_SortFavorite>Favorites</MEXY_Codex_SortFavorite>
+
+  <!-- Detail and description -->
+  <MEXY_Codex_DetailName>Name: {0}</MEXY_Codex_DetailName>
+  <MEXY_Codex_ItemDescription>Item description</MEXY_Codex_ItemDescription>
+  <MEXY_Codex_TotalTimesLit>Total times discovered: {0}</MEXY_Codex_TotalTimesLit>
+  <MEXY_Codex_AdditionalIntroLabel>Additional introduction</MEXY_Codex_AdditionalIntroLabel>
+  <MEXY_Codex_NoDescription>—</MEXY_Codex_NoDescription>
+  <MEXY_Codex_LocalDiscovery>Discovered in this save: {0} {1}</MEXY_Codex_LocalDiscovery>
+  <MEXY_Codex_LocalUnlockedStatus>Discovered in this save.</MEXY_Codex_LocalUnlockedStatus>
+  <MEXY_Codex_LocalLockedStatus>Not discovered in this save.</MEXY_Codex_LocalLockedStatus>
+  <MEXY_Codex_AnimalNameTags>{0} - {1}</MEXY_Codex_AnimalNameTags>
+  <MEXY_Codex_AnimalIntroLabel>Introduction</MEXY_Codex_AnimalIntroLabel>
+  <MEXY_Codex_AnimalAdultMeatAmount>Butcher meat amount (adult): {0}</MEXY_Codex_AnimalAdultMeatAmount>
+  <MEXY_Codex_AnimalAdultLeatherAmount>Butcher leather amount (adult): {0}</MEXY_Codex_AnimalAdultLeatherAmount>
+  <MEXY_Codex_AnimalDailyNutritionConsumed>Daily nutrition consumed: {0}</MEXY_Codex_AnimalDailyNutritionConsumed>
+  <MEXY_Codex_AnimalGrowthTimeToAdult>Time to adulthood: {0}</MEXY_Codex_AnimalGrowthTimeToAdult>
+  <MEXY_Codex_AnimalDays>{0} days</MEXY_Codex_AnimalDays>
+  <MEXY_Codex_AnimalAdultDailyMeatNutrition>Daily meat gain (adult, nutrition): {0}</MEXY_Codex_AnimalAdultDailyMeatNutrition>
+  <MEXY_Codex_AnimalAdultDailyNutritionLoss>Daily nutrition loss (adult): {0}</MEXY_Codex_AnimalAdultDailyNutritionLoss>
+  <MEXY_Codex_AnimalProductsHeader>Products</MEXY_Codex_AnimalProductsHeader>
+  <MEXY_Codex_AnimalProductName>Product: {0}</MEXY_Codex_AnimalProductName>
+  <MEXY_Codex_AnimalProductAmount>Yield: {0}</MEXY_Codex_AnimalProductAmount>
+  <MEXY_Codex_AnimalProductFrequency>Frequency: {0}</MEXY_Codex_AnimalProductFrequency>
+  <MEXY_Codex_AnimalProductAverageDaily>Average daily yield: {0}</MEXY_Codex_AnimalProductAverageDaily>
+  <MEXY_Codex_AnimalProductEveryDays>every {0} days</MEXY_Codex_AnimalProductEveryDays>
+  <MEXY_Codex_AnimalNoProducts>No regular harvestable products</MEXY_Codex_AnimalNoProducts>
+  <MEXY_Codex_AnimalNoTags>No tags</MEXY_Codex_AnimalNoTags>
+  <MEXY_Codex_AnimalNoMeatAmount>—</MEXY_Codex_AnimalNoMeatAmount>
+
+  <!-- Discovery records -->
+  <MEXY_Codex_RecordsHeader>Discovery records:</MEXY_Codex_RecordsHeader>
+  <MEXY_Codex_NoRecords>No records.</MEXY_Codex_NoRecords>
+  <MEXY_Codex_DataLost>Data lost</MEXY_Codex_DataLost>
+  <MEXY_Codex_RecordAtBiome>Recorded at {0}</MEXY_Codex_RecordAtBiome>
+  <MEXY_Codex_RecordAtUnknown>Recorded at (—)</MEXY_Codex_RecordAtUnknown>
+  <MEXY_Codex_RecordLine>Sector {0} · System {1} · {2} · {3} · {4}</MEXY_Codex_RecordLine>
+
+  <!-- Date format: season + day -->
+  <MEXY_Codex_DateFormat>{0} {1}</MEXY_Codex_DateFormat>
+  <MEXY_Codex_DateUnknown>—</MEXY_Codex_DateUnknown>
+
+  <!-- Save related -->
+  <MEXY_Codex_UnknownSave>Unknown Save</MEXY_Codex_UnknownSave>
+
+  <!-- Placeholder -->
+  <MEXY_Codex_UnknownEntryLabel>?</MEXY_Codex_UnknownEntryLabel>
+</LanguageData>

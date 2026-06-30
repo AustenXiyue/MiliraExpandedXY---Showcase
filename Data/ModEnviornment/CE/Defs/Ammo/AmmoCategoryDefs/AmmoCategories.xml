@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<CombatExtended.AmmoCategoryDef>
+		<defName>SolarisMatterCell</defName>
+		<label>Solaris Matter</label>
+		<labelShort>SMN</labelShort>
+		<description>The Solaris Matter Cell contains high-energy stellar material that can only be stably fired using specially engineered, ultra-dense containment. When discharged, its constrained beam continuously erodes conventional armor, granting it devastating penetration capability.</description>
+	</CombatExtended.AmmoCategoryDef>
+	<CombatExtended.AmmoCategoryDef>
+		<defName>SolarisMatterEMPCell</defName>
+		<label>Solaris Matter EMP</label>
+		<labelShort>SME</labelShort>
+		<description>By leveraging an alternative material composition and additional manufacturing cost, the EMP Matter Cell releases an electromagnetic shock reminiscent of a solar wind upon impact. While its ablative burn effect is reduced, it delivers powerful disruptive impulses that can cripple electronic systems.</description>
+	</CombatExtended.AmmoCategoryDef>
+	<CombatExtended.AmmoCategoryDef>
+		<defName>SolarisMatterOverloadCell</defName>
+		<label>Solaris Matter Overload</label>
+		<labelShort>SMO</labelShort>
+		<description>The Overload Matter Cell packs an even greater quantity of stellar material for amplified damage output. However, due to stability limits of the containment device, its beam coherence rapidly degrades, resulting in lower overall penetration despite increased raw power.</description>
+	</CombatExtended.AmmoCategoryDef>
+
+
+
+</Defs>

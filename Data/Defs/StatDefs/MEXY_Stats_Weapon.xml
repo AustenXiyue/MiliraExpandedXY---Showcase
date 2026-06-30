@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <StatDef>
+        <defName>MEXY_EnergyRefillCost</defName>
+        <label>Energy Refill Cost</label>
+        <description>Cost in tuner's energy to refill the weapon's energy</description>
+        <category>Ancot_EnergyWeapon</category>
+        <minValue>0</minValue>
+        <hideAtValue>0</hideAtValue>
+        <defaultBaseValue>0</defaultBaseValue>
+        <toStringStyle>FloatMaxThree</toStringStyle>
+        <displayPriorityInCategory>3400</displayPriorityInCategory>
+    </StatDef>
+
+</Defs> 

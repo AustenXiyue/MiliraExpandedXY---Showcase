@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- 正常配方 -->
+  <MEXY_Synthetizing_GravilatticeAlloy.label>合成重力织引钢</MEXY_Synthetizing_GravilatticeAlloy.label>
+  <MEXY_Synthetizing_GravilatticeAlloy.description>将辉钢进行致密压缩，同时蚀刻内部控制电路。</MEXY_Synthetizing_GravilatticeAlloy.description>
+  <MEXY_Synthetizing_GravilatticeAlloy.jobString>合成重力织引钢。</MEXY_Synthetizing_GravilatticeAlloy.jobString>
+  
+  <MEXY_Synthetizing_GravilatticeSilk.label>合成重力织纱</MEXY_Synthetizing_GravilatticeSilk.label>
+  <MEXY_Synthetizing_GravilatticeSilk.description>将重力织引钢和羽仿布进行复合压缩，制造高致密织物。</MEXY_Synthetizing_GravilatticeSilk.description>
+  <MEXY_Synthetizing_GravilatticeSilk.jobString>合成重力织纱。</MEXY_Synthetizing_GravilatticeSilk.jobString>
+  
+  <MEXY_Synthetizing_PsycholuxCrystal.label>合成启明晶核</MEXY_Synthetizing_PsycholuxCrystal.label>
+  <MEXY_Synthetizing_PsycholuxCrystal.description>对日凌晶进行高能射线蚀刻，从而对内部的纹路结构进行一体化成型处理。</MEXY_Synthetizing_PsycholuxCrystal.description>
+  <MEXY_Synthetizing_PsycholuxCrystal.jobString>合成启明晶核。</MEXY_Synthetizing_PsycholuxCrystal.jobString>
+  
+  <MEXY_Synthetizing_OverloadCrystal.label>合成过载晶核</MEXY_Synthetizing_OverloadCrystal.label>
+  <MEXY_Synthetizing_OverloadCrystal.description>对日凌晶进行高能射线蚀刻，初步成型后便开始注入能量。</MEXY_Synthetizing_OverloadCrystal.description>
+  <MEXY_Synthetizing_OverloadCrystal.jobString>合成过载晶核。</MEXY_Synthetizing_OverloadCrystal.jobString>
+  
+  <MEXY_Synthetizing_OracleCrystal.label>合成神谕晶核</MEXY_Synthetizing_OracleCrystal.label>
+  <MEXY_Synthetizing_OracleCrystal.description>未知(N/A)-Unknown</MEXY_Synthetizing_OracleCrystal.description>
+  <MEXY_Synthetizing_OracleCrystal.jobString>合成神谕晶核。</MEXY_Synthetizing_OracleCrystal.jobString>
+  
+  <MEXY_Synthetizing_MiracleCrystal.label>合成奇迹晶核</MEXY_Synthetizing_MiracleCrystal.label>
+  <MEXY_Synthetizing_MiracleCrystal.description>对日凌晶进行高能射线蚀刻，初步成型后便开始注入生命能量。</MEXY_Synthetizing_MiracleCrystal.description>
+  <MEXY_Synthetizing_MiracleCrystal.jobString>合成奇迹晶核。</MEXY_Synthetizing_MiracleCrystal.jobString>
+  
+  <!-- 低效配方 -->
+  <MEXY_Synthetizing_GravilatticeAlloyHC.label>合成重力织引钢(低效)</MEXY_Synthetizing_GravilatticeAlloyHC.label>
+  <MEXY_Synthetizing_GravilatticeAlloyHC.description>将辉钢进行致密压缩，同时蚀刻内部控制电路。相比于太阳熔炉内的高温环境和理想操作环境，通过万用工作台进行制作则需要消耗更多资源。</MEXY_Synthetizing_GravilatticeAlloyHC.description>
+  <MEXY_Synthetizing_GravilatticeAlloyHC.jobString>合成重力织引钢。</MEXY_Synthetizing_GravilatticeAlloyHC.jobString>
+  
+  <MEXY_Synthetizing_GravilatticeSilkHC.label>合成重力织纱(低效)</MEXY_Synthetizing_GravilatticeSilkHC.label>
+  <MEXY_Synthetizing_GravilatticeSilkHC.description>将重力织引钢和羽仿布进行复合压缩，制造高致密织物。相比于太阳熔炉内的高温环境和理想操作环境，通过万用工作台进行制作则需要消耗更多资源。</MEXY_Synthetizing_GravilatticeSilkHC.description>
+  <MEXY_Synthetizing_GravilatticeSilkHC.jobString>合成重力织纱。</MEXY_Synthetizing_GravilatticeSilkHC.jobString>
+  
+  <MEXY_Synthetizing_PsycholuxCrystalHC.label>合成启明晶核(低效)</MEXY_Synthetizing_PsycholuxCrystalHC.label>
+  <MEXY_Synthetizing_PsycholuxCrystalHC.description>对日凌晶进行高能射线蚀刻，从而对内部的纹路结构进行一体化成型处理。相比于太阳熔炉内的高温环境和理想操作环境，通过万用工作台进行制作则需要消耗更多资源。</MEXY_Synthetizing_PsycholuxCrystalHC.description>
+  <MEXY_Synthetizing_PsycholuxCrystalHC.jobString>合成启明晶核。</MEXY_Synthetizing_PsycholuxCrystalHC.jobString>
+  
+  <MEXY_Synthetizing_OverloadCrystalHC.label>合成过载晶核(低效)</MEXY_Synthetizing_OverloadCrystalHC.label>
+  <MEXY_Synthetizing_OverloadCrystalHC.description>对日凌晶进行高能射线蚀刻，初步成型后便开始注入能量。相比于太阳熔炉内的高温环境和理想操作环境，通过万用工作台进行制作则需要消耗更多资源。</MEXY_Synthetizing_OverloadCrystalHC.description>
+  <MEXY_Synthetizing_OverloadCrystalHC.jobString>合成过载晶核。</MEXY_Synthetizing_OverloadCrystalHC.jobString>
+  
+  <MEXY_Synthetizing_MiracleCrystalHC.label>合成奇迹晶核(低效)</MEXY_Synthetizing_MiracleCrystalHC.label>
+  <MEXY_Synthetizing_MiracleCrystalHC.description>对日凌晶进行高能射线蚀刻，初步成型后便开始注入生命能量。相比于太阳熔炉内的高温环境和理想操作环境，通过万用工作台进行制作则需要消耗更多资源。</MEXY_Synthetizing_MiracleCrystalHC.description>
+  <MEXY_Synthetizing_MiracleCrystalHC.jobString>合成奇迹晶核。</MEXY_Synthetizing_MiracleCrystalHC.jobString>
+
+  <MEXY_Synthetizing_HighEnergyMatterUnitHC.label>合成高能物质单元(低效)</MEXY_Synthetizing_HighEnergyMatterUnitHC.label>
+  <MEXY_Synthetizing_HighEnergyMatterUnitHC.description>将标准物质单元稳定为高能物质单元。相比标准物质重组，通过万用工作台进行制作需要消耗更多资源。</MEXY_Synthetizing_HighEnergyMatterUnitHC.description>
+  <MEXY_Synthetizing_HighEnergyMatterUnitHC.jobString>合成高能物质单元。</MEXY_Synthetizing_HighEnergyMatterUnitHC.jobString>
+  <MEXY_Synthetizing_MiracleCrystal_LifeEssence.label>&#21512;&#25104;&#22855;&#36857;&#26230;&#26680;&#65288;&#29983;&#21629;&#28304;&#36136;&#65289;</MEXY_Synthetizing_MiracleCrystal_LifeEssence.label>
+  <MEXY_Synthetizing_MiracleCrystal_LifeEssence.description>&#23545;&#26085;&#20940;&#26230;&#36827;&#34892;&#39640;&#33021;&#23556;&#32447;&#34432;&#21051;&#65292;&#21021;&#27493;&#25104;&#22411;&#21518;&#27880;&#20837;&#20957;&#32553;&#30340;&#29983;&#21629;&#28304;&#36136;&#12290;</MEXY_Synthetizing_MiracleCrystal_LifeEssence.description>
+  <MEXY_Synthetizing_MiracleCrystal_LifeEssence.jobString>&#21512;&#25104;&#22855;&#36857;&#26230;&#26680;&#12290;</MEXY_Synthetizing_MiracleCrystal_LifeEssence.jobString>
+</LanguageData>

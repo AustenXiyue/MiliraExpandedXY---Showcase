@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="EtherealThingBase">
+    <defName>MEXY_TacticalGear_ActiveWarmup</defName>
+    <label>tactical module warmup</label>
+    <thingClass>MiliraExpandedXY.Drone.Carrier.TacticalActiveWarmupThing</thingClass>
+    <selectable>false</selectable>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <drawOffscreen>true</drawOffscreen>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Mote/Transparent</texPath>
+      <shaderType>Transparent</shaderType>
+      <drawSize>1</drawSize>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="EtherealThingBase">
+    <defName>MEXY_TacticalGear_DawnLight</defName>
+    <label>dawn tactical light</label>
+    <thingClass>MiliraExpandedXY.Drone.Carrier.TacticalDawnLight</thingClass>
+    <selectable>false</selectable>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <drawOffscreen>true</drawOffscreen>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+      <texPath>Things/Ethereal/PsychicShieldRipples</texPath>
+      <shaderType>Transparent</shaderType>
+      <color>(255,245,180,0.18)</color>
+      <drawSize>10</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>18</glowRadius>
+        <glowColor>(255,245,190,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="EtherealThingBase">
+    <defName>MEXY_TacticalGear_Skyfire</defName>
+    <label>tactical skyfire</label>
+    <thingClass>MiliraExpandedXY.Drone.Carrier.TacticalSkyfire</thingClass>
+    <selectable>false</selectable>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <drawOffscreen>true</drawOffscreen>
+    <graphicData>
+      <graphicClass>Graphic_Flicker</graphicClass>
+      <texPath>Things/Special/Fire</texPath>
+      <shaderType>MoteGlow</shaderType>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>3</glowRadius>
+        <glowColor>(255,150,55,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

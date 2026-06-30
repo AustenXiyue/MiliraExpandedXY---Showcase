@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <JobDef>
+        <defName>MEXY_OracleResurrect</defName>
+        <driverClass>MiliraExpandedXY.ResurrectMiracle_JobDriver</driverClass>
+        <reportString>resurrecting TargetA.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_OracleResurrectRemote</defName>
+        <driverClass>MiliraExpandedXY.ResurrectMiracleRemote_JobDriver</driverClass>
+        <reportString>remotely resurrecting TargetA.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_TeleportPawnRemote</defName>
+        <driverClass>MiliraExpandedXY.TeleportPawnRemote_JobDriver</driverClass>
+        <reportString>teleporting TargetA to TargetB.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_PlaceGuardshieldRemote</defName>
+        <driverClass>MiliraExpandedXY.PlaceGuardshieldRemote_JobDriver</driverClass>
+        <reportString>placing guardshield at TargetA.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_GrantDamageAbsorberRemote</defName>
+        <driverClass>MiliraExpandedXY.GrantDamageAbsorberRemote_JobDriver</driverClass>
+        <reportString>granting damage absorber to TargetA.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_GrantRegenerationRemote</defName>
+        <driverClass>MiliraExpandedXY.GrantRegenerationRemote_JobDriver</driverClass>
+        <reportString>granting regeneration to TargetA.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_BandageWoundsRemote</defName>
+        <driverClass>MiliraExpandedXY.BandageWoundsRemote_JobDriver</driverClass>
+        <reportString>bandaging wounds of TargetA.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_RestoreVitalityRemote</defName>
+        <driverClass>MiliraExpandedXY.RestoreVitalityRemote_JobDriver</driverClass>
+        <reportString>restoring vitality of TargetA.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_AccelerateCropsRemote</defName>
+        <driverClass>MiliraExpandedXY.AccelerateCropsRemote_JobDriver</driverClass>
+        <reportString>accelerating crop growth at TargetA.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_OperatePlanetaryMatterExtractor</defName>
+        <driverClass>MiliraExpandedXY.OperatePlanetaryMatterExtractor_JobDriver</driverClass>
+        <reportString>operating TargetA.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_OperateDeepVeinExtractor</defName>
+        <driverClass>MiliraExpandedXY.OperateDeepVeinExtractor_JobDriver</driverClass>
+        <reportString>operating TargetA.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_EditDroneCarrier</defName>
+        <driverClass>MiliraExpandedXY.Drone.Carrier.JobDriver_EditDroneCarrier</driverClass>
+        <reportString>editing drone carrier at TargetA.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_EditTacticalGear</defName>
+        <driverClass>MiliraExpandedXY.Drone.Carrier.JobDriver_EditTacticalGear</driverClass>
+        <reportString>editing tactical gear at TargetA.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_TacticalGear_Heal</defName>
+        <driverClass>MiliraExpandedXY.Drone.Carrier.JobDriver_TacticalGearHeal</driverClass>
+        <reportString>activating tactical healing module on TargetA.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_TacticalGear_Reload</defName>
+        <driverClass>MiliraExpandedXY.Drone.Carrier.JobDriver_ReloadTacticalGear</driverClass>
+        <reportString>loading tactical module materials.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_DroneCarrier_RefillEnergy</defName>
+        <driverClass>MiliraExpandedXY.Drone.Carrier.JobDriver_LoadWearableEnergyFuel</driverClass>
+        <reportString>loading drone carrier energy fuel.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_TacticalGear_RefillEnergy</defName>
+        <driverClass>MiliraExpandedXY.Drone.Carrier.JobDriver_LoadWearableEnergyFuel</driverClass>
+        <reportString>loading tactical gear energy fuel.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_UseStandardMemoryStorageUnit</defName>
+        <driverClass>MiliraExpandedXY.Buildings.JobDriver_UseStandardMemoryStorageUnit</driverClass>
+        <reportString>using TargetA.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_EnterEssenceCultivationPod</defName>
+        <driverClass>MiliraExpandedXY.Buildings.JobDriver_EnterEssenceCultivationPod</driverClass>
+        <reportString>entering TargetA.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_LoadCorpseToEssenceCultivationPod</defName>
+        <driverClass>MiliraExpandedXY.Buildings.JobDriver_LoadCorpseToEssenceCultivationPod</driverClass>
+        <reportString>loading TargetA into TargetB.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_LoadPawnToEssenceCultivationPod</defName>
+        <driverClass>MiliraExpandedXY.Buildings.JobDriver_LoadPawnToEssenceCultivationPod</driverClass>
+        <reportString>loading TargetA into TargetB.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef MayRequire="Ludeon.RimWorld.Biotech">
+        <defName>MEXY_EnterGeneComprehensiveAnalyzer</defName>
+        <driverClass>MiliraExpandedXY.Buildings.JobDriver_EnterGeneComprehensiveAnalyzer</driverClass>
+        <reportString>entering TargetA.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef MayRequire="Ludeon.RimWorld.Biotech">
+        <defName>MEXY_LoadCorpseToGeneComprehensiveAnalyzer</defName>
+        <driverClass>MiliraExpandedXY.Buildings.JobDriver_LoadCorpseToGeneComprehensiveAnalyzer</driverClass>
+        <reportString>loading TargetA into TargetB.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef MayRequire="Ludeon.RimWorld.Biotech">
+        <defName>MEXY_LoadPawnToGeneComprehensiveAnalyzer</defName>
+        <driverClass>MiliraExpandedXY.Buildings.JobDriver_LoadPawnToGeneComprehensiveAnalyzer</driverClass>
+        <reportString>loading TargetA into TargetB.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+    <JobDef>
+        <defName>MEXY_LoadIgnitionFuelToFusionReactor</defName>
+        <driverClass>MiliraExpandedXY.Buildings.JobDriver_LoadIgnitionFuelToFusionReactor</driverClass>
+        <reportString>loading TargetA into TargetB.</reportString>
+        <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+    </JobDef>
+
+</Defs>

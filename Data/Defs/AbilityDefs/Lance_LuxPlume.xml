@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <MiliraExpandedXY.LuxPlumeSkill_AbilityDef ParentName="MEXY_Luxplume_PawnFlyer_Base">
+        <defName>MEXY_LanceCharge_LuxPlume</defName>
+        <label>Ring Onslaught of Geironul</label>
+        <description>Phase-invert user and project multiple high-energy constructs, guiding them in a dash toward the target. At dash’s end, revert phase inversion at that location and amplify the residual energy to trigger an explosion.</description>
+        <iconPath>MiliraExpandedXY/UI/Skill/LanceCharge</iconPath>
+        <level>6</level>
+        <cooldownTicksRange>360</cooldownTicksRange>
+        <displayOrder>230</displayOrder>
+        <statBases>
+            <Ability_EntropyGain>60</Ability_EntropyGain>
+            <Ability_PsyfocusCost>0.6</Ability_PsyfocusCost>
+        </statBases>
+        <verbProperties>
+            <warmupTime>0.1</warmupTime>
+            <range>80.1</range>
+        </verbProperties>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_LanceCharge_CompAbilityEffect"></li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.AbilityVerb_ModExtension">
+                <PawnFlyer>MEXY_LanceCharge_PawnFlyer</PawnFlyer>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_AbilityLeaf_Default</nodePresetDef>
+                <mainNodeKey>MEXY_Ability_Main_LuxLance</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_LanceCharge</specificNodeKey>
+
+                <stableKey>Ability.Lance</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>EntropyGain</fieldId>
+                        <type>Float</type>
+                        <defaultFloat>60</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>psyFocusConsumption</fieldId>
+                        <type>Percent</type>
+                        <defaultFloat>1.05</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </MiliraExpandedXY.LuxPlumeSkill_AbilityDef>
+
+    <MiliraExpandedXY.LuxPlumeSkill_AbilityDef ParentName="MEXY_Luxplume_PawnFlyer_Base">
+        <defName>MEXY_LanceVolly_LuxPlume</defName>
+        <label>Legion Charge of Geironul</label>
+        <description>Project a variable number of energy lances behind you. Leap into low altitude, then after a brief charge flap user's energy wings to dash forward in concert with the lances, detonating them at the end point.</description>
+        <iconPath>MiliraExpandedXY/UI/Skill/LanceLux</iconPath>
+        <level>3</level>
+        <cooldownTicksRange>240</cooldownTicksRange>
+        <displayOrder>231</displayOrder>
+        <statBases>
+            <Ability_EntropyGain>120</Ability_EntropyGain>
+            <Ability_PsyfocusCost>0.99</Ability_PsyfocusCost>
+        </statBases>
+        <verbProperties>
+            <warmupTime>0.1</warmupTime>
+            <range>60.1</range>
+        </verbProperties>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_LanceVolly_CompAbilityEffect"></li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.AbilityVerb_ModExtension">
+                <PawnFlyer>MEXY_LanceVolly_PawnFlyer</PawnFlyer>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_AbilityLeaf_Default</nodePresetDef>
+                <mainNodeKey>MEXY_Ability_Main_LuxLance</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_LanceVolly</specificNodeKey>
+
+                <stableKey>Ability.LanceLux</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>EntropyGain</fieldId>
+                        <type>Float</type>
+                        <defaultFloat>130</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>psyFocusConsumption</fieldId>
+                        <type>Percent</type>
+                        <defaultFloat>1.545</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </MiliraExpandedXY.LuxPlumeSkill_AbilityDef>
+</Defs> 

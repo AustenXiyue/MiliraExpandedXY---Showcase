@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="BuildingBase">
+        <defName>MiliraExpandedXY_LifeEssenceExtractor</defName>
+        <label>life essence extractor</label>
+        <description>A stationary bio-extraction platform that converts stored nutrition-bearing matter into condensed life essence units.</description>
+        <thingClass>MiliraExpandedXY.Buildings.LifeEssenceExtractor_Building</thingClass>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Building/LE/LifeEssenceExtractor</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(4.5,4.5)</drawSize>
+            <drawOffset>(0,0,0.25)</drawOffset>
+        </graphicData>
+        <uiIconScale>0.85</uiIconScale>
+        <tickerType>Normal</tickerType>
+        <altitudeLayer>Building</altitudeLayer>
+        <passability>PassThroughOnly</passability>
+        <rotatable>true</rotatable>
+        <fillPercent>0.5</fillPercent>
+        <canOverlapZones>false</canOverlapZones>
+        <pathCost>35</pathCost>
+        <statBases>
+            <WorkToBuild>26000</WorkToBuild>
+            <MaxHitPoints>1800</MaxHitPoints>
+            <Cleanliness>2</Cleanliness>
+            <Flammability>0</Flammability>
+            <Beauty>2</Beauty>
+            <DeteriorationRate>0.0</DeteriorationRate>
+        </statBases>
+        <size>(3,2)</size>
+        <costList>
+            <Milira_SplendidSteel>120</Milira_SplendidSteel>
+            <Milira_FeatherThread>60</Milira_FeatherThread>
+            <Milira_SolarCrystal>8</Milira_SolarCrystal>
+            <MEXY_PsycholuxCrystal>2</MEXY_PsycholuxCrystal>
+        </costList>
+        <building>
+            <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+            <claimable>true</claimable>
+            <maxItemsInCell>1</maxItemsInCell>
+        </building>
+        <hasInteractionCell>true</hasInteractionCell>
+        <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+        <inspectorTabs>
+            <li>MiliraExpandedXY.Buildings.ITab_LifeEssenceExtractorContents</li>
+            <li>MiliraExpandedXY.Buildings.ITab_LifeEssenceExtractorMemory</li>
+            <li>ITab_Storage</li>
+        </inspectorTabs>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <designationCategory>Misc</designationCategory>
+        <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+        <researchPrerequisites>
+            <li>MEXY_GodEquation</li>
+        </researchPrerequisites>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>600</basePowerConsumption>
+                <transmitsPower>true</transmitsPower>
+            </li>
+            <li Class="CompProperties_Flickable" />
+            <li Class="MiliraExpandedXY.Buildings.CompProperties_LifeEssenceExtractor">
+                <capacity>100</capacity>
+                <outputCount>100</outputCount>
+                <conversionIntervalTicks>300</conversionIntervalTicks>
+                <nutritionPerInterval>1</nutritionPerInterval>
+                <outputThingDef>MEXY_LifeEssenceUnit</outputThingDef>
+                <blacklistDefNames />
+            </li>
+        </comps>
+        <designationHotKey>Misc6</designationHotKey>
+        <placeWorkers />
+    </ThingDef>
+
+</Defs>

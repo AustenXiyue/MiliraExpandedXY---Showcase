@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <UnfinishedCrystal.label>失能水晶</UnfinishedCrystal.label>
+  <UnfinishedCrystal.description>尚未完成的水晶。</UnfinishedCrystal.description>
+
+  <UnfinishedGravilatticeAlloy.label>未完成的致密合金</UnfinishedGravilatticeAlloy.label>
+  <UnfinishedGravilatticeAlloy.description>尚未锻造完成的致密合金</UnfinishedGravilatticeAlloy.description>
+  
+  <MEXY_PsycholuxCrystal.label>启明晶核</MEXY_PsycholuxCrystal.label>
+  <MEXY_PsycholuxCrystal.description>通过将日凌晶置于极端高能环境，利用特定频率的高能射线照射，进而加工而成的特殊晶体，内部存在数百层由共振蚀刻制造的纹路，赋予该晶核极端的稳定性质和对知性意识体的亲和。\n\n使用后可以赋予或强化使用者的灵能力量。</MEXY_PsycholuxCrystal.description>
+  
+  <MEXY_OverloadCrystal.label>过载晶核</MEXY_OverloadCrystal.label>
+  <MEXY_OverloadCrystal.description>制造工序与启明晶核类似，但由于内部的纹路结构被大幅度简化，取而代之的是充盈的能量通过特定的能量回路进行输导，拥有心灵共振能力的设备可以在经过调频后将能量浪涌引入其蓄能模块。\n\n使用后瞬间为灵能调谐器提供大量充能，但会为使用者的意识带来负担，过度使用可能会导致昏迷。</MEXY_OverloadCrystal.description>
+  
+  
+  <MEXY_GravilatticeAlloy.label>重力织引钢</MEXY_GravilatticeAlloy.label>
+  <MEXY_GravilatticeAlloy.description>米莉拉空间技术的基石，其致密性足以引发空间现象，内部集成有控制逻辑基质，允许在特定空间坐标制造由类似极端质量引发的定向空间翘曲。</MEXY_GravilatticeAlloy.description>
+  
+  <MEXY_GravilatticeSilk.label>重力织纱</MEXY_GravilatticeSilk.label>
+  <MEXY_GravilatticeSilk.description>将重力织引钢和羽仿布进行复合压缩所形成的高致密织物，虽然其因为结构整体性被削弱，因此无法产生完整重力织引钢拥有的空间翘曲效果，作为交换，其分散式的重力场效应带来了极其强大的韧性和媲美高强度合金的防护强度。</MEXY_GravilatticeSilk.description>
+  
+  <MEXY_OracleCrystal.label>神谕晶核</MEXY_OracleCrystal.label>
+  <MEXY_OracleCrystal.description>米莉拉灵能研究的突破性产物，其拥有重塑心智，令死者复生的力量，如同神谕一般。其加工方式至今仍然属于最高机密，只有最为熟练的太阳工匠才能在太阳熔炉中完成制造。</MEXY_OracleCrystal.description>
+  
+  <MEXY_MiracleCrystal.label>奇迹晶核</MEXY_MiracleCrystal.label>
+  <MEXY_MiracleCrystal.description>米莉拉灵能研究的阶段性产物，其包含的生命能量可以治愈几乎一切损伤与疾病，并满足一切生命体的所需。加工过程和过载晶核类似，内部注入的能量被替换为了苏生能量。</MEXY_MiracleCrystal.description>
+  
+
+</LanguageData>

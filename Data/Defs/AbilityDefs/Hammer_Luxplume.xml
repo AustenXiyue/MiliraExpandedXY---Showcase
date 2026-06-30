@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <MiliraExpandedXY.LuxPlumeSkill_AbilityDef ParentName="MEXY_Luxplume_PawnFlyer_Base">
+        <defName>MEXY_Hammer_LuxPlume</defName>
+        <label>Earthshatter of Thrud</label>
+        <description>Conjure three energy war-hammers and slam them toward the target area, dealing area damage and inflicting stun and knockback.</description>
+        <iconPath>MiliraExpandedXY/UI/Skill/HammerLaunch</iconPath>
+        <level>3</level>
+        <cooldownTicksRange>180</cooldownTicksRange>
+        <displayOrder>220</displayOrder>
+        <statBases>
+            <Ability_EntropyGain>45</Ability_EntropyGain>
+            <Ability_PsyfocusCost>0.55</Ability_PsyfocusCost>
+        </statBases>
+        <verbProperties>
+            <warmupTime>0.1</warmupTime>
+            <range>60.1</range>
+        </verbProperties>
+        <jobDef>CastJump</jobDef>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_HammerProjectile_CompAbilityEffect"></li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.AbilityVerb_ModExtension">
+                <PawnFlyer>MEXY_HammerProjectile_PawnFlyer</PawnFlyer>
+                <RequirePawnAbleToStand>false</RequirePawnAbleToStand>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_AbilityLeaf_Default</nodePresetDef>
+                <mainNodeKey>MEXY_Ability_Main_LuxHammer</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_Hammer</specificNodeKey>
+
+                <stableKey>Ability.Hammer</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>EntropyGain</fieldId>
+                        <type>Float</type>
+                        <defaultFloat>60</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>psyFocusConsumption</fieldId>
+                        <type>Percent</type>
+                        <defaultFloat>1.35</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </MiliraExpandedXY.LuxPlumeSkill_AbilityDef>
+    <MiliraExpandedXY.LuxPlumeSkill_AbilityDef ParentName="MEXY_Luxplume_PawnFlyer_Base">
+        <defName>MEXY_Hammer_LuxPlumeAdvanced</defName>
+        <label>Astra-Falling of Thrud</label>
+        <description>Unleash and flap energy wings alongside user's own, expelling particle streams to rocket into the sky. Then release a barrage of wing-shaped particle beams (based on psychic sensitivity) to bombard the target area, before plunging down with energy war-hammers to deal area damage with stun and knockback.</description>
+        <iconPath>MiliraExpandedXY/UI/Skill/HammerLux</iconPath>
+        <level>6</level>
+        <cooldownTicksRange>360</cooldownTicksRange>
+        <displayOrder>221</displayOrder>
+        <statBases>
+            <Ability_EntropyGain>60</Ability_EntropyGain>
+            <Ability_PsyfocusCost>0.85</Ability_PsyfocusCost>
+        </statBases>
+        <verbProperties>
+            <warmupTime>0.1</warmupTime>
+            <range>80.1</range>
+        </verbProperties>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_HammerLux_CompAbilityEffect"></li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.AbilityVerb_ModExtension">
+                <PawnFlyer>MEXY_HammerLux_PawnFlyer</PawnFlyer>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_AbilityLeaf_Default</nodePresetDef>
+                <mainNodeKey>MEXY_Ability_Main_LuxHammer</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_HammerLux</specificNodeKey>
+
+                <stableKey>Ability.HammerLux</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>EntropyGain</fieldId>
+                        <type>Float</type>
+                        <defaultFloat>120</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>psyFocusConsumption</fieldId>
+                        <type>Percent</type>
+                        <defaultFloat>2.25</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </MiliraExpandedXY.LuxPlumeSkill_AbilityDef>
+</Defs> 

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[@Name="Milira_Race"]/alienRace/raceRestriction/whiteApparelList</xpath>
+        <value>
+            <li>MEXY_Luxplume_Array_Prototype</li>
+            <li>MEXY_Luxplume_Array</li>
+            <li>MEXY_ShieldCore_Prototype</li>
+            <li>MEXY_ShieldCore_Melee</li>
+            <li>MEXY_ShieldCore_Ranged</li>
+            <li>MEXY_SanctisSigil</li>
+            <li>MEXY_EidolonSigil</li>
+            <li>MEXY_Psyonic_Tuner</li>
+            <li>MEXY_Psyonic_Tuner_Prototype</li>
+            <li>MEXY_CognitiveDelugeRegulator</li>
+            <li>MEXY_DroneCarrierApparel_TierOne</li>
+            <li>MEXY_DroneCarrierApparel_TierTwo</li>
+            <li>MEXY_DroneCarrierApparel_TierThree</li>
+            <li>MEXY_IntegratedTacticalGear_Apparel</li>
+            <li>MEXY_Space_Folder_Prototype</li>
+            <li>MEXY_Space_Folder_I</li>
+            <li>MEXY_Space_Folder_II</li>
+            <li>MEXY_Space_Folder_III</li>
+        </value>
+    </Operation>
+    <!--Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[@Name="BasePawn"]/comps</xpath>
+        <value>
+            <li>
+                <compClass>MiliraExpandedXY.CompPawnPsionicGizmo</compClass>
+            </li>
+        </value>
+    </Operation-->
+</Patch>

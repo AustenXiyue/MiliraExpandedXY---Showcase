@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="BenchBase">
+        <defName>MEXY_ParticleConstructor</defName>
+        <label>粒子构筑仪</label>
+        <description>A particle constructor for advanced matter assembly and high-energy component fabrication.</description>
+        <thingClass>MiliraExpandedXY.Drone.Carrier.Building_ParticleConstructor</thingClass>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Building/EU/ParticleConstructor</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(3.8,3.8)</drawSize>
+            <drawOffset>(0,0,0.4)</drawOffset>
+        </graphicData>
+        <uiIconScale>0.85</uiIconScale>
+        <tickerType>Normal</tickerType>
+        <altitudeLayer>Building</altitudeLayer>
+        <passability>PassThroughOnly</passability>
+        <rotatable>true</rotatable>
+        <fillPercent>0.5</fillPercent>
+        <pathCost>35</pathCost>
+        <statBases>
+            <WorkToBuild>12000</WorkToBuild>
+            <MaxHitPoints>900</MaxHitPoints>
+            <Flammability>0</Flammability>
+            <Beauty>2</Beauty>
+            <DeteriorationRate>0.0</DeteriorationRate>
+        </statBases>
+        <size>(3,2)</size>
+        <costList>
+            <Milira_SunPlateSteel>60</Milira_SunPlateSteel>
+            <Milira_SolarCrystal>8</Milira_SolarCrystal>
+            <MEXY_GravilatticeAlloy>30</MEXY_GravilatticeAlloy>
+            <MEXY_StandardMatterUnit>60</MEXY_StandardMatterUnit>
+        </costList>
+        <building>
+            <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+            <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+            <claimable>true</claimable>
+            <workTableRoomRole>Workshop</workTableRoomRole>
+            <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
+        </building>
+        <hasInteractionCell>true</hasInteractionCell>
+        <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+        <inspectorTabs>
+            <li>ITab_Bills</li>
+        </inspectorTabs>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <designationCategory>Misc</designationCategory>
+        <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+        <researchPrerequisites>
+            <li>MEXY_BasicForceManipulation</li>
+        </researchPrerequisites>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>300</basePowerConsumption>
+                <transmitsPower>true</transmitsPower>
+            </li>
+            <li Class="CompProperties_Flickable" />
+        </comps>
+    </ThingDef>
+
+</Defs>

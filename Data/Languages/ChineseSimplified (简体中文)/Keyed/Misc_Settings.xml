@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+    <!-- 节点 -->
+    <MEXY_Ability_Base_Node>能力</MEXY_Ability_Base_Node>
+
+    <MEXY_Ability_Main_LuxPlume>辉光阵列-基础技能</MEXY_Ability_Main_LuxPlume>
+    <MEXY_Ability_Main_LuxSpear>辉光阵列-战矛</MEXY_Ability_Main_LuxSpear>
+    <MEXY_Ability_Main_LuxLance>辉光阵列-长枪</MEXY_Ability_Main_LuxLance>
+    <MEXY_Ability_Main_LuxGreatSword>辉光阵列-巨剑</MEXY_Ability_Main_LuxGreatSword>
+    <MEXY_Ability_Main_LuxHammer>辉光阵列-战锤</MEXY_Ability_Main_LuxHammer>
+    <MEXY_Ability_Main_LuxScythe>辉光阵列-战镰</MEXY_Ability_Main_LuxScythe>
+    <MEXY_Ability_Main_LuxKatana>辉光阵列-战刀</MEXY_Ability_Main_LuxKatana>
+    <MEXY_Ability_Main_LuxRiftEdge>辉光阵列-裂隙锋刃</MEXY_Ability_Main_LuxRiftEdge>
+    <MEXY_Ability_Specific_LuxPlume_Skyfaller>天羽轰炸</MEXY_Ability_Specific_LuxPlume_Skyfaller>
+    <MEXY_Ability_Specific_LuxPlume_Move>相位冲刺</MEXY_Ability_Specific_LuxPlume_Move>
+    <MEXY_Ability_Specific_LuxPlume_EnergyBurst>过载导能</MEXY_Ability_Specific_LuxPlume_EnergyBurst>
+    <MEXY_Ability_Specific_LuxPlume_Slash>天翼旋斩</MEXY_Ability_Specific_LuxPlume_Slash>
+    
+    <MEXY_Ability_Specific_LuxPlume_Spear>萝塔的光矛</MEXY_Ability_Specific_LuxPlume_Spear>
+    <MEXY_Ability_Specific_LuxPlume_SpearLux>萝塔的星落陨击</MEXY_Ability_Specific_LuxPlume_SpearLux>
+    <MEXY_Ability_Specific_LuxPlume_LanceCharge>洁萝尔的军势</MEXY_Ability_Specific_LuxPlume_LanceCharge>
+    <MEXY_Ability_Specific_LuxPlume_LanceVolly>洁萝尔的环阵连袭</MEXY_Ability_Specific_LuxPlume_LanceVolly>
+    <MEXY_Ability_Specific_LuxPlume_GreatSword>诗嘉尔的破阵</MEXY_Ability_Specific_LuxPlume_GreatSword>
+    <MEXY_Ability_Specific_LuxPlume_GreatSwordLux>诗嘉尔的熔灭射线</MEXY_Ability_Specific_LuxPlume_GreatSwordLux>
+    <MEXY_Ability_Specific_LuxPlume_Hammer>斯露德的裂地</MEXY_Ability_Specific_LuxPlume_Hammer>
+    <MEXY_Ability_Specific_LuxPlume_HammerLux>斯露德的坠星轰击</MEXY_Ability_Specific_LuxPlume_HammerLux>
+    <MEXY_Ability_Specific_LuxPlume_Scythe>古娜的魂击</MEXY_Ability_Specific_LuxPlume_Scythe>
+    <MEXY_Ability_Specific_LuxPlume_ScytheLux>古娜的死兆链斩</MEXY_Ability_Specific_LuxPlume_ScytheLux>
+    <MEXY_Ability_Specific_LuxPlume_Katana>马莲娜的斩击</MEXY_Ability_Specific_LuxPlume_Katana>
+    <MEXY_Ability_Specific_LuxPlume_KatanaLux>马莲娜的日蚀剑舞</MEXY_Ability_Specific_LuxPlume_KatanaLux>
+    <MEXY_Ability_Specific_LuxPlume_KatanaLuxStage1>马莲娜的日蚀剑舞-阶段1</MEXY_Ability_Specific_LuxPlume_KatanaLuxStage1>
+    <MEXY_Ability_Specific_LuxPlume_KatanaLuxStage3>马莲娜的日蚀剑舞-阶段3</MEXY_Ability_Specific_LuxPlume_KatanaLuxStage3>
+    <MEXY_Ability_Specific_LuxPlume_RiftEdgeScreenSlash>裂隙锋刃-空痕断斩</MEXY_Ability_Specific_LuxPlume_RiftEdgeScreenSlash>
+
+    <MEXY_Ability_Leaf_Ability>技能设定</MEXY_Ability_Leaf_Ability>
+    <MEXY_Ability_Leaf_Flyer>飞行体设定</MEXY_Ability_Leaf_Flyer>
+    <MEXY_Ability_Leaf_Projectile>投射物设定</MEXY_Ability_Leaf_Projectile>
+
+
+
+    <MEXY_Ranged_Weapon_Base_Node>远程武器</MEXY_Ranged_Weapon_Base_Node>
+
+    <MEXY_Weapon_Main_AetherimJudicator>上界裁决</MEXY_Weapon_Main_AetherimJudicator>
+
+    <MEXY_Weapon_Specific_AetherimJudicator_Mode_Normal>常规模式</MEXY_Weapon_Specific_AetherimJudicator_Mode_Normal>
+
+
+    <MEXY_Weapon_Leaf_Projectile>子弹设定</MEXY_Weapon_Leaf_Projectile>
+    <MEXY_Weapon_Leaf_Projectile_Charged>充能子弹设定</MEXY_Weapon_Leaf_Projectile_Charged>
+
+
+
+    
+
+
+
+    <!-- 技能综合 -->
+    <MEXY_Setting_PsyFocusConsumption>精神力-消耗|默认: {0}</MEXY_Setting_PsyFocusConsumption>
+    <MEXY_Setting_EntropyGain>心灵熵-增长|默认: {0}</MEXY_Setting_EntropyGain>
+    
+    <!-- 投射物综合-->
+    <MEXY_Setting_ProjectileDirect_Damage>直接伤害|默认: {0}</MEXY_Setting_ProjectileDirect_Damage>
+    <MEXY_Setting_ProjectileDirect_Penetration>直接伤害穿甲|默认: {0}</MEXY_Setting_ProjectileDirect_Penetration>
+    <MEXY_Setting_ProjectileDirect_CEPenetration>直接伤害穿甲CE|默认: {0}</MEXY_Setting_ProjectileDirect_CEPenetration>
+    <MEXY_Setting_ProjectileDirect_Range>直接伤害范围|默认: {0}</MEXY_Setting_ProjectileDirect_Range>
+    <MEXY_Setting_ProjectileDirect_StunRatio>直接伤害眩晕倍率|默认: {0}</MEXY_Setting_ProjectileDirect_StunRatio>
+    <MEXY_Setting_ProjectileDirect_BuildingScale>直接伤害对建筑倍率|默认: {0}</MEXY_Setting_ProjectileDirect_BuildingScale>
+
+    <MEXY_Setting_ProjectileExplosive_Range>爆炸伤害范围|默认: {0}</MEXY_Setting_ProjectileExplosive_Range>
+    <MEXY_Setting_ProjectileExplosive_Damage>爆炸伤害|默认: {0}</MEXY_Setting_ProjectileExplosive_Damage>
+    <MEXY_Setting_ProjectileExplosive_Penetration>爆炸伤害穿甲|默认: {0}</MEXY_Setting_ProjectileExplosive_Penetration>
+    <MEXY_Setting_ProjectileExplosive_CEPenetration>爆炸伤害穿甲CE|默认: {0}</MEXY_Setting_ProjectileExplosive_CEPenetration>
+    <MEXY_Setting_ProjectileExplosive_StunRatio>爆炸伤害眩晕倍率|默认: {0}</MEXY_Setting_ProjectileExplosive_StunRatio>
+    <MEXY_Setting_ProjectileExplosive_BuildingScale>爆炸伤害对建筑倍率|默认: {0}</MEXY_Setting_ProjectileExplosive_BuildingScale>
+
+    <!-- 飞行体综合 -->
+    <MEXY_Setting_FlyerDirect_Damage>直接伤害|默认: {0}</MEXY_Setting_FlyerDirect_Damage>
+    <MEXY_Setting_FlyerDirect_Penetration>直接伤害穿甲|默认: {0}</MEXY_Setting_FlyerDirect_Penetration>
+    <MEXY_Setting_FlyerDirect_CEPenetration>直接伤害穿甲CE|默认: {0}</MEXY_Setting_FlyerDirect_CEPenetration>
+    <MEXY_Setting_FlyerDirect_Range>直接伤害射程|默认: {0}</MEXY_Setting_FlyerDirect_Range>
+    <MEXY_Setting_FlyerDirect_StunRatio>直接伤害眩晕倍率|默认: {0}</MEXY_Setting_FlyerDirect_StunRatio>
+    <MEXY_Setting_FlyerDirect_BuildingScale>直接伤害对建筑倍率|默认: {0}</MEXY_Setting_FlyerDirect_BuildingScale>
+
+    <MEXY_Setting_FlyerExplosive_Range>爆炸伤害范围|默认: {0}</MEXY_Setting_FlyerExplosive_Range>
+    <MEXY_Setting_FlyerExplosive_Damage>爆炸伤害|默认: {0}</MEXY_Setting_FlyerExplosive_Damage>
+    <MEXY_Setting_FlyerExplosive_Penetration>爆炸伤害穿甲|默认: {0}</MEXY_Setting_FlyerExplosive_Penetration>
+    <MEXY_Setting_FlyerExplosive_CEPenetration>爆炸伤害穿甲CE|默认: {0}</MEXY_Setting_FlyerExplosive_CEPenetration>
+    <MEXY_Setting_FlyerExplosive_StunRatio>爆炸伤害眩晕倍率|默认: {0}</MEXY_Setting_FlyerExplosive_StunRatio>
+    <MEXY_Setting_FlyerExplosive_BuildingScale>爆炸伤害对建筑倍率|默认: {0}</MEXY_Setting_FlyerExplosive_BuildingScale>
+
+    <MEXY_Setting_FlyerSubDirect_Range>次级直接伤害射程|默认: {0}</MEXY_Setting_FlyerSubDirect_Range>
+    <MEXY_Setting_FlyerSubDirect_Damage>次级直接伤害|默认: {0}</MEXY_Setting_FlyerSubDirect_Damage>
+    <MEXY_Setting_FlyerSubDirect_Penetration>次级直接伤害穿甲|默认: {0}</MEXY_Setting_FlyerSubDirect_Penetration>
+    <MEXY_Setting_FlyerSubDirect_CEPenetration>次级直接伤害穿甲CE|默认: {0}</MEXY_Setting_FlyerSubDirect_CEPenetration>
+
+    <MEXY_Setting_FlyerSubExplosive_Range>次级爆炸伤害范围|默认: {0}</MEXY_Setting_FlyerSubExplosive_Range>
+    <MEXY_Setting_FlyerSubExplosive_Damage>次级爆炸伤害|默认: {0}</MEXY_Setting_FlyerSubExplosive_Damage>
+    <MEXY_Setting_FlyerSubExplosive_Penetration>次级爆炸伤害穿甲|默认: {0}</MEXY_Setting_FlyerSubExplosive_Penetration>
+    <MEXY_Setting_FlyerSubExplosive_CEPenetration>次级爆炸伤害穿甲CE|默认: {0}</MEXY_Setting_FlyerSubExplosive_CEPenetration>
+
+    <MEXY_Setting_Flyer_NumProjectiles>投射物释放数量|默认: {0}</MEXY_Setting_Flyer_NumProjectiles>
+    
+</LanguageData>

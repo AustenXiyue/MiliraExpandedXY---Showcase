@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+    <SolarAblation.label>日蚀剥离</SolarAblation.label>
+    
+    <SolarAblation.description>由极端高温烧蚀导致的软组织烧蚀和剥离。</SolarAblation.description>
+    
+    <SolarAblation.comps.HediffComp_TendDuration.labelTendedWell>已处理</SolarAblation.comps.HediffComp_TendDuration.labelTendedWell>
+    
+    <SolarAblation.comps.HediffComp_TendDuration.labelTendedWellInner>已清创</SolarAblation.comps.HediffComp_TendDuration.labelTendedWellInner>
+    
+    <SolarAblation.comps.HediffComp_TendDuration.labelSolidTendedWell>已稳定</SolarAblation.comps.HediffComp_TendDuration.labelSolidTendedWell>
+    
+    <SolarAblation.comps.HediffComp_GetsPermanent.permanentLabel>体组织剥离</SolarAblation.comps.HediffComp_GetsPermanent.permanentLabel>
+    
+    <SolarAblation.injuryProps.destroyedLabel>溶解</SolarAblation.injuryProps.destroyedLabel>
+    
+    <SolarAblation.injuryProps.destroyedOutLabel>溶解</SolarAblation.injuryProps.destroyedOutLabel>
+    
+    <SolarAblation.labelNoun>烧蚀伤口</SolarAblation.labelNoun>
+    
+    <SolarAblation.labelNounPretty>{1}中的{0}</SolarAblation.labelNounPretty>
+
+
+    <MeltFracture.label>过热熔毁</MeltFracture.label>
+    
+    <MeltFracture.description>由过度高温导致硬组织结构性崩溃和熔毁。</MeltFracture.description>
+    
+    <MeltFracture.comps.HediffComp_TendDuration.labelTendedWell>已矫正</MeltFracture.comps.HediffComp_TendDuration.labelTendedWell>
+    
+    <MeltFracture.comps.HediffComp_TendDuration.labelTendedWellInner>已固定</MeltFracture.comps.HediffComp_TendDuration.labelTendedWellInner>
+    
+    <MeltFracture.comps.HediffComp_TendDuration.labelSolidTendedWell>已稳定</MeltFracture.comps.HediffComp_TendDuration.labelSolidTendedWell>
+    
+    <MeltFracture.comps.HediffComp_GetsPermanent.permanentLabel>结构熔毁</MeltFracture.comps.HediffComp_GetsPermanent.permanentLabel>
+    
+    <MeltFracture.injuryProps.destroyedLabel>崩溃</MeltFracture.injuryProps.destroyedLabel>
+    
+    <SolarAblation.injuryProps.destroyedOutLabel>熔毁</SolarAblation.injuryProps.destroyedOutLabel>
+    
+    <MeltFracture.labelNoun>熔毁</MeltFracture.labelNoun>
+    
+    <MeltFracture.labelNounPretty>{1}中的{0}</MeltFracture.labelNounPretty>
+</LanguageData>

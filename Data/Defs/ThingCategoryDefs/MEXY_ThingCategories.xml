@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ThingCategoryDef>
+        <defName>MEXY_PsyonicTuner</defName>
+        <label>Psyonic Tuner</label>
+        <parent>Apparel</parent>
+    </ThingCategoryDef>
+</Defs> 

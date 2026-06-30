@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+    <MEXY_FutureTech.label>米莉拉未来科技</MEXY_FutureTech.label>
+
+    <MEXY_FutureTech.generalTitle>米莉拉未来科研计划</MEXY_FutureTech.generalTitle>
+    
+    <MEXY_FutureTech.generalDescription>空间、力、物质、智能、意识体与生命工程相关研究。</MEXY_FutureTech.generalDescription>
+
+    <MEXY_AdvancedFieldTech.label>米莉拉高等场科技</MEXY_AdvancedFieldTech.label>
+
+    <MEXY_AdvancedFieldTech.generalTitle>米莉拉高等场研究计划</MEXY_AdvancedFieldTech.generalTitle>
+
+    <MEXY_AdvancedFieldTech.generalDescription>场操控、空间塑形与灵能共振相关研究。</MEXY_AdvancedFieldTech.generalDescription>
+
+</LanguageData>

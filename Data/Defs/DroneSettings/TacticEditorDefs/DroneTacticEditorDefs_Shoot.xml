@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+        <defName>MEXY_DroneTacticEditor_ForceDecayShield</defName>
+        <label>Force Decay Shield</label>
+        <tacticId>ForceDecayShield</tacticId>
+        <computingUnitCost>1</computingUnitCost>
+        <fields>
+            <li>
+                <key>tactic.forceDecay.maxCandidateDistanceCells</key>
+                <label>Max Shield Search</label>
+                <fieldType>Float</fieldType>
+                <defaultValue>50</defaultValue>
+                <minValue>10</minValue>
+                <maxValue>200</maxValue>
+            </li>
+        </fields>
+    </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+
+    <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+        <defName>MEXY_DroneTacticEditor_AutoSeekBasic</defName>
+        <label>Auto Seek Basic</label>
+        <tacticId>AutoSeekBasic</tacticId>
+        <computingUnitCost>1</computingUnitCost>
+        <fields>
+            <li>
+                <key>tactic.autoSeekBasic.searchRadiusScanOrder</key>
+                <label>Search Radius Scan Order</label>
+                <fieldType>Enum</fieldType>
+                <defaultValue>middle_to_outer_inner</defaultValue>
+                <enumTypeName>MiliraExpandedXY.Drone.Decision.Tactics.Combat.AutoSeekSearchRadiusScanOrder</enumTypeName>
+                <isVisible>false</isVisible>
+            </li>
+            <li>
+                <key>tactic.autoSeekBasic.autonomousTargetingEnabled</key>
+                <label>MEXY_DroneEditor_Field_AutonomousTargeting</label>
+                <description>MEXY_DroneEditor_FieldDesc_AutonomousTargeting</description>
+                <fieldType>Bool</fieldType>
+                <defaultValue>True</defaultValue>
+            </li>
+            <li>
+                <key>tactic.autoSeekBasic.ownerFollowTargetPriority</key>
+                <label>MEXY_DroneEditor_Field_OwnerFollowTargetPriority</label>
+                <description>MEXY_DroneEditor_FieldDesc_OwnerFollowTargetPriority</description>
+                <fieldType>Bool</fieldType>
+                <defaultValue>False</defaultValue>
+            </li>
+            <li>
+                <key>tactic.autoSeekBasic.ownerThreatPriority</key>
+                <label>MEXY_DroneEditor_Field_OwnerThreatPriority</label>
+                <description>MEXY_DroneEditor_FieldDesc_OwnerThreatPriority</description>
+                <fieldType>Bool</fieldType>
+                <defaultValue>False</defaultValue>
+            </li>
+        </fields>
+    </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+
+    <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+        <defName>MEXY_DroneTacticEditor_AutoSeekSonicSuppression</defName>
+        <label>Auto Seek Sonic Suppression</label>
+        <tacticId>AutoSeekSonicSuppression</tacticId>
+        <computingUnitCost>1</computingUnitCost>
+        <fields>
+            <li>
+                <key>tactic.autoSeekBasic.searchRadiusScanOrder</key>
+                <label>Search Radius Scan Order</label>
+                <fieldType>Enum</fieldType>
+                <defaultValue>middle_to_outer_inner</defaultValue>
+                <enumTypeName>MiliraExpandedXY.Drone.Decision.Tactics.Combat.AutoSeekSearchRadiusScanOrder</enumTypeName>
+                <isVisible>false</isVisible>
+            </li>
+            <li>
+                <key>tactic.sonicSuppression.smartSeverityThreshold</key>
+                <label>MEXY_DroneEditorParameter_SonicSuppressionSeverityThreshold_Label</label>
+                <description>MEXY_DroneEditorParameter_SonicSuppressionSeverityThreshold_Description</description>
+                <fieldType>Float</fieldType>
+                <defaultValue>0.5</defaultValue>
+                <minValue>0</minValue>
+                <maxValue>1</maxValue>
+                <stepValue>0.05</stepValue>
+            </li>
+            <li>
+                <key>tactic.sonicSuppression.requirePsylink</key>
+                <label>MEXY_DroneEditorParameter_SonicSuppressionRequirePsylink_Label</label>
+                <description>MEXY_DroneEditorParameter_SonicSuppressionRequirePsylink_Description</description>
+                <fieldType>Bool</fieldType>
+                <defaultValue>False</defaultValue>
+                <powerCostLinear>true</powerCostLinear>
+                <powerCostBoolChangedMultiplier>1.1</powerCostBoolChangedMultiplier>
+            </li>
+        </fields>
+    </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+
+    <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+        <defName>MEXY_DroneTacticEditor_OwnerFollowAttack</defName>
+        <label>Owner Follow Attack</label>
+        <tacticId>OwnerFollowAttack</tacticId>
+        <computingUnitCost>1</computingUnitCost>
+        <fields>
+            <li>
+                <key>tactic.autoSeekBasic.searchRadiusScanOrder</key>
+                <label>Search Radius Scan Order</label>
+                <fieldType>Enum</fieldType>
+                <defaultValue>middle_to_outer_inner</defaultValue>
+                <enumTypeName>MiliraExpandedXY.Drone.Decision.Tactics.Combat.AutoSeekSearchRadiusScanOrder</enumTypeName>
+                <isVisible>false</isVisible>
+            </li>
+        </fields>
+    </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+
+    <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+        <defName>MEXY_DroneTacticEditor_GarrisonInner</defName>
+        <label>Garrison Inner</label>
+        <tacticId>GarrisonInner</tacticId>
+        <computingUnitCost>1</computingUnitCost>
+        <fields>
+            <li>
+                <key>tactic.garrison.susRingCells</key>
+                <label>Suspicion Ring</label>
+                <fieldType>Float</fieldType>
+                <defaultValue>12</defaultValue>
+                <minValue>6</minValue>
+                <maxValue>36</maxValue>
+            </li>
+            <li>
+                <key>tactic.garrison.dangerRingCells</key>
+                <label>Danger Ring</label>
+                <fieldType>Float</fieldType>
+                <defaultValue>6</defaultValue>
+                <minValue>6</minValue>
+                <maxValue>36</maxValue>
+            </li>
+            <li>
+                <key>tactic.garrison.dangerTierBonus</key>
+                <label>Danger Tier Bonus</label>
+                <fieldType>Int</fieldType>
+                <defaultValue>1</defaultValue>
+                <minValue>0</minValue>
+                <maxValue>99</maxValue>
+            </li>
+        </fields>
+    </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+
+    <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+        <defName>MEXY_DroneTacticEditor_GarrisonOuter</defName>
+        <label>Garrison Outer</label>
+        <tacticId>GarrisonOuter</tacticId>
+        <computingUnitCost>1</computingUnitCost>
+        <fields>
+            <li>
+                <key>tactic.garrison.susRingCells</key>
+                <label>Suspicion Ring</label>
+                <fieldType>Float</fieldType>
+                <defaultValue>12</defaultValue>
+                <minValue>6</minValue>
+                <maxValue>36</maxValue>
+            </li>
+            <li>
+                <key>tactic.garrison.dangerRingCells</key>
+                <label>Danger Ring</label>
+                <fieldType>Float</fieldType>
+                <defaultValue>6</defaultValue>
+                <minValue>6</minValue>
+                <maxValue>36</maxValue>
+            </li>
+            <li>
+                <key>tactic.garrison.dangerTierBonus</key>
+                <label>Danger Tier Bonus</label>
+                <fieldType>Int</fieldType>
+                <defaultValue>1</defaultValue>
+                <minValue>0</minValue>
+                <maxValue>99</maxValue>
+            </li>
+        </fields>
+    </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+    
+</Defs>

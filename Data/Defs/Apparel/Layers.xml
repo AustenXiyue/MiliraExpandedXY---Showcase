@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ApparelLayerDef>
+    <defName>MEXY_Space_Folder</defName>
+    <label>Space Folder</label>
+    <drawOrder>-25</drawOrder>
+  </ApparelLayerDef>
+  <ApparelLayerDef>
+    <defName>MEXY_Psyonic_Tuner</defName>
+    <label>Psyonic Tuner</label>
+    <drawOrder>-25</drawOrder>
+  </ApparelLayerDef>
+  <ApparelLayerDef>
+    <defName>MEXY_Sigil</defName>
+    <label>Sigil</label>
+    <drawOrder>-25</drawOrder>
+  </ApparelLayerDef>
+  <ApparelLayerDef>
+    <defName>MEXY_FloatingTacticalGear</defName>
+    <label>Floating Tactical Gear</label>
+    <drawOrder>300</drawOrder>
+  </ApparelLayerDef>
+  <ApparelLayerDef>
+    <defName>MEXY_IntegratedTacticalGear</defName>
+    <label>Integrated Tactical Gear</label>
+    <drawOrder>290</drawOrder>
+  </ApparelLayerDef>
+  <ApparelLayerDef>
+    <defName>MEXY_CognitiveRegulator</defName>
+    <label>Cognitive Regulator</label>
+    <drawOrder>-25</drawOrder>
+  </ApparelLayerDef>
+  <ApparelLayerDef>
+    <defName>MEXY_Shield_Core</defName>
+    <label>Shield Core</label>
+    <drawOrder>-25</drawOrder>
+  </ApparelLayerDef>
+  <ApparelLayerDef>
+    <defName>MEXY_Luxplume_Array</defName>
+    <label>Luxplume Arraye</label>
+    <drawOrder>-25</drawOrder>
+  </ApparelLayerDef>
+
+    
+  
+</Defs>

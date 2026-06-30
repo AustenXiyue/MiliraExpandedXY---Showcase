@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingCategoryDef>
+        <defName>Ammo_MEXY</defName>
+        <label>Milira Advanced Ammo</label>
+        <parent>Ammo</parent>
+        <iconPath>UI/Icons/ThingCategories/AmmoAdvanced</iconPath>
+    </ThingCategoryDef>
+
+
+    <ThingCategoryDef>
+        <defName>Ammo_MEXY_SolarisMatter</defName>
+        <label>Milira Solaris Matter Cell</label>
+        <parent>Ammo_MEXY</parent>
+        <iconPath>UI/Icons/ThingCategories/CaliberPlasmaSmall</iconPath>
+    </ThingCategoryDef>
+
+    <!-- ==================== Ammo ========================== -->
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="SpacerSmallAmmoBase" Name="Ammo_SolarisMatterCell">
+        <defName>Ammo_SolarisMatterCell</defName>
+        <label>Milira Solaris Matter Cell</label>
+        <description>Contains star-grade high-energy matter harvested from the sun, unleashing devastating erosive power against even the toughest armor.</description>
+        <statBases>
+            <Mass>0.01</Mass>
+            <Bulk>0.01</Bulk>
+            <MarketValue>0.2</MarketValue>
+            <DeteriorationRate>0.0</DeteriorationRate>
+            <Beauty>0</Beauty>
+            <Flammability>0.0</Flammability>
+        </statBases>
+        <tradeTags>
+            <li>CE_AutoEnableTrade</li>
+            <li>CE_AutoEnableCrafting_Milira_UniversalBench</li>
+        </tradeTags>
+        <thingCategories>
+            <li>Ammo_MEXY_SolarisMatter</li>
+        </thingCategories>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/AnniStorm</texPath>
+            <graphicClass>CombatExtended.Graphic_StackCountRanged</graphicClass>
+        </graphicData>
+        <ammoClass>SolarisMatterCell</ammoClass>
+    </ThingDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo_SolarisMatterCell">
+        <defName>Ammo_SolarisMatterCellEMP</defName>
+        <label>Milira EMP Matter Cell</label>
+        <description>Contains star-grade high-energy matter harvested from the sun, unleashing devastating erosive power against even the toughest armor.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/AnniStormEMP</texPath>
+            <graphicClass>CombatExtended.Graphic_StackCountRanged</graphicClass>
+        </graphicData>
+        <ammoClass>SolarisMatterEMPCell</ammoClass>
+    </ThingDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo_SolarisMatterCell">
+        <defName>Ammo_SolarisMatterCellOverload</defName>
+        <label>Milira Overload Matter Cell</label>
+        <description>Contains star-grade high-energy matter harvested from the sun, unleashing devastating erosive power against even the toughest armor.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/AnniStormOverload</texPath>
+            <graphicClass>CombatExtended.Graphic_StackCountRanged</graphicClass>
+        </graphicData>
+        <ammoClass>SolarisMatterOverloadCell</ammoClass>
+    </ThingDef>
+
+
+</Defs>

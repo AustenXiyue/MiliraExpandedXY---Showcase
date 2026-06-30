@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <MEXY_MatterDecomposer_CycleProgress>&#24403;&#21069;&#20998;&#35299;&#21608;&#26399;&#65306;{0}&#65288;&#21097;&#20313; {1} &#31186;&#65289;</MEXY_MatterDecomposer_CycleProgress>
+  <MEXY_MatterDecomposer_ContentsTab>&#23384;&#20648;&#29289;</MEXY_MatterDecomposer_ContentsTab>
+  <MEXY_MatterDecomposer_StoredIngredients>&#24050;&#23384;&#21407;&#26009;</MEXY_MatterDecomposer_StoredIngredients>
+  <MEXY_MatterDecomposer_Eject>&#24377;&#20986;</MEXY_MatterDecomposer_Eject>
+  <MEXY_MatterDecomposer_GizmoIdle>&#29289;&#36136;&#20998;&#35299;&#35013;&#32622;&#31354;&#38386;</MEXY_MatterDecomposer_GizmoIdle>
+  <MEXY_MatterDecomposer_GizmoCurrent>&#27491;&#22312;&#20998;&#35299;&#65306;{0}</MEXY_MatterDecomposer_GizmoCurrent>
+  <MEXY_MatterDecomposer_GizmoQueued>&#19979;&#19968;&#20010;&#65306;{0} x{1}</MEXY_MatterDecomposer_GizmoQueued>
+  <MEXY_MatterDecomposer_GizmoThreshold>&#38408;&#20540;</MEXY_MatterDecomposer_GizmoThreshold>
+  <MEXY_MatterDecomposer_GizmoThresholdTooltip>&#35774;&#32622;&#24403;&#21069;&#22320;&#22270;&#26631;&#20934;&#29289;&#36136;&#24211;&#23384;&#30446;&#26631;&#38408;&#20540;&#12290;&#24403;&#21069;&#65306;{0}&#12290;</MEXY_MatterDecomposer_GizmoThresholdTooltip>
+  <MEXY_MatterDecomposer_GizmoInactive>&#26410;&#21551;&#21160;</MEXY_MatterDecomposer_GizmoInactive>
+  <MEXY_MatterDecomposer_GizmoNoIngredient>&#26080;&#21407;&#26009;</MEXY_MatterDecomposer_GizmoNoIngredient>
+  <MEXY_MatterDecomposer_GizmoProgress>&#20998;&#35299; {0}</MEXY_MatterDecomposer_GizmoProgress>
+  <MEXY_MatterDecomposer_GizmoStorage>&#23384;&#20648; {0}/{1}</MEXY_MatterDecomposer_GizmoStorage>
+  <MEXY_MatterDecomposer_GizmoMapStockWithThreshold>&#20840;&#22270;&#20648;&#37327; {0}/{1}</MEXY_MatterDecomposer_GizmoMapStockWithThreshold>
+  <MEXY_MatterDecomposer_GizmoMapStockNoThreshold>&#20840;&#22270;&#20648;&#37327; {0}/--</MEXY_MatterDecomposer_GizmoMapStockNoThreshold>
+  <MEXY_MatterDecomposer_StockThresholdInspect>&#26631;&#20934;&#29289;&#36136;&#24211;&#23384;&#38408;&#20540;&#65306;{0}</MEXY_MatterDecomposer_StockThresholdInspect>
+  <MEXY_MatterDecomposer_StockThresholdPaused>&#24050;&#26242;&#20572;&#65306;&#24403;&#21069;&#22320;&#22270;&#26631;&#20934;&#29289;&#36136;&#24211;&#23384;&#24050;&#36798;&#21040;&#38408;&#20540;&#12290;</MEXY_MatterDecomposer_StockThresholdPaused>
+  <MEXY_MatterDecomposer_StockThresholdGizmoDesc>&#24403;&#21069;&#22320;&#22270;&#26631;&#20934;&#29289;&#36136;&#24635;&#37327;&#36798;&#21040;&#38408;&#20540;&#26102;&#26242;&#20572;&#20998;&#35299;&#12290;&#24403;&#21069;&#65306;{0}&#12290;&#29366;&#24577;&#65306;{1}&#12290;</MEXY_MatterDecomposer_StockThresholdGizmoDesc>
+  <MEXY_MatterDecomposer_StockThresholdDisabled>&#31105;&#29992;</MEXY_MatterDecomposer_StockThresholdDisabled>
+  <MEXY_MatterDecomposer_StockThresholdStatusPaused>&#24050;&#26242;&#20572;</MEXY_MatterDecomposer_StockThresholdStatusPaused>
+  <MEXY_MatterDecomposer_StockThresholdStatusActive>&#36816;&#34892;&#20013;</MEXY_MatterDecomposer_StockThresholdStatusActive>
+  <MEXY_MatterDecomposer_StockThresholdDisable>&#31105;&#29992;&#24211;&#23384;&#38408;&#20540;</MEXY_MatterDecomposer_StockThresholdDisable>
+  <MEXY_MatterDecomposer_StockThresholdSet>&#35774;&#32622;&#38408;&#20540;&#65306;{0}</MEXY_MatterDecomposer_StockThresholdSet>
+  <MEXY_MatterDecomposer_StockThresholdIncrease>&#22686;&#21152; {0}&#65288;&#33267; {1}&#65289;</MEXY_MatterDecomposer_StockThresholdIncrease>
+  <MEXY_MatterDecomposer_StockThresholdDecrease>&#20943;&#23569; {0}&#65288;&#33267; {1}&#65289;</MEXY_MatterDecomposer_StockThresholdDecrease>
+  <MEXY_MatterDecomposer_Stored>已存储物质单元：{0}/{1}</MEXY_MatterDecomposer_Stored>
+  <MEXY_MatterDecomposer_EjectLabel>弹出整数单元</MEXY_MatterDecomposer_EjectLabel>
+  <MEXY_MatterDecomposer_EjectDesc>将内部存储中的整数标准物质单元全部弹出，小数部分保留在装置内。</MEXY_MatterDecomposer_EjectDesc>
+  <MEXY_MatterDecomposer_Ejected>已弹出 {0} 个标准物质单元。</MEXY_MatterDecomposer_Ejected>
+  <MEXY_MatterDecomposer_NoWholeUnits>当前没有可弹出的整数标准物质单元。</MEXY_MatterDecomposer_NoWholeUnits>
+  <MEXY_MatterDecomposer_RecipeLabel>分解：{0}</MEXY_MatterDecomposer_RecipeLabel>
+  <MEXY_MatterDecomposer_RecipeDesc>将 {0} 按价值换算为装置内部的标准物质单元。</MEXY_MatterDecomposer_RecipeDesc>
+  <MEXY_MatterDecomposer_RecipeJob>正在分解 {0}。</MEXY_MatterDecomposer_RecipeJob>
+  <MEXY_MatterRecomposer_RecipeLabel>重组：{0}</MEXY_MatterRecomposer_RecipeLabel>
+  <MEXY_MatterRecomposer_RecipeDesc>使用标准物质单元重组 {0}（已计入20%转化损耗）。</MEXY_MatterRecomposer_RecipeDesc>
+  <MEXY_MatterRecomposer_RecipeJob>正在重组 {0}。</MEXY_MatterRecomposer_RecipeJob>
+  <MEXY_LifeEssenceExtractor_Stored>已存储生命源质：{0}/{1}</MEXY_LifeEssenceExtractor_Stored>
+  <MEXY_LifeEssenceExtractor_Pending>&#24453;&#36716;&#21270;&#33829;&#20859;&#20540;: {0}</MEXY_LifeEssenceExtractor_Pending>
+  <MEXY_LifeEssenceExtractor_CycleProgress>&#24403;&#21069;&#36716;&#21270;&#21608;&#26399;: {0} (&#21097;&#20313; {1} &#31186;)</MEXY_LifeEssenceExtractor_CycleProgress>
+  <MEXY_LifeEssenceExtractor_ContentsTab>&#23384;&#20648;&#29289;</MEXY_LifeEssenceExtractor_ContentsTab>
+  <MEXY_LifeEssenceExtractor_StoredIngredients>&#24050;&#23384;&#21407;&#26009;</MEXY_LifeEssenceExtractor_StoredIngredients>
+  <MEXY_LifeEssenceExtractor_LifeEssence>&#29983;&#21629;&#28304;&#36136;</MEXY_LifeEssenceExtractor_LifeEssence>
+  <MEXY_LifeEssenceExtractor_LifeEssenceStored>&#29983;&#21629;&#28304;&#36136;: {0} (&#24453;&#36716;&#21270;&#33829;&#20859;&#20540;: {1})</MEXY_LifeEssenceExtractor_LifeEssenceStored>
+  <MEXY_LifeEssenceExtractor_Eject>&#24377;&#20986;</MEXY_LifeEssenceExtractor_Eject>
+  <MEXY_LifeEssenceExtractor_EjectLabel>&#24377;&#20986;&#29983;&#21629;&#28304;&#36136;</MEXY_LifeEssenceExtractor_EjectLabel>
+  <MEXY_LifeEssenceExtractor_EjectDesc>&#24377;&#20986;&#25552;&#21462;&#22120;&#20869;&#37096;&#23384;&#20648;&#30340;&#25152;&#26377;&#25972;&#25968;&#29983;&#21629;&#28304;&#36136;&#21333;&#20803;. &#23567;&#25968;&#29983;&#21629;&#28304;&#36136;&#20250;&#20445;&#30041;&#22312;&#20869;&#37096;.</MEXY_LifeEssenceExtractor_EjectDesc>
+  <MEXY_LifeEssenceExtractor_GizmoIdle>&#29983;&#21629;&#28304;&#36136;&#25552;&#21462;&#22120;&#31354;&#38386;</MEXY_LifeEssenceExtractor_GizmoIdle>
+  <MEXY_LifeEssenceExtractor_GizmoCurrent>&#27491;&#22312;&#36716;&#21270;: {0}</MEXY_LifeEssenceExtractor_GizmoCurrent>
+  <MEXY_LifeEssenceExtractor_GizmoQueued>&#19979;&#19968;&#20010;: {0} x{1}</MEXY_LifeEssenceExtractor_GizmoQueued>
+  <MEXY_LifeEssenceExtractor_GizmoPendingSourceUnknown>&#24453;&#36716;&#21270;&#33829;&#20859;&#20540;</MEXY_LifeEssenceExtractor_GizmoPendingSourceUnknown>
+  <MEXY_LifeEssenceExtractor_GizmoThreshold>&#38408;&#20540;</MEXY_LifeEssenceExtractor_GizmoThreshold>
+  <MEXY_LifeEssenceExtractor_GizmoThresholdTooltip>&#35774;&#32622;&#24403;&#21069;&#22320;&#22270;&#29983;&#21629;&#28304;&#36136;&#24211;&#23384;&#30446;&#26631;&#38408;&#20540;. &#24403;&#21069;: {0}.</MEXY_LifeEssenceExtractor_GizmoThresholdTooltip>
+  <MEXY_LifeEssenceExtractor_GizmoInactive>&#26410;&#21551;&#21160;</MEXY_LifeEssenceExtractor_GizmoInactive>
+  <MEXY_LifeEssenceExtractor_GizmoNoIngredient>&#26080;&#21407;&#26009;</MEXY_LifeEssenceExtractor_GizmoNoIngredient>
+  <MEXY_LifeEssenceExtractor_GizmoProgress>&#25552;&#21462; {0}</MEXY_LifeEssenceExtractor_GizmoProgress>
+  <MEXY_LifeEssenceExtractor_GizmoStorage>&#23384;&#20648; {0}/{1}</MEXY_LifeEssenceExtractor_GizmoStorage>
+  <MEXY_LifeEssenceExtractor_GizmoMapStockWithThreshold>&#20840;&#22270;&#20648;&#37327; {0}/{1}</MEXY_LifeEssenceExtractor_GizmoMapStockWithThreshold>
+  <MEXY_LifeEssenceExtractor_GizmoMapStockNoThreshold>&#20840;&#22270;&#20648;&#37327; {0}/--</MEXY_LifeEssenceExtractor_GizmoMapStockNoThreshold>
+  <MEXY_LifeEssenceExtractor_Ejected>&#24050;&#24377;&#20986; {0} &#20010;&#29983;&#21629;&#28304;&#36136;&#21333;&#20803;.</MEXY_LifeEssenceExtractor_Ejected>
+  <MEXY_LifeEssenceExtractor_NoWholeUnits>&#24403;&#21069;&#27809;&#26377;&#21487;&#24377;&#20986;&#30340;&#25972;&#25968;&#29983;&#21629;&#28304;&#36136;&#21333;&#20803;.</MEXY_LifeEssenceExtractor_NoWholeUnits>
+  <MEXY_LifeEssenceExtractor_StockThresholdInspect>&#29983;&#21629;&#28304;&#36136;&#24211;&#23384;&#38408;&#20540;: {0}</MEXY_LifeEssenceExtractor_StockThresholdInspect>
+  <MEXY_LifeEssenceExtractor_StockThresholdPaused>&#24050;&#26242;&#20572;: &#24403;&#21069;&#22320;&#22270;&#29983;&#21629;&#28304;&#36136;&#24211;&#23384;&#24050;&#36798;&#21040;&#38408;&#20540;.</MEXY_LifeEssenceExtractor_StockThresholdPaused>
+  <MEXY_LifeEssenceExtractor_StockThresholdGizmoLabel>&#35774;&#32622;&#24211;&#23384;&#38408;&#20540;</MEXY_LifeEssenceExtractor_StockThresholdGizmoLabel>
+  <MEXY_LifeEssenceExtractor_StockThresholdGizmoDesc>&#24403;&#21069;&#22320;&#22270;&#29983;&#21629;&#28304;&#36136;&#24635;&#37327;&#36798;&#21040;&#38408;&#20540;&#26102;&#26242;&#20572;&#36716;&#21270;. &#24403;&#21069;: {0}. &#29366;&#24577;: {1}.</MEXY_LifeEssenceExtractor_StockThresholdGizmoDesc>
+  <MEXY_LifeEssenceExtractor_StockThresholdDisabled>&#31105;&#29992;</MEXY_LifeEssenceExtractor_StockThresholdDisabled>
+  <MEXY_LifeEssenceExtractor_StockThresholdStatusPaused>&#24050;&#26242;&#20572;</MEXY_LifeEssenceExtractor_StockThresholdStatusPaused>
+  <MEXY_LifeEssenceExtractor_StockThresholdStatusActive>&#36816;&#34892;&#20013;</MEXY_LifeEssenceExtractor_StockThresholdStatusActive>
+  <MEXY_LifeEssenceExtractor_StockThresholdDisable>&#31105;&#29992;&#24211;&#23384;&#38408;&#20540;</MEXY_LifeEssenceExtractor_StockThresholdDisable>
+  <MEXY_LifeEssenceExtractor_StockThresholdSet>&#35774;&#32622;&#38408;&#20540;: {0}</MEXY_LifeEssenceExtractor_StockThresholdSet>
+  <MEXY_LifeEssenceExtractor_StockThresholdIncrease>&#22686;&#21152; {0} (&#33267; {1})</MEXY_LifeEssenceExtractor_StockThresholdIncrease>
+  <MEXY_LifeEssenceExtractor_StockThresholdDecrease>&#20943;&#23569; {0} (&#33267; {1})</MEXY_LifeEssenceExtractor_StockThresholdDecrease>
+  <MEXY_LifeEssenceExtractor_MemoryTab>&#35760;&#24518;</MEXY_LifeEssenceExtractor_MemoryTab>
+  <MEXY_LifeEssenceExtractor_MemoryExtract>&#25552;&#21462;</MEXY_LifeEssenceExtractor_MemoryExtract>
+  <MEXY_LifeEssenceExtractor_MemoryToggleAll>&#20840;&#36873; / &#20840;&#19981;&#36873;</MEXY_LifeEssenceExtractor_MemoryToggleAll>
+  <MEXY_LifeEssenceExtractor_NoMemorySelected>&#26410;&#36873;&#25321;&#20219;&#20309;&#24050;&#23384;&#20648;&#30340;&#25216;&#33021;&#35760;&#24518;.</MEXY_LifeEssenceExtractor_NoMemorySelected>
+  <MEXY_LifeEssenceExtractor_NoMemoryToExtract>&#27809;&#26377;&#21487;&#25552;&#21462;&#30340;&#24050;&#36873;&#25216;&#33021;&#35760;&#24518;.</MEXY_LifeEssenceExtractor_NoMemoryToExtract>
+  <MEXY_LifeEssenceExtractor_MemoryExtracted>&#24050;&#25552;&#21462; {0}.</MEXY_LifeEssenceExtractor_MemoryExtracted>
+  <MEXY_StandardMemoryStorageUnit_StoredMemories>&#24050;&#23384;&#20648;&#35760;&#24518;</MEXY_StandardMemoryStorageUnit_StoredMemories>
+  <MEXY_StandardMemoryStorageUnit_MemoryLine>{0}: {1} XP</MEXY_StandardMemoryStorageUnit_MemoryLine>
+  <MEXY_StandardMemoryStorageUnit_NoStoredMemory>&#27809;&#26377;&#24050;&#23384;&#20648;&#30340;&#25216;&#33021;&#35760;&#24518;.</MEXY_StandardMemoryStorageUnit_NoStoredMemory>
+  <MEXY_StandardMemoryStorageUnit_NoSkillTarget>&#26080;&#27861;&#20351;&#29992;: &#30446;&#26631;&#27809;&#26377;&#25216;&#33021;.</MEXY_StandardMemoryStorageUnit_NoSkillTarget>
+  <MEXY_StandardMemoryStorageUnit_Use>&#20351;&#29992; {0}</MEXY_StandardMemoryStorageUnit_Use>
+  <MEXY_StandardMemoryStorageUnit_Applied>&#24050;&#23558; {0} &#24212;&#29992;&#20110; {1}.</MEXY_StandardMemoryStorageUnit_Applied>
+  <MEXY_StandardMemoryStorageUnit_SkippedDisabled>&#20026; {1} &#36339;&#36807;&#20102; {0} &#26465;&#34987;&#31105;&#29992;&#30340;&#25216;&#33021;&#35760;&#24518;.</MEXY_StandardMemoryStorageUnit_SkippedDisabled>
+</LanguageData>

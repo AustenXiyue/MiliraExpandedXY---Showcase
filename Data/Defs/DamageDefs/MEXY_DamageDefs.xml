@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <DamageDef Name="MEXY_Heliolysis">
+        <defName>MEXY_Heliolysis</defName>
+        <label>Heliolysis</label>
+        <workerClass>MiliraExpandedXY.NoLos_DamageWorker_AddInjury</workerClass>
+        <externalViolence>true</externalViolence>
+        <isExplosive>true</isExplosive>
+        <deathMessage>{0} die from structural collapse of body organizes</deathMessage>
+        <hediff>SolarAblation</hediff>
+        <hediffSolid>MeltFracture</hediffSolid>
+        <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+        <armorCategory>Sharp</armorCategory>
+        <minDamageToFragment>15</minDamageToFragment>
+        <defaultDamage>50</defaultDamage>
+        <defaultStoppingPower>2</defaultStoppingPower>
+        <defaultArmorPenetration>0.15</defaultArmorPenetration>
+        <buildingDamageFactorImpassable>1</buildingDamageFactorImpassable>
+        <buildingDamageFactorPassable>1</buildingDamageFactorPassable>
+        <plantDamageFactor>1</plantDamageFactor>
+        <corpseDamageFactor>0.15</corpseDamageFactor>
+        <explosionAffectOutsidePartsOnly>false</explosionAffectOutsidePartsOnly>
+        <explosionHeatEnergyPerCell>20</explosionHeatEnergyPerCell>
+        <explosionCellFleck>BlastDry</explosionCellFleck>
+        <explosionColorCenter>(1, 0.5, 0.3)</explosionColorCenter>
+        <explosionColorEdge>(0.6, 0.5, 0.4)</explosionColorEdge>
+        <soundExplosion>Explosion_Bomb</soundExplosion>
+        <combatLogRules>MEXY_Damage_StarCoreExplosion</combatLogRules>
+        <additionalHediffs>
+            <li>
+                <hediff>MEXY_SolarErosion</hediff>
+                <victimSeverityScalingByInvBodySize>true</victimSeverityScalingByInvBodySize>
+                <severityPerDamageDealt>0.02</severityPerDamageDealt>
+            </li>
+            <!--li>
+                <hediff>Milira_PlasmaMeltdown</hediff>
+                <victimSeverityScalingByInvBodySize>true</victimSeverityScalingByInvBodySize>
+                <severityPerDamageDealt>0.02</severityPerDamageDealt>
+            </li-->
+        </additionalHediffs>
+    </DamageDef>
+    <DamageDef ParentName="MEXY_Heliolysis">
+        <defName>MEXY_Heliolysis_LongFleck</defName>
+        <label>Heliolysis</label>
+        <soundExplosion></soundExplosion>
+        <workerClass>MiliraExpandedXY.AllParts_DamageWorker_AddInjury</workerClass>
+        <explosionCellFleck>BlastDry_Long</explosionCellFleck>
+    </DamageDef>
+
+
+
+    
+    <DamageDef Name="MEXY_SolarErosion">
+        <defName>MEXY_SolarErosion</defName>
+        <label>Solar Erosion</label>
+        <workerClass>DamageWorker_AddInjury</workerClass>
+        <externalViolence>true</externalViolence>
+        <deathMessage>{0}'s key functional tissue has been eroded</deathMessage>
+        <hediff>SolarAblation</hediff>
+        <hediffSolid>MeltFracture</hediffSolid>
+        <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+        <armorCategory>Sharp</armorCategory>
+        <overkillPctToDestroyPart>0~0.7</overkillPctToDestroyPart>
+        <isRanged>true</isRanged>
+        <makesAnimalsFlee>true</makesAnimalsFlee>
+        <combatLogRules>MEXY_Damage_StarCoreExplosion</combatLogRules>
+        <additionalHediffs>
+            <li>
+                <hediff>MEXY_SolarErosion</hediff>
+                <victimSeverityScalingByInvBodySize>true</victimSeverityScalingByInvBodySize>
+                <severityPerDamageDealt>0.02</severityPerDamageDealt>
+            </li>
+        </additionalHediffs>
+    </DamageDef>
+
+    <DamageDef ParentName="MEXY_SolarErosion" Name="MEXY_StellarErosion">
+        <defName>MEXY_StellarErosion</defName>
+        <label>Stellar Erosion</label>
+        <workerClass>DamageWorker_Flame</workerClass>
+        <armorCategory>Heat</armorCategory>
+    </DamageDef>
+
+    <DamageDef ParentName="MEXY_SolarErosion" Name="MEXY_LongbowArmorPiercing">
+        <defName>MEXY_LongbowArmorPiercing</defName>
+        <label>Longbow Armor Piercing</label>
+        <workerClass>MiliraExpandedXY.LongbowArmorPiercing_DamageWorker_AddInjury</workerClass>
+        <defaultDamage>30</defaultDamage>
+        <defaultArmorPenetration>1.00</defaultArmorPenetration>
+        <soundExplosion></soundExplosion>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.LongbowArmorPiercingDamage_ModExtension">
+                <enableOverpenetration>true</enableOverpenetration>
+                <lowDamageMultiplier>1</lowDamageMultiplier>
+                <idealExtraDamagePoolMultiplier>5</idealExtraDamagePoolMultiplier>
+                <idealExtraDamagePoolBase>150</idealExtraDamagePoolBase>
+            </li>
+        </modExtensions>
+    </DamageDef>
+
+    <DamageDef ParentName="MEXY_LongbowArmorPiercing">
+        <defName>MEXY_LongbowArmorPiercingSpecialized</defName>
+        <label>Longbow Armor Piercing Specialized</label>
+        <defaultArmorPenetration>1.00</defaultArmorPenetration>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.LongbowArmorPiercingDamage_ModExtension">
+                <enableOverpenetration>false</enableOverpenetration>
+                <lowDamageMultiplier>1</lowDamageMultiplier>
+                <idealExtraDamagePoolMultiplier>5</idealExtraDamagePoolMultiplier>
+                <idealExtraDamagePoolBase>150</idealExtraDamagePoolBase>
+            </li>
+        </modExtensions>
+    </DamageDef>
+
+    <DamageDef>
+        <defName>MEXY_DecayEnergy</defName>
+        <label>Decay Energy</label>
+        <workerClass>DamageWorker_AddInjury</workerClass>
+        <externalViolence>true</externalViolence>
+        <ignoreShields>true</ignoreShields>
+        <deathMessage>{0}'s body was destabilized by decay energy</deathMessage>
+        <hediff>MEXY_DecayEnergyInjury</hediff>
+        <hediffSolid>MEXY_DecayEnergyInjury</hediffSolid>
+        <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+        <armorCategory>Sharp</armorCategory>
+        <defaultDamage>10</defaultDamage>
+        <defaultArmorPenetration>999</defaultArmorPenetration>
+        <defaultStoppingPower>0</defaultStoppingPower>
+        <isRanged>true</isRanged>
+        <combatLogRules>MEXY_Damage_StarCoreExplosion</combatLogRules>
+    </DamageDef>
+
+    <DamageDef>
+        <defName>MEXY_ForceDecayShieldProbe</defName>
+        <label>Force Decay Shield Probe</label>
+        <workerClass>MiliraExpandedXY.NoOp_DamageWorker</workerClass>
+        <externalViolence>false</externalViolence>
+        <ignoreShields>false</ignoreShields>
+        <armorCategory>Blunt</armorCategory>
+        <defaultDamage>1</defaultDamage>
+        <defaultArmorPenetration>0</defaultArmorPenetration>
+        <defaultStoppingPower>0</defaultStoppingPower>
+        <isRanged>true</isRanged>
+    </DamageDef>
+
+    <DamageDef>
+        <defName>MEXY_FoldedSpaceKineticMapping</defName>
+        <label>folded space kinetic mapping</label>
+        <workerClass>MiliraExpandedXY.FoldedSpaceKineticMapping_DamageWorker_AddInjury</workerClass>
+        <externalViolence>true</externalViolence>
+        <deathMessage>{0}'s internal organs were crushed by folded-space kinetic transfer</deathMessage>
+        <hediff>Crush</hediff>
+        <hediffSolid>Crack</hediffSolid>
+        <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+        <armorCategory>Blunt</armorCategory>
+        <defaultDamage>100</defaultDamage>
+        <defaultArmorPenetration>2</defaultArmorPenetration>
+        <defaultStoppingPower>0</defaultStoppingPower>
+        <isRanged>true</isRanged>
+        <makesAnimalsFlee>true</makesAnimalsFlee>
+    </DamageDef>
+
+    <DamageDef>
+        <defName>MEXY_RiftEdge_FocusedSeverance</defName>
+        <label>rift edge focused severance</label>
+        <workerClass>MiliraExpandedXY.MappedInternalPart_DamageWorker_AddInjury</workerClass>
+        <externalViolence>true</externalViolence>
+        <ignoreShields>false</ignoreShields>
+        <deathMessage>{0}'s internal organs were severed by a focused rift edge</deathMessage>
+        <hediff>Crush</hediff>
+        <hediffSolid>Crack</hediffSolid>
+        <armorCategory>Blunt</armorCategory>
+        <defaultDamage>10</defaultDamage>
+        <defaultArmorPenetration>0</defaultArmorPenetration>
+        <defaultStoppingPower>0</defaultStoppingPower>
+        <isRanged>true</isRanged>
+        <makesAnimalsFlee>true</makesAnimalsFlee>
+    </DamageDef>
+
+    <DamageDef>
+        <defName>MEXY_RiftEdge_CascadeSeverance</defName>
+        <label>rift edge cascade severance</label>
+        <workerClass>MiliraExpandedXY.MappedInternalAllParts_DamageWorker_AddInjury</workerClass>
+        <externalViolence>true</externalViolence>
+        <ignoreShields>false</ignoreShields>
+        <deathMessage>{0}'s internal organs were severed by a cascading rift edge</deathMessage>
+        <hediff>Crush</hediff>
+        <hediffSolid>Crack</hediffSolid>
+        <armorCategory>Blunt</armorCategory>
+        <defaultDamage>10</defaultDamage>
+        <defaultArmorPenetration>0</defaultArmorPenetration>
+        <defaultStoppingPower>0</defaultStoppingPower>
+        <isRanged>true</isRanged>
+        <makesAnimalsFlee>true</makesAnimalsFlee>
+    </DamageDef>
+
+    <DamageDef>
+        <defName>MEXY_RiftEdge_EdgeSeverance</defName>
+        <label>rift edge blade severance</label>
+        <workerClass>DamageWorker_AddInjury</workerClass>
+        <externalViolence>true</externalViolence>
+        <ignoreShields>false</ignoreShields>
+        <deathMessage>{0}'s body was severed by a rift edge blade</deathMessage>
+        <hediff>MEXY_RiftEdge_EdgeInjury</hediff>
+        <hediffSolid>MEXY_RiftEdge_EdgeInjury</hediffSolid>
+        <armorCategory>Sharp</armorCategory>
+        <defaultDamage>10</defaultDamage>
+        <defaultArmorPenetration>999</defaultArmorPenetration>
+        <defaultStoppingPower>0</defaultStoppingPower>
+        <isRanged>true</isRanged>
+        <makesAnimalsFlee>true</makesAnimalsFlee>
+    </DamageDef>
+
+</Defs> 

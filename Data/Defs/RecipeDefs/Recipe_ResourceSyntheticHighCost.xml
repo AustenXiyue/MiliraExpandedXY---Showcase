@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <RecipeDef>
+        <defName>MEXY_Synthetizing_GravilatticeAlloyHC</defName>
+        <label>Synthesize Gravilattice Alloy (Inefficient)</label>
+        <description>Compress Splendid Steel to high density while etching internal control circuits. Compared to the high-temperature environment and ideal operating conditions within the Solar Furnace, manufacturing through the Universal Workbench requires more resources.</description>
+        <jobString>synthesizing Gravilattice Alloy.</jobString>
+        <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+        <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+        <workAmount>2000</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SplendidSteel</li>
+                    </thingDefs>
+                </filter>
+                <count>300</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>ComponentIndustrial</li>
+                    </thingDefs>
+                </filter>
+                <count>30</count>
+            </li>
+        </ingredients>
+        <products>
+            <MEXY_GravilatticeAlloy>20</MEXY_GravilatticeAlloy>
+        </products>
+        <recipeUsers>
+            <li>Milira_UniversalBench</li>
+        </recipeUsers>
+        <researchPrerequisite>MEXY_SpaceMaterialsScience</researchPrerequisite>
+    </RecipeDef>
+
+    <RecipeDef>
+        <defName>MEXY_Synthetizing_GravilatticeSilkHC</defName>
+        <label>Synthesize Gravilattice Silk (Inefficient)</label>
+        <description>Compress Gravilattice Alloy and Feather Thread to create high-density fabric. Compared to the high-temperature environment and ideal operating conditions within the Solar Furnace, manufacturing through the Universal Workbench requires more resources.</description>
+        <jobString>synthesizing Gravilattice Silk.</jobString>
+        <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+        <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+        <workAmount>2000</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>MEXY_GravilatticeAlloy</li>
+                    </thingDefs>
+                </filter>
+                <count>15</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_FeatherThread</li>
+                    </thingDefs>
+                </filter>
+                <count>30</count>
+            </li>
+        </ingredients>
+        <products>
+            <MEXY_GravilatticeSilk>20</MEXY_GravilatticeSilk>
+        </products>
+        <recipeUsers>
+            <li>Milira_UniversalBench</li>
+        </recipeUsers>
+        <researchPrerequisite>MEXY_SpaceMaterialsScience</researchPrerequisite>
+    </RecipeDef>
+
+    
+
+
+
+
+    <RecipeDef>
+        <defName>MEXY_Synthetizing_PsycholuxCrystalHC</defName>
+        <label>Synthesize Psycholux Crystal (Inefficient)</label>
+        <description>Etch Solar Crystals with high-energy rays to create integrated pattern structures. Compared to the high-temperature environment and ideal operating conditions within the Solar Furnace, manufacturing through the Universal Workbench requires more resources.</description>
+        <jobString>synthesizing Psycholux Crystal.</jobString>
+        <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+        <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+        <workAmount>6000</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <skillRequirements>
+            <Crafting>12</Crafting>
+            <Intellectual>15</Intellectual>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SolarCrystal</li>
+                    </thingDefs>
+                </filter>
+                <count>6</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SplendidSteel</li>
+                    </thingDefs>
+                </filter>
+                <count>225</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>ComponentSpacer</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <products>
+            <MEXY_PsycholuxCrystal>1</MEXY_PsycholuxCrystal>
+        </products>
+        <recipeUsers>
+            <li>Milira_UniversalBench</li>
+        </recipeUsers>
+        <researchPrerequisite>MEXY_LatticedLifeEnergy</researchPrerequisite>
+    </RecipeDef>
+    <RecipeDef>
+        <defName>MEXY_Synthetizing_OverloadCrystalHC</defName>
+        <label>Synthesize Overload Crystal (Inefficient)</label>
+        <description>Etch Solar Crystals with high-energy rays and infuse with energy after initial formation. Compared to the high-temperature environment and ideal operating conditions within the Solar Furnace, manufacturing through the Universal Workbench requires more resources.</description>
+        <jobString>synthesizing Overload Crystal.</jobString>
+        <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+        <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+        <workAmount>6000</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SolarCrystal</li>
+                    </thingDefs>
+                </filter>
+                <count>3</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SplendidSteel</li>
+                    </thingDefs>
+                </filter>
+                <count>75</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>ComponentIndustrial</li>
+                    </thingDefs>
+                </filter>
+                <count>3</count>
+            </li>
+        </ingredients>
+        <products>
+            <MEXY_OverloadCrystal>1</MEXY_OverloadCrystal>
+        </products>
+        <recipeUsers>
+            <li>Milira_UniversalBench</li>
+        </recipeUsers>
+        <researchPrerequisites>
+            <li>MEXY_LatticedLifeEnergy</li>
+            <li>MEXY_EnergyBodyStasis</li>
+        </researchPrerequisites>
+    </RecipeDef>
+
+    <RecipeDef>
+        <defName>MEXY_Synthetizing_MiracleCrystalHC</defName>
+        <label>Synthesize Miracle Crystal (Inefficient)</label>
+        <description>Etch Solar Crystals with high-energy rays and infuse with life energy after initial formation. Compared to the high-temperature environment and ideal operating conditions within the Solar Furnace, manufacturing through the Universal Workbench requires more resources.</description>
+        <jobString>synthesizing Miracle Crystal.</jobString>
+        <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+        <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+        <workAmount>6000</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SolarCrystal</li>
+                    </thingDefs>
+                </filter>
+                <count>3</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SplendidSteel</li>
+                    </thingDefs>
+                </filter>
+                <count>75</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>MedicineHerbal</li>
+                    </thingDefs>
+                </filter>
+                <count>12</count>
+            </li>
+        </ingredients>
+        <products>
+            <MEXY_MiracleCrystal>1</MEXY_MiracleCrystal>
+        </products>
+        <recipeUsers>
+            <li>Milira_UniversalBench</li>
+        </recipeUsers>
+        <researchPrerequisite>MEXY_LifeMiracle</researchPrerequisite>
+    </RecipeDef>
+
+    <RecipeDef>
+        <defName>MEXY_Synthetizing_HighEnergyMatterUnitHC</defName>
+        <label>Synthesize High-Energy Matter Unit (Inefficient)</label>
+        <description>Stabilize standard matter units into a high-energy matter unit. Compared to standard matter recomposition, manufacturing through the Universal Workbench requires more resources.</description>
+        <jobString>synthesizing high-energy matter unit.</jobString>
+        <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+        <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+        <workAmount>3000</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>MEXY_StandardMatterUnit</li>
+                    </thingDefs>
+                </filter>
+                <count>23</count>
+            </li>
+        </ingredients>
+        <products>
+            <MEXY_HighEnergyMatterUnit>1</MEXY_HighEnergyMatterUnit>
+        </products>
+        <recipeUsers>
+            <li>Milira_UniversalBench</li>
+        </recipeUsers>
+        <researchPrerequisite>MEXY_EnergyBodyStasis</researchPrerequisite>
+    </RecipeDef>
+	
+
+
+</Defs>

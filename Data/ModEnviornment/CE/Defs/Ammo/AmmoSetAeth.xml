@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!-- ==================== AmmoSet ========================== -->
+
+    <CombatExtended.AmmoSetDef>
+        <defName>AmmoSet_MEXYAethJud</defName>
+        <label>Solaris Matter Cell</label>
+        <ammoTypes>
+            <li Class="MiliraExpandedXYCE.Charged_AmmoLink">
+                <ammo>Ammo_SolarisMatterCell</ammo>
+                <projectile>MEXY_BulletCE_AethJud</projectile>
+                <chargedProjectile>MEXY_BulletCE_AethJud_Charged</chargedProjectile>
+                <alteredProjectile>MEXY_BulletCE_AethJudExplosive</alteredProjectile>
+                <alteredChargedProjectile>MEXY_BulletCE_AethJudExplosive_Charged</alteredChargedProjectile>
+            </li>
+            <li Class="MiliraExpandedXYCE.Charged_AmmoLink">
+                <ammo>Ammo_SolarisMatterCellEMP</ammo>
+                <projectile>MEXY_BulletCE_AethJudEMP</projectile>
+                <chargedProjectile>MEXY_BulletCE_AethJudEMP_Charged</chargedProjectile>
+                <alteredProjectile>MEXY_BulletCE_AethJudEMPExplosive</alteredProjectile>
+                <alteredChargedProjectile>MEXY_BulletCE_AethJudEMPExplosive_Charged</alteredChargedProjectile>
+            </li>
+            <li Class="MiliraExpandedXYCE.Charged_AmmoLink">
+                <ammo>Ammo_SolarisMatterCellOverload</ammo>
+                <projectile>MEXY_BulletCE_AethJudOverload</projectile>
+                <chargedProjectile>MEXY_BulletCE_AethJudOverload_Charged</chargedProjectile>
+                <alteredProjectile>MEXY_BulletCE_AethJudOverloadExplosive</alteredProjectile>
+                <alteredChargedProjectile>MEXY_BulletCE_AethJudOverloadExplosive_Charged</alteredChargedProjectile>
+            </li>
+        </ammoTypes>
+    </CombatExtended.AmmoSetDef>
+
+
+    <!-- ================== Projectiles ================== -->
+
+    <!-- ================== Normal Ammo ================== -->
+
+    <ThingDef ParentName="BaseBulletCE" Name="MEXY_BulletCE_AethJud">
+        <defName>MEXY_BulletCE_AethJud</defName>
+        <label>Solaris Beam</label>
+        <thingClass>MiliraExpandedXYCE.AbsoluteHit_BulletCE</thingClass>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageDef>MEXY_SolarErosion</damageDef>
+            <damageAmountBase>70</damageAmountBase>
+            <armorPenetrationSharp>50</armorPenetrationSharp>
+            <armorPenetrationBlunt>75</armorPenetrationBlunt>
+            <stoppingPower>10</stoppingPower>
+            <speed>999</speed>
+            <flyOverhead>true</flyOverhead>
+        </projectile>
+        <graphicData>
+            <texPath>Milira/ProjectileNew/Bullet_Plasma</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>0</drawSize>
+        </graphicData>
+        <modExtensions>
+            <li Class="MiliraExpandedXYCE.CustomBulletCE_ModExtension">
+                <landingEffecterDef>MEXY_Aetherim_HitLand</landingEffecterDef>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_BulletCE_AethJud">
+        <defName>MEXY_BulletCE_AethJud_Charged</defName>
+        <label>Solaris Beam Charged</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>105</damageAmountBase>
+            <armorPenetrationSharp>75</armorPenetrationSharp>
+            <armorPenetrationBlunt>112.5</armorPenetrationBlunt>
+            <stoppingPower>20</stoppingPower>
+            <speed>999</speed>
+            <flyOverhead>true</flyOverhead>
+        </projectile>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_BulletCE_AethJud">
+        <defName>MEXY_BulletCE_AethJudExplosive</defName>
+        <label>Solaris Beam Explosive</label>
+        <projectile Class="MiliraExpandedXYCE.ExplosiveProjectilePropertiesCE">
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <damageAmountBase>50</damageAmountBase>
+            <explosionRadius>2</explosionRadius>
+            <armorPenetrationSharp>33</armorPenetrationSharp>
+            <armorPenetrationBlunt>50</armorPenetrationBlunt>
+            <stoppingPower>10</stoppingPower>
+            <speed>999</speed>
+            <flyOverhead>true</flyOverhead>
+        </projectile>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_BulletCE_AethJud">
+        <defName>MEXY_BulletCE_AethJudExplosive_Charged</defName>
+        <label>Solaris Beam Explosive Charged</label>
+        <projectile Class="MiliraExpandedXYCE.ExplosiveProjectilePropertiesCE">
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <damageAmountBase>75</damageAmountBase>
+            <explosionRadius>3</explosionRadius>
+            <armorPenetrationSharp>50</armorPenetrationSharp>
+            <armorPenetrationBlunt>75</armorPenetrationBlunt>
+            <stoppingPower>20</stoppingPower>
+            <speed>999</speed>
+            <flyOverhead>true</flyOverhead>
+        </projectile>
+    </ThingDef>
+
+    <!-- ================== EMP Ammo ================== -->
+
+    <ThingDef ParentName="BaseBulletCE" Name="MEXY_BulletCE_AethJudEMP">
+        <defName>MEXY_BulletCE_AethJudEMP</defName>
+        <label>Solaris EMP Beam</label>
+        <thingClass>MiliraExpandedXYCE.AbsoluteHit_BulletCE</thingClass>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageDef>MEXY_SolarErosion</damageDef>
+            <damageAmountBase>35</damageAmountBase>
+            <secondaryDamage Inherit="False">
+                <li>
+                    <def>EMP</def>
+                    <amount>35</amount>
+                </li>
+            </secondaryDamage>
+            <empShieldBreakChance>0.175</empShieldBreakChance>
+            <armorPenetrationSharp>50</armorPenetrationSharp>
+            <armorPenetrationBlunt>75</armorPenetrationBlunt>
+            <stoppingPower>10</stoppingPower>
+            <speed>999</speed>
+            <flyOverhead>true</flyOverhead>
+        </projectile>
+        <graphicData>
+            <texPath>Milira/ProjectileNew/Bullet_Plasma</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>0</drawSize>
+        </graphicData>
+        <modExtensions>
+            <li Class="MiliraExpandedXYCE.CustomBulletCE_ModExtension">
+                <landingEffecterDef>MEXY_Aetherim_HitLandMoreParticle</landingEffecterDef>
+            </li>
+        </modExtensions>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_BulletCE_AethJudEMP">
+        <defName>MEXY_BulletCE_AethJudEMP_Charged</defName>
+        <label>Solaris EMP Beam Charged</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>53</damageAmountBase>
+            <secondaryDamage Inherit="False">
+                <li>
+                    <def>EMP</def>
+                    <amount>53</amount>
+                </li>
+            </secondaryDamage>
+            <empShieldBreakChance>0.31875</empShieldBreakChance>
+            <armorPenetrationSharp>75</armorPenetrationSharp>
+            <armorPenetrationBlunt>112.5</armorPenetrationBlunt>
+            <stoppingPower>20</stoppingPower>
+            <speed>999</speed>
+            <flyOverhead>true</flyOverhead>
+        </projectile>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_BulletCE_AethJudEMP">
+        <defName>MEXY_BulletCE_AethJudEMPExplosive</defName>
+        <label>Solaris EMP Beam Explosive</label>
+        <projectile Class="MiliraExpandedXYCE.ExplosiveProjectilePropertiesCE">
+            <damageDef>EMP</damageDef>
+            <damageAmountBase>50</damageAmountBase>
+            <secondaryDamage Inherit="False">
+            </secondaryDamage>
+            <explosionRadius>2</explosionRadius>
+            <empShieldBreakChance>0.125</empShieldBreakChance>
+            <armorPenetrationSharp>33</armorPenetrationSharp>
+            <armorPenetrationBlunt>50</armorPenetrationBlunt>
+            <stoppingPower>10</stoppingPower>
+            <speed>999</speed>
+            <flyOverhead>true</flyOverhead>
+        </projectile>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_BulletCE_AethJudEMP">
+        <defName>MEXY_BulletCE_AethJudEMPExplosive_Charged</defName>
+        <label>Solaris EMP Beam Explosive Charged</label>
+        <projectile Class="MiliraExpandedXYCE.ExplosiveProjectilePropertiesCE">
+            <damageDef>EMP</damageDef>
+            <damageAmountBase>76</damageAmountBase>
+            <secondaryDamage Inherit="False">
+            </secondaryDamage>
+            <explosionRadius>3</explosionRadius>
+            <empShieldBreakChance>0.2</empShieldBreakChance>
+            <armorPenetrationSharp>50</armorPenetrationSharp>
+            <armorPenetrationBlunt>75</armorPenetrationBlunt>
+            <stoppingPower>20</stoppingPower>
+            <speed>999</speed>
+            <flyOverhead>true</flyOverhead>
+        </projectile>
+    </ThingDef>
+
+    <!-- ================== Overload Ammo ================== -->
+    <ThingDef ParentName="BaseBulletCE" Name="MEXY_BulletCE_AethJudOverload">
+        <defName>MEXY_BulletCE_AethJudOverload</defName>
+        <label>Solaris Overload Beam</label>
+        <thingClass>MiliraExpandedXYCE.AbsoluteHit_BulletCE</thingClass>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageDef>MEXY_SolarErosion</damageDef>
+            <damageAmountBase>105</damageAmountBase>
+            <armorPenetrationSharp>25</armorPenetrationSharp>
+            <armorPenetrationBlunt>37.5</armorPenetrationBlunt>
+            <stoppingPower>10</stoppingPower>
+            <speed>999</speed>
+            <flyOverhead>true</flyOverhead>
+        </projectile>
+        <graphicData>
+            <texPath>Milira/ProjectileNew/Bullet_Plasma</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>0</drawSize>
+        </graphicData>
+        <modExtensions>
+            <li Class="MiliraExpandedXYCE.CustomBulletCE_ModExtension">
+                <landingEffecterDef>MEXY_Aetherim_HitLand</landingEffecterDef>
+            </li>
+        </modExtensions>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_BulletCE_AethJudOverload">
+        <defName>MEXY_BulletCE_AethJudOverload_Charged</defName>
+        <label>Solaris Overload Beam Charged</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>158</damageAmountBase>
+            <armorPenetrationSharp>37.5</armorPenetrationSharp>
+            <armorPenetrationBlunt>56.25</armorPenetrationBlunt>
+            <stoppingPower>20</stoppingPower>
+            <speed>999</speed>
+            <flyOverhead>true</flyOverhead>
+        </projectile>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_BulletCE_AethJudOverload">
+        <defName>MEXY_BulletCE_AethJudOverloadExplosive</defName>
+        <label>Solaris Overload Beam Explosive</label>
+        <projectile Class="MiliraExpandedXYCE.ExplosiveProjectilePropertiesCE">
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <damageAmountBase>75</damageAmountBase>
+            <explosionRadius>2</explosionRadius>
+            <armorPenetrationSharp>16.5</armorPenetrationSharp>
+            <armorPenetrationBlunt>25</armorPenetrationBlunt>
+            <stoppingPower>10</stoppingPower>
+            <speed>999</speed>
+            <flyOverhead>true</flyOverhead>
+        </projectile>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_BulletCE_AethJudOverload">
+        <defName>MEXY_BulletCE_AethJudOverloadExplosive_Charged</defName>
+        <label>Solaris Overload Beam Explosive Charged</label>
+        <projectile Class="MiliraExpandedXYCE.ExplosiveProjectilePropertiesCE">
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <damageAmountBase>113</damageAmountBase>
+            <explosionRadius>3</explosionRadius>
+            <armorPenetrationSharp>25</armorPenetrationSharp>
+            <armorPenetrationBlunt>37.5</armorPenetrationBlunt>
+            <stoppingPower>20</stoppingPower>
+            <speed>999</speed>
+            <flyOverhead>true</flyOverhead>
+        </projectile>
+    </ThingDef>
+
+</Defs>

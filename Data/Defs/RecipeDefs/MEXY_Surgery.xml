@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <RecipeDef ParentName="SurgeryFlesh">
+        <defName>MEXY_MiracleBionicSurgery</defName>
+        <label>Crystal surgery - immunity enhancement</label>
+        <description>Integrate the energy of miracle crystals into the organs and immune system, significantly enhancing immunity speed and resistance to foreign diseases. The crystalline energy forms a protective barrier within the body, granting temporary immunity to most pathogens while accelerating the natural healing process.</description>
+        <jobString>Performing crystal core immunity enhancement surgery.</jobString>
+        <workerClass>Recipe_AddHediff</workerClass>
+        <addsHediff>MEXY_MiracleBionic</addsHediff>
+        <displayPriority>100</displayPriority>
+        <workAmount>3000</workAmount>
+        <surgerySuccessChanceFactor>10</surgerySuccessChanceFactor>
+        <hideBodyPartNames>true</hideBodyPartNames>
+        <targetsBodyPart>false</targetsBodyPart>
+        <anesthetize>false</anesthetize>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>MEXY_MiracleCrystal</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>MEXY_MiracleCrystal</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <skillRequirements>
+            <Medicine>8</Medicine>
+        </skillRequirements>
+        <researchPrerequisites>
+            <li>MEXY_LifeMiracle</li>
+        </researchPrerequisites>
+    </RecipeDef>
+
+    <RecipeDef ParentName="SurgeryFlesh">
+        <defName>MEXY_RapidRegenerationSurgery</defName>
+        <label>Crystal surgery - rapid recovery</label>
+        <description>Channel the energy from miracle crystals directly into the body, providing rapid recovery effects. Compared to simple battlefield transmission, this injection method minimizes energy loss and delivers superior healing power. The crystalline energy creates a regenerative matrix that accelerates tissue repair far beyond natural limits.</description>
+        <jobString>Performing crystal core rapid recovery surgery.</jobString>
+        <workerClass>Recipe_AddHediff</workerClass>
+        <addsHediff>MEXY_RapidRegeneration</addsHediff>
+        <displayPriority>101</displayPriority>
+        <workAmount>4000</workAmount>
+        <surgerySuccessChanceFactor>10</surgerySuccessChanceFactor>
+        <hideBodyPartNames>true</hideBodyPartNames>
+        <targetsBodyPart>false</targetsBodyPart>
+        <anesthetize>false</anesthetize>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>MEXY_MiracleCrystal</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>MEXY_MiracleCrystal</li>
+            </thingDefs>
+            <categories>
+                <li>Medicine</li>
+            </categories>
+        </fixedIngredientFilter>
+        <skillRequirements>
+            <Medicine>10</Medicine>
+        </skillRequirements>
+        <researchPrerequisites>
+            <li>MEXY_LifeMiracle</li>
+        </researchPrerequisites>
+    </RecipeDef>
+
+    <RecipeDef ParentName="SurgeryFlesh">
+        <defName>MEXY_ChronicDiseaseCureSurgery</defName>
+        <label>Crystal surgery - disease cure</label>
+        <description>Utilize the abundant life energy within miracle crystals to cure chronic diseases that cannot be treated by conventional means. The crystalline life force penetrates deep into affected tissues, reversing degenerative processes and restoring optimal cellular function. This procedure can eliminate conditions such as bad backs, frailty, cataracts, dementia, and other degenerative ailments.</description>
+        <jobString>Performing crystal core disease cure surgery.</jobString>
+        <workerClass>MiliraExpandedXY.Recipe_RemoveChronicDiseases</workerClass>
+        <displayPriority>102</displayPriority>
+        <workAmount>5000</workAmount>
+        <surgerySuccessChanceFactor>10</surgerySuccessChanceFactor>
+        <hideBodyPartNames>true</hideBodyPartNames>
+        <targetsBodyPart>false</targetsBodyPart>
+        <anesthetize>true</anesthetize>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>MEXY_MiracleCrystal</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+            <li>
+                <filter>
+                    <categories>
+                        <li>Medicine</li>
+                    </categories>
+                </filter>
+                <count>4</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>MEXY_MiracleCrystal</li>
+            </thingDefs>
+            <categories>
+                <li>Medicine</li>
+            </categories>
+            <disallowedThingDefs>
+                <li>MedicineHerbal</li>
+            </disallowedThingDefs>
+        </fixedIngredientFilter>
+        <skillRequirements>
+            <Medicine>12</Medicine>
+        </skillRequirements>
+        <researchPrerequisites>
+            <li>MEXY_LifeMiracle</li>
+        </researchPrerequisites>
+    </RecipeDef>
+
+    <RecipeDef ParentName="SurgeryFlesh">
+        <defName>MEXY_MiracleCureSurgery</defName>
+        <label>Crystal surgery - miracle healing</label>
+        <description>Utilize the abundant life energy within miracle crystals to cure almost all physical defects, including mental devastation such as crumbled minds. This ultimate healing procedure harnesses the full potential of crystalline life force to restore both body and mind to their optimal state. The treatment prioritizes mental conditions before addressing other ailments, ensuring comprehensive recovery.</description>
+        <jobString>Performing crystal core miracle healing surgery.</jobString>
+        <workerClass>MiliraExpandedXY.Recipe_MiracleCure</workerClass>
+        <displayPriority>103</displayPriority>
+        <workAmount>6000</workAmount>
+        <surgerySuccessChanceFactor>10</surgerySuccessChanceFactor>
+        <hideBodyPartNames>true</hideBodyPartNames>
+        <targetsBodyPart>false</targetsBodyPart>
+        <anesthetize>true</anesthetize>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>MEXY_MiracleCrystal</li>
+                    </thingDefs>
+                </filter>
+                <count>4</count>
+            </li>
+            <li>
+                <filter>
+                    <categories>
+                        <li>Medicine</li>
+                    </categories>
+                </filter>
+                <count>15</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>MEXY_MiracleCrystal</li>
+            </thingDefs>
+            <categories>
+                <li>Medicine</li>
+            </categories>
+            <disallowedThingDefs>
+                <li>MedicineHerbal</li>
+            </disallowedThingDefs>
+        </fixedIngredientFilter>
+        <skillRequirements>
+            <Medicine>16</Medicine>
+        </skillRequirements>
+        <researchPrerequisites>
+            <li>MEXY_LifeMiracle</li>
+        </researchPrerequisites>
+    </RecipeDef>
+
+    <RecipeDef ParentName="SurgeryFlesh">
+        <defName>MEXY_SoulAscensionSynchronizerSurgery</defName>
+        <label>Install soul ascension synchronizer</label>
+        <description>Implant a soul ascension synchronizer to stabilize the patient's consciousness and preserve skill memory during essence-cultivated resurrection.</description>
+        <jobString>Installing soul ascension synchronizer.</jobString>
+        <workerClass>Recipe_AddHediff</workerClass>
+        <addsHediff>MEXY_SoulAscensionSynchronizer</addsHediff>
+        <displayPriority>104</displayPriority>
+        <workAmount>4000</workAmount>
+        <surgerySuccessChanceFactor>10</surgerySuccessChanceFactor>
+        <hideBodyPartNames>true</hideBodyPartNames>
+        <targetsBodyPart>false</targetsBodyPart>
+        <anesthetize>true</anesthetize>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>MEXY_SoulAscensionSynchronizer</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>MEXY_SoulAscensionSynchronizer</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <skillRequirements>
+            <Medicine>10</Medicine>
+        </skillRequirements>
+    </RecipeDef>
+
+    <RecipeDef ParentName="SurgeryFlesh">
+        <defName>MEXY_InstallResonanceImplantSurgery</defName>
+        <label>Install resonance chip</label>
+        <description>Implant a resonance chip to convert psylink resonance into dedicated gravity drone carrier capacity.</description>
+        <jobString>Installing resonance chip.</jobString>
+        <workerClass>MiliraExpandedXY.Recipe_InstallResonanceImplant</workerClass>
+        <addsHediff>MEXY_DroneCarrierHediff</addsHediff>
+        <displayPriority>105</displayPriority>
+        <workAmount>4000</workAmount>
+        <surgerySuccessChanceFactor>10</surgerySuccessChanceFactor>
+        <hideBodyPartNames>true</hideBodyPartNames>
+        <targetsBodyPart>false</targetsBodyPart>
+        <anesthetize>true</anesthetize>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>MEXY_ResonanceImplant</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>MEXY_ResonanceImplant</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <skillRequirements>
+            <Medicine>10</Medicine>
+        </skillRequirements>
+        <researchPrerequisites>
+            <li>MEXY_MindDirectedResonance</li>
+        </researchPrerequisites>
+    </RecipeDef>
+
+</Defs>

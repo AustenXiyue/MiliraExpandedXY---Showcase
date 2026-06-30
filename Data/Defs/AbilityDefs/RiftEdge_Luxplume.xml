@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <MiliraExpandedXY.LuxPlumeSkill_AbilityDef ParentName="MEXY_Luxplume_PawnFlyer_Base">
+        <defName>MEXY_RiftEdgeScreenSlash_LuxPlume</defName>
+        <label>Rift Edge Screen Severance</label>
+        <description>Overloads the Luxplume Array through the Rift Edge, locking nearby enemies and unfolding wide phase cuts across the visible space before severing their main body structures.</description>
+        <iconPath>MiliraExpandedXY/Weapon/RiftEdge</iconPath>
+        <level>6</level>
+        <cooldownTicksRange>360</cooldownTicksRange>
+        <displayOrder>242</displayOrder>
+        <statBases>
+            <Ability_EntropyGain>0</Ability_EntropyGain>
+            <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+        </statBases>
+        <verbProperties>
+            <warmupTime>0.1</warmupTime>
+            <range>40.1</range>
+        </verbProperties>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_RiftEdgeLux_CompAbilityEffect">
+                <psychic>true</psychic>
+                <spaceSlashRampDrivesOffsetPixels>true</spaceSlashRampDrivesOffsetPixels>
+            </li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.AbilityVerb_ModExtension">
+                <PawnFlyer>MEXY_RiftEdgeScreenSlash_PawnFlyer</PawnFlyer>
+                <RequirePawnAbleToStand>false</RequirePawnAbleToStand>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_AbilityLeaf_Default</nodePresetDef>
+                <mainNodeKey>MEXY_Ability_Main_LuxRiftEdge</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_RiftEdgeScreenSlash</specificNodeKey>
+
+                <stableKey>Ability.RiftEdgeScreenSlash</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>EntropyGain</fieldId>
+                        <type>Float</type>
+                        <defaultFloat>0</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>psyFocusConsumption</fieldId>
+                        <type>Percent</type>
+                        <defaultFloat>0</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </MiliraExpandedXY.LuxPlumeSkill_AbilityDef>
+</Defs>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MiliraExpandedXY.Drone.Decision.Xml.DroneExecuteModuleDef>
+    <defName>None</defName>
+    <editorOrder>0</editorOrder>
+    <label>MEXY_DroneExecuteModule_None_Label</label>
+    <description>MEXY_DroneExecuteModule_None_Description</description>
+    <logicId>None</logicId>
+    <rangeCells>0</rangeCells>
+    <cooldownTicks>0</cooldownTicks>
+    <requiresLineOfSight>false</requiresLineOfSight>
+    <targetKind>None</targetKind>
+    <ownerDraftRequirement>Any</ownerDraftRequirement>
+    <boundTacticId>IdleWanderNearOwner</boundTacticId>
+    <allowedTacticIds>
+      <li>IdleWanderNearOwner</li>
+    </allowedTacticIds>
+    <editorBuildCostList>
+      <Steel>1</Steel>
+    </editorBuildCostList>
+  </MiliraExpandedXY.Drone.Decision.Xml.DroneExecuteModuleDef>
+</Defs>

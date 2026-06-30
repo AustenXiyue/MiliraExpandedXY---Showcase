@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ShaderTypeDef>
+        <defName>GravityWell</defName>
+        <shaderPath>XiyueCustomShader/GravityWell</shaderPath>
+    </ShaderTypeDef>
+    <ShaderTypeDef>
+        <defName>BlackHolePullTest</defName>
+        <shaderPath>XiyueCustomShader/BlackHolePullTest</shaderPath>
+    </ShaderTypeDef>
+    <ShaderTypeDef>
+        <defName>RotateCube</defName>
+        <shaderPath>XiyueCustomShader/Pseudo3DCube</shaderPath>
+    </ShaderTypeDef>
+</Defs>

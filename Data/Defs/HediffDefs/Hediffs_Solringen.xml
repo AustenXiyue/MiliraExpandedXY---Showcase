@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <HediffDef>
+        <defName>MiliraExpandedXY_Solringen_Buff</defName>
+        <label>Solringen - Tranquility</label>
+        <hediffClass>HediffWithComps</hediffClass>
+        <maxSeverity>1</maxSeverity>
+        <initialSeverity>1</initialSeverity>
+        <isBad>false</isBad>
+        <defaultLabelColor>(0.52, 1, 1)</defaultLabelColor>
+        <description>The Solringen’s superconscious entity uses gentle psionic energy to enhance productivity and optimize mental processes.</description>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <disappearsAfterTicks>30</disappearsAfterTicks>
+            </li>
+            <li Class="HediffCompProperties_DisappearsOnDeath" />
+        </comps>
+        <stages>
+            <li>
+                <statFactors>
+                    <WorkSpeedGlobal>1.3</WorkSpeedGlobal>
+                    <RestFallRateFactor>0.8</RestFallRateFactor>
+                    <JoyFallRateFactor>0.8</JoyFallRateFactor>
+                </statFactors>
+                <statOffsets>
+                    <MentalBreakThreshold>-0.1</MentalBreakThreshold>
+                </statOffsets> 
+            </li>
+        </stages>
+    </HediffDef>
+    <HediffDef>
+        <defName>MiliraExpandedXY_Solringen_BuffCombat</defName>
+        <label>Solringen – Resonance</label>
+        <hediffClass>HediffWithComps</hediffClass>
+        <maxSeverity>1</maxSeverity>
+        <initialSeverity>1</initialSeverity>
+        <isBad>false</isBad>
+        <defaultLabelColor>(0.52, 1, 1)</defaultLabelColor>
+        <description>The Solringen’s superconscious entity channels intense psionic energy to bolster combat prowess, at the cost of added strain.</description>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <disappearsAfterTicks>30</disappearsAfterTicks>
+            </li>
+            <li Class="HediffCompProperties_DisappearsOnDeath" />
+        </comps>
+        <stages>
+            <li>
+                <statFactors>
+                    <MoveSpeed>1.25</MoveSpeed>
+                    <MeleeCooldownFactor>0.9</MeleeCooldownFactor>
+                    <AimingDelayFactor>0.8</AimingDelayFactor>
+                    <IncomingDamageFactor>0.75</IncomingDamageFactor>
+                </statFactors>
+            </li>
+        </stages>
+    </HediffDef>
+
+    <HediffDef>
+        <defName>MiliraExpandedXY_Solringen_DeBuffCombat</defName>
+        <label>Solaris – Suppression</label>
+        <hediffClass>HediffWithComps</hediffClass>
+        <maxSeverity>1</maxSeverity>
+        <initialSeverity>1</initialSeverity>
+        <isBad>false</isBad>
+        <defaultLabelColor>(0.52, 1, 1)</defaultLabelColor>
+        <description>The Solringen’s superconscious entity exerts psionic suppression on all hostile consciousnesses.</description>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <disappearsAfterTicks>30</disappearsAfterTicks>
+            </li>
+            <li Class="HediffCompProperties_DisappearsOnDeath" />
+        </comps>
+        <stages>
+            <li>
+                <statFactors>
+                    <MoveSpeed>0.9</MoveSpeed>
+                </statFactors>
+                <capMods>
+                    <li>
+                        <capacity>Consciousness</capacity>
+                        <postFactor>0.8</postFactor>
+                    </li>
+                </capMods>
+            </li>
+        </stages>
+    </HediffDef>
+
+
+</Defs>

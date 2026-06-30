@@ -1,0 +1,35 @@
+ManifestFileVersion: 0
+CRC: 1793940401
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: f9f76dc4c462feaf0507a9ed71312e9c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: f9f76dc4c462feaf0507a9ed71312e9c
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Shaders/BorderSweepGlow.shader
+- Assets/Shaders/GravityWell.shader
+- Assets/Material/ShieldTestMat 5.mat
+- Assets/Material/GravityWellMaterial.mat
+- Assets/Shaders/UniShader.shader
+- Assets/Material/RotateCubeTest.shader
+- Assets/Shaders/Pseudo3DHexShieldProcedural_CubeGlow_Band_FillMicro_HitArray_OuterHalo.shader
+- Assets/Shaders/XiyueShaderPack.shader
+- Assets/Shaders/SpaceSlashCut.shader
+- Assets/Material/ReactorCore.mat
+- Assets/Shaders/BlackHoleShader.shader
+- Assets/Material/BorderSweep.mat
+Dependencies: []

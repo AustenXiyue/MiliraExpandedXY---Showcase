@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <WorkGiverDef>
+        <defName>MEXY_OperatePlanetaryMatterExtractor</defName>
+        <verb>operate</verb>
+        <label>operate planetary matter extractor</label>
+        <giverClass>MiliraExpandedXY.Buildings.WorkGiver_OperatePlanetaryMatterExtractor</giverClass>
+        <workType>Mining</workType>
+        <priorityInType>95</priorityInType>
+        <scanThings>true</scanThings>
+        <gerund>operating planetary matter extractor</gerund>
+    </WorkGiverDef>
+
+    <WorkGiverDef>
+        <defName>MEXY_DoBillsMatterRecomposer</defName>
+        <verb>craft at</verb>
+        <label>run matter recomposer bills</label>
+        <giverClass>MiliraExpandedXY.Buildings.WorkGiver_DoBill_MatterRecompose</giverClass>
+        <workType>Crafting</workType>
+        <priorityInType>94</priorityInType>
+        <fixedBillGiverDefs>
+            <li>MiliraExpandedXY_MatterRecomposer</li>
+            <li>MiliraExpandedXY_PortableMatterRecomposer</li>
+        </fixedBillGiverDefs>
+        <gerund>running matter recomposer bills</gerund>
+    </WorkGiverDef>
+
+    <WorkGiverDef>
+        <defName>MEXY_DoBillsParticleConstructor</defName>
+        <verb>craft at</verb>
+        <label>run particle constructor bills</label>
+        <giverClass>WorkGiver_DoBill</giverClass>
+        <workType>Crafting</workType>
+        <priorityInType>93</priorityInType>
+        <fixedBillGiverDefs>
+            <li>MEXY_ParticleConstructor</li>
+        </fixedBillGiverDefs>
+        <gerund>running particle constructor bills</gerund>
+    </WorkGiverDef>
+
+    <WorkGiverDef>
+        <defName>MEXY_LoadEssenceCultivationPod</defName>
+        <verb>load</verb>
+        <label>load essence cultivation pod</label>
+        <giverClass>MiliraExpandedXY.Buildings.WorkGiver_LoadEssenceCultivationPod</giverClass>
+        <workType>Hauling</workType>
+        <priorityInType>95</priorityInType>
+        <scanThings>true</scanThings>
+        <gerund>loading essence cultivation pod</gerund>
+    </WorkGiverDef>
+
+    <WorkGiverDef MayRequire="Ludeon.RimWorld.Biotech">
+        <defName>MEXY_LoadGeneComprehensiveAnalyzer</defName>
+        <verb>load</verb>
+        <label>load gene comprehensive analyzer</label>
+        <giverClass>MiliraExpandedXY.Buildings.WorkGiver_LoadGeneComprehensiveAnalyzer</giverClass>
+        <workType>Hauling</workType>
+        <priorityInType>94</priorityInType>
+        <scanThings>true</scanThings>
+        <gerund>loading gene comprehensive analyzer</gerund>
+    </WorkGiverDef>
+
+    <WorkGiverDef>
+        <defName>MEXY_LoadFusionReactorIgnitionFuel</defName>
+        <verb>load</verb>
+        <label>load fusion reactor ignition fuel</label>
+        <giverClass>MiliraExpandedXY.Buildings.WorkGiver_LoadFusionReactorIgnitionFuel</giverClass>
+        <workType>Hauling</workType>
+        <priorityInType>93</priorityInType>
+        <scanThings>true</scanThings>
+        <gerund>loading fusion reactor ignition fuel</gerund>
+    </WorkGiverDef>
+
+</Defs>

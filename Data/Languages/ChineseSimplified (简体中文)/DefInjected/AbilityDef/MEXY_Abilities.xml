@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <MEXY_BurstMove_LuxPlume_Advanced.label>相位冲刺</MEXY_BurstMove_LuxPlume_Advanced.label>
+    <MEXY_BurstMove_LuxPlume_Advanced.description>利用辉光阵列释放能量羽翼，在扇动的同时向后释放粒子流产生推力，借此进行快速位移。</MEXY_BurstMove_LuxPlume_Advanced.description>
+    <MEXY_BurstMove_LuxPlume_Advanced.verbProperties.label>冲刺</MEXY_BurstMove_LuxPlume_Advanced.verbProperties.label>
+
+
+    <MEXY_BurstEnergy_LuxPlume_Advanced.label>过载导能</MEXY_BurstEnergy_LuxPlume_Advanced.label>
+    <MEXY_BurstEnergy_LuxPlume_Advanced.description>短暂将辉光阵列的导能装置过载，在身旁释放可控的高能爆炸，造成范围伤害。</MEXY_BurstEnergy_LuxPlume_Advanced.description>
+    <MEXY_BurstEnergy_LuxPlume_Advanced.verbProperties.label>爆能</MEXY_BurstEnergy_LuxPlume_Advanced.verbProperties.label>
+
+
+    <MEXY_RoundSlash_LuxPlume_Advanced.label>天翼旋斩</MEXY_RoundSlash_LuxPlume_Advanced.label>
+    <MEXY_RoundSlash_LuxPlume_Advanced.description>将辉光阵列的导能装置重定向至自身的羽翼，将粒子流约束为高能翼刃，进行快速的旋转斩击。</MEXY_RoundSlash_LuxPlume_Advanced.description>
+    <MEXY_RoundSlash_LuxPlume_Advanced.verbProperties.label>天翼旋斩</MEXY_RoundSlash_LuxPlume_Advanced.verbProperties.label>
+
+
+    <MEXY_Base_Luxplume_Skyfaller.label>天羽轰炸</MEXY_Base_Luxplume_Skyfaller.label>
+    <MEXY_Base_Luxplume_Skyfaller.description>使用者将自身精神与辉光阵列共鸣，制造羽翼形粒子束，并将其发射至大气层，随后引导其坠落至目标区域，造成范围伤害。</MEXY_Base_Luxplume_Skyfaller.description>
+    <MEXY_Base_Luxplume_Skyfaller.verbProperties.label>天羽轰炸</MEXY_Base_Luxplume_Skyfaller.verbProperties.label>
+  
+
+    <MEXY_GreatSword_LuxPlume.label>诗嘉尔的破阵</MEXY_GreatSword_LuxPlume.label>
+    <MEXY_GreatSword_LuxPlume.description>制造三把能量形成的巨剑，引导其朝目标方向水平冲击，引发持续爆炸。</MEXY_GreatSword_LuxPlume.description>
+    <MEXY_GreatSword_LuxPlume.verbProperties.label>破阵</MEXY_GreatSword_LuxPlume.verbProperties.label>
+  
+
+    <MEXY_GreatSword_LuxPlumeAdvanced.label>诗嘉尔的熔灭射线</MEXY_GreatSword_LuxPlumeAdvanced.label>
+    <MEXY_GreatSword_LuxPlumeAdvanced.description>制造巨剑外形的日蚀射线发生器，将其发射至大气层，该装置会持续追踪并锁定目标地点内的多个目标，并持续朝目标释放日蚀射线，造成持续伤害。</MEXY_GreatSword_LuxPlumeAdvanced.description>
+    <MEXY_GreatSword_LuxPlumeAdvanced.verbProperties.label>熔灭射线</MEXY_GreatSword_LuxPlumeAdvanced.verbProperties.label>
+
+
+
+    <MEXY_Hammer_LuxPlume.label>斯露德的裂地</MEXY_Hammer_LuxPlume.label>
+    <MEXY_Hammer_LuxPlume.description>制造三把能量形成的战锤，引导其砸向目标方向，造成范围伤害，同时引发眩晕效果。</MEXY_Hammer_LuxPlume.description>
+    <MEXY_Hammer_LuxPlume.verbProperties.label>裂地</MEXY_Hammer_LuxPlume.verbProperties.label>
+
+
+    <MEXY_Hammer_LuxPlumeAdvanced.label>斯露德的坠星轰击</MEXY_Hammer_LuxPlumeAdvanced.label>
+    <MEXY_Hammer_LuxPlumeAdvanced.description>释放能量羽翼，协同自身的羽翼进行扇动，同时喷射粒子流，让使用者快速飞行至高空。随后释放羽翼形粒子束，朝目标地点附近进行广域轰炸，随后使用者会随能量战锤一同俯冲至目标地点，造成范围伤害，并附带眩晕和击退效果。</MEXY_Hammer_LuxPlumeAdvanced.description>
+    <MEXY_Hammer_LuxPlumeAdvanced.verbProperties.label>坠星轰击</MEXY_Hammer_LuxPlumeAdvanced.verbProperties.label>
+
+
+
+
+    <MEXY_LanceCharge_LuxPlume.label>洁萝尔的军势</MEXY_LanceCharge_LuxPlume.label>
+    <MEXY_LanceCharge_LuxPlume.description>在身后投射能量骑枪。使用者跃至低空，在短暂的蓄力后，扇动能量羽翼，协同骑枪进行冲刺，并在终点处引爆失稳的能量骑枪。</MEXY_LanceCharge_LuxPlume.description>
+    <MEXY_LanceCharge_LuxPlume.verbProperties.label>军势</MEXY_LanceCharge_LuxPlume.verbProperties.label>
+
+
+    <MEXY_LanceVolly_LuxPlume.label>洁萝尔的环阵连袭</MEXY_LanceVolly_LuxPlume.label>
+    <MEXY_LanceVolly_LuxPlume.description>使用者将自身反相位化，投射高能量体，同时引导其向目标冲刺，并在冲刺结束后，在目标位置逆反相位化，并强化相位转换时带来的废能引发爆炸。</MEXY_LanceVolly_LuxPlume.description>
+    <MEXY_LanceVolly_LuxPlume.verbProperties.label>环阵连袭</MEXY_LanceVolly_LuxPlume.verbProperties.label>
+
+  
+
+
+
+
+    <MEXY_ScytheSlash_LuxPlume.label>古娜的魂击</MEXY_ScytheSlash_LuxPlume.label>
+    <MEXY_ScytheSlash_LuxPlume.description>制造能量镰刀并附着大量心灵能量，在命中目标的同时，受击者的心灵场会被撕开裂口，积累死兆印记。</MEXY_ScytheSlash_LuxPlume.description>
+    <MEXY_ScytheSlash_LuxPlume.verbProperties.label>魂击</MEXY_ScytheSlash_LuxPlume.verbProperties.label>
+
+
+    <MEXY_ScytheChain_LuxPlume.label>古娜的死兆链斩</MEXY_ScytheChain_LuxPlume.label>
+    <MEXY_ScytheChain_LuxPlume.description>短暂过载并朝目标地点投射灵能，扫描并锁定目标地点所有符合条件的知性意识体，随后反相位化并快速移动到每一个被锁定的目标身边，对目标的心灵场注入失稳灵能，目标的死兆印记累计的越多，受到的伤害就越大。</MEXY_ScytheChain_LuxPlume.description>
+    <MEXY_ScytheChain_LuxPlume.verbProperties.label>死兆链斩</MEXY_ScytheChain_LuxPlume.verbProperties.label>
+
+    <MEXY_RiftEdgeScreenSlash_LuxPlume.label>裂隙锋刃-空痕断斩</MEXY_RiftEdgeScreenSlash_LuxPlume.label>
+    <MEXY_RiftEdgeScreenSlash_LuxPlume.description>通过辉光阵列过载裂隙锋刃的相位塑能结构，锁定目标区域内最多五名敌人，在整片空间中展开巨大的错位斩痕，并在错位达到峰值时切断目标的主要部位。</MEXY_RiftEdgeScreenSlash_LuxPlume.description>
+    <MEXY_RiftEdgeScreenSlash_LuxPlume.verbProperties.label>空痕断斩</MEXY_RiftEdgeScreenSlash_LuxPlume.verbProperties.label>
+
+    <MEXY_Spear_LuxPlume.label>萝塔的光矛</MEXY_Spear_LuxPlume.label>
+    <MEXY_Spear_LuxPlume.description>制造能量光矛，将其发射至空中后，引导其向目标方向俯冲，造成大量范围性爆炸</MEXY_Spear_LuxPlume.description>
+    <MEXY_Spear_LuxPlume.verbProperties.label>光矛</MEXY_Spear_LuxPlume.verbProperties.label>
+
+    <MEXY_Spear_LuxPlume_Advanced.label>萝塔的星落陨击</MEXY_Spear_LuxPlume_Advanced.label>
+    <MEXY_Spear_LuxPlume_Advanced.description>释放能量羽翼，协同自身的羽翼进行扇动，同时喷射粒子流，让使用者快速飞行至高空。到达顶点后，朝目标投掷能量光矛，随后使用者会随能量光矛一同俯冲至目标地点，引发小范围内的致命爆炸。</MEXY_Spear_LuxPlume_Advanced.description>
+    <MEXY_Spear_LuxPlume_Advanced.verbProperties.label>星落陨击</MEXY_Spear_LuxPlume_Advanced.verbProperties.label>
+  
+    <MEXY_BladeSlash_LuxPlume.label>马莲娜的斩击</MEXY_BladeSlash_LuxPlume.label>
+    <MEXY_BladeSlash_LuxPlume.description>制造能量战刃，朝目标方向进行挥砍。</MEXY_BladeSlash_LuxPlume.description>
+    <MEXY_BladeSlash_LuxPlume.verbProperties.label>斩击</MEXY_BladeSlash_LuxPlume.verbProperties.label>
+
+    <MEXY_BladeLuxAdv_LuxPlume.label>马莲娜的日蚀剑舞</MEXY_BladeLuxAdv_LuxPlume.label>
+    <MEXY_BladeLuxAdv_LuxPlume.description>一阶段:\n扇动能量羽翼，朝目标快速位移，并利用能量战刃对路径上的敌人造成伤害。\n\n二阶段:\n在目标地点制造空间焦点，将范围内的敌人吸引至焦点处\n\n三阶段:\n制造三把能量战刃，朝目标方向进行挥砍。</MEXY_BladeLuxAdv_LuxPlume.description>
+    <MEXY_BladeLuxAdv_LuxPlume.verbProperties.label>日蚀剑舞</MEXY_BladeLuxAdv_LuxPlume.verbProperties.label>
+
+
+
+
+    <MEXY_SolarisExplosion.label>天穹陨落</MEXY_SolarisExplosion.label>
+    <MEXY_SolarisExplosion.description>心灵涌浪单元搭载的人工模拟意识体完全同步至使用者的精神频率，在使用者锁定目标地点的空间恒坐标后，该装置解除安全协议，完全过载其内部装载的晶核结构并对目标坐标执行干涉，制造类似大质量天引发的空间翘曲现象作为引导信标。随后，卡利多执行机关将人造恒星高能反应层的微量高能物质抽离，通过意识海进行长距离空间投送。抵达目标后，失去约束的高能物质会瞬间爆发，引发大范围的物质熔毁和爆炸。浪涌单元会代替使用者的意识体，在打击到来前持续提供引导，并为使用者抵消绝致命的精神冲击。此举会导致浪涌单元损坏，并导致使用者陷入重度精神过热。</MEXY_SolarisExplosion.description>
+    <MEXY_SolarisExplosion.verbProperties.label>天穹陨落</MEXY_SolarisExplosion.verbProperties.label>
+
+  
+</LanguageData>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ScenPartDef>
+        <defName>MEXY_StartingDroneCarrierHarness</defName>
+        <label>start with configured drone carrier harness</label>
+        <scenPartClass>MiliraExpandedXY.ScenPart_StartingDroneCarrierHarness</scenPartClass>
+        <category>StartingImportant</category>
+        <selectionWeight>0</selectionWeight>
+        <summaryPriority>100</summaryPriority>
+    </ScenPartDef>
+
+    <ScenPartDef MayRequire="Ludeon.RimWorld.Anomaly">
+        <defName>MEXY_DistantMonolithGeneration</defName>
+        <label>distant void monolith</label>
+        <description>Generate the void monolith away from the player start location.</description>
+        <scenPartClass>MiliraExpandedXY.ScenPart_DistantMonolithGeneration</scenPartClass>
+        <genStep>VoidMonolith</genStep>
+        <category>Rule</category>
+        <selectionWeight>0</selectionWeight>
+        <summaryPriority>500</summaryPriority>
+        <maxUses>1</maxUses>
+    </ScenPartDef>
+
+    <ScenPartDef MayRequire="Ludeon.RimWorld.Anomaly">
+        <defName>MEXY_VoidConcentrationThreat</defName>
+        <label>void concentration threat</label>
+        <description>Void concentration rises steadily and periodically triggers independent anomaly threats.</description>
+        <scenPartClass>MiliraExpandedXY.ScenPart_VoidConcentrationThreat</scenPartClass>
+        <category>Misc</category>
+        <selectionWeight>0</selectionWeight>
+        <summaryPriority>90</summaryPriority>
+    </ScenPartDef>
+
+</Defs>

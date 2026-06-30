@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+        <defName>MEXY_DroneTacticEditor_TendWoundedAlly</defName>
+        <label>Tend Wounded Ally</label>
+        <tacticId>TendWoundedAlly</tacticId>
+        <computingUnitCost>1</computingUnitCost>
+        <fields>
+            <li>
+                <key>tactic.tend.maxCandidateDistanceCells</key>
+                <label>Max Candidate Distance Cells</label>
+                <fieldType>Float</fieldType>
+                <defaultValue>50</defaultValue>
+                <minValue>0</minValue>
+                <maxValue>999</maxValue>
+            </li>
+            <li>
+                <key>tactic.tend.useUntendedWoundCountTierBonus</key>
+                <label>Use Untended Wound Count Tier Bonus</label>
+                <fieldType>Bool</fieldType>
+                <defaultValue>true</defaultValue>
+            </li>
+            <li>
+                <key>tactic.tend.untendedWoundTierBonus</key>
+                <label>Untended Wound Tier Bonus</label>
+                <fieldType>Int</fieldType>
+                <defaultValue>1</defaultValue>
+                <minValue>0</minValue>
+                <maxValue>99</maxValue>
+            </li>
+            <li>
+                <key>tactic.tend.useBleedOutUrgencyTierBonus</key>
+                <label>Use Bleed Out Urgency Tier Bonus</label>
+                <fieldType>Bool</fieldType>
+                <defaultValue>true</defaultValue>
+            </li>
+            <li>
+                <key>tactic.tend.bleedOutUrgencyTierBonusPerHour</key>
+                <label>Bleed Out Urgency Tier Bonus Per Hour</label>
+                <fieldType>Int</fieldType>
+                <defaultValue>1</defaultValue>
+                <minValue>0</minValue>
+                <maxValue>99</maxValue>
+            </li>
+            <li>
+                <key>tactic.tend.allClaimedPriorityMultiplier</key>
+                <label>All Claimed Priority Multiplier</label>
+                <fieldType>Float</fieldType>
+                <defaultValue>0.25</defaultValue>
+                <minValue>0</minValue>
+                <maxValue>1</maxValue>
+            </li>
+            <li>
+                <key>tactic.tend.maxTreatDistanceCells</key>
+                <label>Max Treat Distance</label>
+                <fieldType>Float</fieldType>
+                <defaultValue>2.2</defaultValue>
+                <minValue>0.1</minValue>
+                <maxValue>999</maxValue>
+            </li>
+            <li>
+                <key>tactic.tend.claimRefreshTtlTicks</key>
+                <label>Claim Refresh TTL</label>
+                <fieldType>Int</fieldType>
+                <defaultValue>90</defaultValue>
+                <minValue>1</minValue>
+                <maxValue>99999</maxValue>
+            </li>
+        </fields>
+    </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+</Defs>

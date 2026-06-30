@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <!-- Add MEXY Miracle Enhancement Surgery to Human -->
+    <Operation Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+            <li Class="PatchOperationTest">
+                <xpath>Defs/ThingDef[defName="Human"]/recipes</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef[defName="Human"]/recipes</xpath>
+                <value>
+                    <li>MEXY_MiracleBionicSurgery</li>
+                    <li>MEXY_RapidRegenerationSurgery</li>
+                    <li>MEXY_ChronicDiseaseCureSurgery</li>
+                    <li>MEXY_MiracleCureSurgery</li>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- Also add to other humanoid races if they exist -->
+    <Operation Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+            <li Class="PatchOperationTest">
+                <xpath>Defs/AlienRace.ThingDef_AlienRace/recipes</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/AlienRace.ThingDef_AlienRace/recipes</xpath>
+                <value>
+                    <li>MEXY_MiracleBionicSurgery</li>
+                    <li>MEXY_RapidRegenerationSurgery</li>
+                    <li>MEXY_ChronicDiseaseCureSurgery</li>
+                    <li>MEXY_MiracleCureSurgery</li>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+</Patch>

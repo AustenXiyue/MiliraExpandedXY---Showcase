@@ -1,0 +1,835 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ResearchTabDef>
+        <defName>MEXY_FutureTech</defName>
+        <label>Milira Future Tech</label>
+        <generalTitle>Milira Future Research Program</generalTitle>
+        <generalDescription>Future research projects concerning space, force, matter, intelligence, consciousness, and life technologies.</generalDescription>
+    </ResearchTabDef>
+
+    <!-- Disabled: legacy Milira Advanced Field Tech tab.
+    <ResearchTabDef>
+        <defName>MEXY_AdvancedFieldTech</defName>
+        <label>Milira Advanced Field Tech</label>
+        <generalTitle>Milira Advanced Field Research</generalTitle>
+        <generalDescription>Advanced research projects concerning field manipulation, space shaping, and psionic resonance.</generalDescription>
+    </ResearchTabDef>
+    -->
+
+    <ResearchProjectDef  Name="MEXY_TechBase" Abstract="true">
+        <techLevel>Spacer</techLevel>
+        <tab>MEXY_FutureTech</tab>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_AdvancedSpaceTheory</defName>
+        <label>Advanced Space Theory</label>
+        <description>Study methods for indirectly manipulating and reshaping quantum fields in controlled environments to influence the flow of matter and energy.</description>
+        <baseCost>1500</baseCost>
+        <prerequisites>
+            <li>Milira_FieldTrap</li>
+        </prerequisites>
+        <researchViewX>0</researchViewX>
+        <researchViewY>1.5</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_SpaceWarping</defName>
+        <label>Space Warping</label>
+        <description>Develop controlled space-warping techniques for shaping compact spatial load-bearing structures.</description>
+        <baseCost>2500</baseCost>
+        <prerequisites>
+            <li>MEXY_AdvancedSpaceTheory</li>
+        </prerequisites>
+        <researchViewX>1</researchViewX>
+        <researchViewY>0.75</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_SubspaceCutting</defName>
+        <label>Subspace Cutting</label>
+        <description>Refine space-warping into precise subspace cutting, allowing stronger spatial folding devices to be fabricated.</description>
+        <baseCost>5000</baseCost>
+        <prerequisites>
+            <li>MEXY_SpaceWarping</li>
+        </prerequisites>
+        <researchViewX>2</researchViewX>
+        <researchViewY>0.75</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_SpaceFolderShaping</defName>
+        <label>Space Shaping</label>
+        <description>Develop advanced space-shaping methods for stable high-capacity spatial folding devices.</description>
+        <baseCost>7500</baseCost>
+        <prerequisites>
+            <li>MEXY_SubspaceCutting</li>
+            <li>MEXY_BasicForceManipulation</li>
+        </prerequisites>
+        <researchViewX>3</researchViewX>
+        <researchViewY>1.75</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_SpacePhaseInterference</defName>
+        <label>Phase Interference</label>
+        <description>Develop applied phase-interference methods for precise phase-space strike systems.</description>
+        <baseCost>8500</baseCost>
+        <prerequisites>
+            <li>MEXY_SpaceFolderShaping</li>
+        </prerequisites>
+        <researchViewX>4</researchViewX>
+        <researchViewY>0.75</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_MappingReconstruction</defName>
+        <label>Mapping Reconstruction</label>
+        <description>Develop high-speed spatial mapping reconstruction techniques for folded-space accelerator weapons.</description>
+        <baseCost>8500</baseCost>
+        <prerequisites>
+            <li>MEXY_SpaceFolderShaping</li>
+        </prerequisites>
+        <researchViewX>4</researchViewX>
+        <researchViewY>1.75</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_SmartMaterials</defName>
+        <label>Smart Materials</label>
+        <description>Study adaptive material structures that respond to psionic and field feedback, allowing advanced apparatus to maintain stability and precision under changing conditions.</description>
+        <baseCost>1500</baseCost>
+        <prerequisites>
+            <li>MEXY_SpaceMaterialsScience</li>
+        </prerequisites>
+        <researchViewX>1</researchViewX>
+        <researchViewY>4.5</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_EnergyBodyStasis</defName>
+        <label>Energy Body Stasis</label>
+        <description>Develop containment methods for stabilizing high-energy matter bodies, allowing high-energy matter units to be stored and handled safely.</description>
+        <baseCost>2500</baseCost>
+        <prerequisites>
+            <li>MEXY_SmartMaterials</li>
+        </prerequisites>
+        <researchViewX>2</researchViewX>
+        <researchViewY>4.5</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_HighEnergyFieldConfinement</defName>
+        <label>High-Energy Field Confinement</label>
+        <description>Develop stable high-energy field confinement systems capable of sustaining controlled fusion reactor operation.</description>
+        <baseCost>3500</baseCost>
+        <prerequisites>
+            <li>MEXY_EnergyBodyStasis</li>
+        </prerequisites>
+        <researchViewX>4</researchViewX>
+        <researchViewY>4.5</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_ConstrainedEnergyWeaponization</defName>
+        <label>Constrained Energy Weaponization</label>
+        <description>Apply force manipulation and high-energy containment principles to weaponize constrained energy release systems.</description>
+        <baseCost>4500</baseCost>
+        <prerequisites>
+            <li>MEXY_BasicForceManipulation</li>
+            <li>MEXY_EnergyBodyStasis</li>
+        </prerequisites>
+        <researchViewX>3</researchViewX>
+        <researchViewY>4</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_ShapedEnergyField</defName>
+        <label>Shaped Energy Field</label>
+        <description>Develop field-shaping techniques for focusing constrained energy into stable cutting edges and phase-disruptive weapon forms.</description>
+        <baseCost>5500</baseCost>
+        <prerequisites>
+            <li>MEXY_ConstrainedEnergyWeaponization</li>
+        </prerequisites>
+        <researchViewX>4</researchViewX>
+        <researchViewY>4</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_BasicForceManipulation</defName>
+        <label>Basic Force Manipulation</label>
+        <description>Study controlled methods for stabilizing and shaping fundamental force interactions, enabling construction of the ultimate particle constructor.</description>
+        <baseCost>3000</baseCost>
+        <prerequisites>
+            <li>MEXY_MatterConstruction</li>
+        </prerequisites>
+        <researchViewX>2</researchViewX>
+        <researchViewY>3</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_MassWeaving</defName>
+        <label>Mass Weaving</label>
+        <description>Develop formal mass-weaving platforms for large-scale matter decomposition and recomposition.</description>
+        <baseCost>5000</baseCost>
+        <prerequisites>
+            <li>MEXY_BasicForceManipulation</li>
+        </prerequisites>
+        <researchViewX>4</researchViewX>
+        <researchViewY>3</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_MatterConstruction</defName>
+        <label>Matter Construction</label>
+        <description>Develop compact matter construction frameworks that convert resources through a standard matter unit system.</description>
+        <baseCost>1500</baseCost>
+        <prerequisites>
+            <li>MEXY_AdvancedSpaceTheory</li>
+            <li>MEXY_SpaceMaterialsScience</li>
+        </prerequisites>
+        <researchViewX>1</researchViewX>
+        <researchViewY>3</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_MassExtraction</defName>
+        <label>Mass Extraction</label>
+        <description>Develop automated extraction systems that draw raw mass from controlled field structures and convert it into standard matter units.</description>
+        <baseCost>2500</baseCost>
+        <prerequisites>
+            <li>MEXY_SmartMaterials</li>
+        </prerequisites>
+        <researchViewX>2</researchViewX>
+        <researchViewY>5.25</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_DeepVeinExtraction</defName>
+        <label>Deep Vein Extraction</label>
+        <description>Develop automated systems for extracting and fracturing deep mineral veins, enabling controlled or high-throughput deep-vein resource production.</description>
+        <baseCost>3500</baseCost>
+        <prerequisites>
+            <li>MEXY_MassExtraction</li>
+        </prerequisites>
+        <researchViewX>3</researchViewX>
+        <researchViewY>5.25</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_SpaceMaterialsScience</defName>
+        <label>Space Materials Science</label>
+        <description>Study methods for embedding spatial-field control structures into dense alloys and fabrics, allowing gravilattice materials to hold stable local gravitational stress.</description>
+        <baseCost>2500</baseCost>
+        <prerequisites>
+            <li>Milira_SunBlastFurnace_Build</li>
+        </prerequisites>
+        <researchViewX>0</researchViewX>
+        <researchViewY>4.5</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_IterativeArtificialIntelligence</defName>
+        <label>Iterative Artificial Intelligence</label>
+        <description>Study iterative artificial intelligence models that repeatedly evaluate field feedback, refine control patterns, and support adaptive defensive systems.</description>
+        <baseCost>1500</baseCost>
+        <prerequisites>
+            <li>Milira_DroneControl</li>
+        </prerequisites>
+        <researchViewX>6</researchViewX>
+        <researchViewY>1.5</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_DroneTemplateFirepower</defName>
+        <label>AI Template - Firepower</label>
+        <description>Compile baseline fire-control templates for drone execute modules, unlocking rapid, precision, and sonic suppression firepower modules.</description>
+        <baseCost>2500</baseCost>
+        <prerequisites>
+            <li>MEXY_IterativeArtificialIntelligence</li>
+        </prerequisites>
+        <researchViewX>7</researchViewX>
+        <researchViewY>0</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_DroneTemplateLongbow</defName>
+        <label>AI Template - Longbow</label>
+        <description>Extend fire-control templates into long-range longbow routines, unlocking armor-piercing, explosive, and cluster longbow modules.</description>
+        <baseCost>3500</baseCost>
+        <prerequisites>
+            <li>MEXY_DroneTemplateFirepower</li>
+        </prerequisites>
+        <researchViewX>8</researchViewX>
+        <researchViewY>0</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_DroneTemplateGuard</defName>
+        <label>AI Template - Guard</label>
+        <description>Develop close-guard maneuver templates, unlocking explosive lance strike and longsword control execute modules.</description>
+        <baseCost>3500</baseCost>
+        <prerequisites>
+            <li>MEXY_DroneTemplateFirepower</li>
+        </prerequisites>
+        <researchViewX>8</researchViewX>
+        <researchViewY>0.75</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_DroneTemplateHeavenlyPunishment</defName>
+        <label>AI Template - Heavenly Punishment</label>
+        <description>Integrate longbow guidance with folded-space and force-decay strike logic, unlocking skyfall execute modules.</description>
+        <baseCost>5000</baseCost>
+        <prerequisites>
+            <li>MEXY_DroneTemplateLongbow</li>
+        </prerequisites>
+        <researchViewX>9</researchViewX>
+        <researchViewY>0</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_DroneTemplateConstruction</defName>
+        <label>AI Template - Construction</label>
+        <description>Compile engineering support templates, unlocking construction and crafting beam execute modules.</description>
+        <baseCost>2500</baseCost>
+        <prerequisites>
+            <li>MEXY_IterativeArtificialIntelligence</li>
+        </prerequisites>
+        <researchViewX>7</researchViewX>
+        <researchViewY>1.5</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_DroneTemplateSunring</defName>
+        <label>AI Template - Sunring</label>
+        <description>Compile sunring projection templates, unlocking prism beam and visual disruption execute modules.</description>
+        <baseCost>2500</baseCost>
+        <prerequisites>
+            <li>MEXY_IterativeArtificialIntelligence</li>
+        </prerequisites>
+        <researchViewX>7</researchViewX>
+        <researchViewY>0.75</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_DroneTemplateForceField</defName>
+        <label>AI Template - Force Field</label>
+        <description>Compile force-field support templates, unlocking personal shield and shield node projection modules.</description>
+        <baseCost>3500</baseCost>
+        <prerequisites>
+            <li>MEXY_DroneTemplateLongbow</li>
+        </prerequisites>
+        <researchViewX>9</researchViewX>
+        <researchViewY>0.75</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_DroneTemplateResurrection</defName>
+        <label>AI Template - Resurrection</label>
+        <description>Compile restorative care templates, unlocking emergency bandage and medical tend modules.</description>
+        <baseCost>2500</baseCost>
+        <prerequisites>
+            <li>MEXY_IterativeArtificialIntelligence</li>
+            <li>MEXY_LifeEngineering</li>
+        </prerequisites>
+        <researchViewX>7</researchViewX>
+        <researchViewY>3</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_BasicGennary</defName>
+        <label>Basic Gennary</label>
+        <description>Develop a basic Gennary control repository for compact tactical intelligence kernels, enabling first-generation drone carrier harness construction.</description>
+        <baseCost>2500</baseCost>
+        <prerequisites>
+            <li>MEXY_IterativeArtificialIntelligence</li>
+        </prerequisites>
+        <researchViewX>7</researchViewX>
+        <researchViewY>2.25</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_MindDirectedResonance</defName>
+        <label>Mind-Directed Resonance</label>
+        <description>Establish a directed mind-resonance protocol for drone carrier systems, unlocking resonance chip fabrication and implantation surgery.</description>
+        <baseCost>3000</baseCost>
+        <prerequisites>
+            <li>MEXY_BasicGennary</li>
+            <li>MEXY_LatticedLifeEnergy</li>
+        </prerequisites>
+        <researchViewX>8</researchViewX>
+        <researchViewY>3</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_IntelligentShieldCore</defName>
+        <label>Intelligent Shield Core</label>
+        <description>Integrate directed mind resonance with latticed life-energy feedback to unlock intelligent shield core construction.</description>
+        <baseCost>5000</baseCost>
+        <prerequisites>
+            <li>MEXY_MindDirectedResonance</li>
+        </prerequisites>
+        <researchViewX>9</researchViewX>
+        <researchViewY>3.75</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_MindThread</defName>
+        <label>Mind Thread</label>
+        <description>Thread resonance-control routing for gravity drone carriers, unlocking Gravity II drone platforms.</description>
+        <baseCost>4500</baseCost>
+        <prerequisites>
+            <li>MEXY_MindDirectedResonance</li>
+        </prerequisites>
+        <researchViewX>9</researchViewX>
+        <researchViewY>3</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_AdvancedMentalProjection</defName>
+        <label>Advanced Mental Projection</label>
+        <description>Develop high-order mental projection routing for gravity drone carriers, unlocking Gravity III drone platforms.</description>
+        <baseCost>6000</baseCost>
+        <prerequisites>
+            <li>MEXY_MindThread</li>
+        </prerequisites>
+        <researchViewX>10</researchViewX>
+        <researchViewY>3</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_AdvancedGennary</defName>
+        <label>Advanced Gennary</label>
+        <description>Expand the Gennary into an advanced repository capable of compiling spatial support routines for second-generation drone carrier harnesses.</description>
+        <baseCost>3500</baseCost>
+        <prerequisites>
+            <li>MEXY_BasicGennary</li>
+        </prerequisites>
+        <researchViewX>8</researchViewX>
+        <researchViewY>2.25</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_HighOrderGennary</defName>
+        <label>High-Order Gennary</label>
+        <description>Develop high-order Gennary control layers that integrate subspace routing for third-generation drone carrier harnesses.</description>
+        <baseCost>5000</baseCost>
+        <prerequisites>
+            <li>MEXY_AdvancedGennary</li>
+        </prerequisites>
+        <researchViewX>9</researchViewX>
+        <researchViewY>1.5</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_CompiledIntelligence</defName>
+        <label>Compiled Intelligence</label>
+        <description>Compile second-generation platform intelligence for standard drone carriers, unlocking Matter II and Vector II drone platforms.</description>
+        <baseCost>4500</baseCost>
+        <prerequisites>
+            <li>MEXY_AdvancedGennary</li>
+        </prerequisites>
+        <researchViewX>9</researchViewX>
+        <researchViewY>2.25</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_HighEnergyPlatform</defName>
+        <label>High-Energy Platform</label>
+        <description>Develop high-energy platform control frameworks for standard drone carriers, unlocking Matter III and Vector III drone platforms.</description>
+        <baseCost>6000</baseCost>
+        <prerequisites>
+            <li>MEXY_CompiledIntelligence</li>
+            <li>MEXY_HighOrderGennary</li>
+        </prerequisites>
+        <researchViewX>10</researchViewX>
+        <researchViewY>2.25</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_ConsciousnessTheory</defName>
+        <label>Consciousness Theory</label>
+        <description>Study the structure and resonance patterns of conscious entities, laying the groundwork for stable psionic tuning interfaces.</description>
+        <baseCost>1500</baseCost>
+        <researchViewX>6</researchViewX>
+        <researchViewY>3.75</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_LifeEngineering</defName>
+        <label>Life Engineering</label>
+        <description>Study controlled methods for analyzing, guiding, and reconstructing living systems at advanced biological and psionic levels.</description>
+        <baseCost>1500</baseCost>
+        <researchViewX>6</researchViewX>
+        <researchViewY>5.25</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_LatticedLifeEnergy</defName>
+        <label>Latticed Life Energy</label>
+        <description>Structure life-energy flows into stable crystalline lattices, allowing Psycholux Crystals to be synthesized and enabling overload crystal formation when paired with energy-body stasis methods.</description>
+        <baseCost>2500</baseCost>
+        <prerequisites>
+            <li>MEXY_ConsciousnessTheory</li>
+            <li>MEXY_LifeEngineering</li>
+        </prerequisites>
+        <researchViewX>7</researchViewX>
+        <researchViewY>3.75</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_MindInterface</defName>
+        <label>Mind Interface</label>
+        <description>Develop a resonant mental interface that converts latticed life-energy feedback into stable psionic tuning control, unlocking the psionic tuner.</description>
+        <baseCost>3000</baseCost>
+        <prerequisites>
+            <li>MEXY_LatticedLifeEnergy</li>
+        </prerequisites>
+        <researchViewX>8</researchViewX>
+        <researchViewY>3.75</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_GodEquation</defName>
+        <label>God Equation</label>
+        <description>Formulate controllable life-system equations that reduce biological variance into extractable essence patterns, enabling life essence extractor construction.</description>
+        <baseCost>2500</baseCost>
+        <prerequisites>
+            <li>MEXY_LifeEngineering</li>
+        </prerequisites>
+        <researchViewX>7</researchViewX>
+        <researchViewY>5.25</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_LifeMiracle</defName>
+        <label>Life Miracle</label>
+        <description>Fuse latticed life-energy structures with life-equation modeling, enabling Miracle Crystal synthesis as a stable carrier for restorative life energy.</description>
+        <baseCost>3500</baseCost>
+        <prerequisites>
+            <li>MEXY_LatticedLifeEnergy</li>
+            <li>MEXY_GodEquation</li>
+        </prerequisites>
+        <researchViewX>8</researchViewX>
+        <researchViewY>4.5</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_IntelligentPhysiologicalRegulation</defName>
+        <label>Intelligent Physiological Regulation</label>
+        <description>Develop embedded physiological monitoring and care-control systems for smart beds, allowing rest environments to actively regulate recovery and basic medical support.</description>
+        <baseCost>2500</baseCost>
+        <prerequisites>
+            <li>MEXY_LifeEngineering</li>
+        </prerequisites>
+        <researchViewX>7</researchViewX>
+        <researchViewY>6</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_UniversalizedCare</defName>
+        <label>Universalized Care</label>
+        <description>Integrate life-equation analysis with intelligent care regulation, enabling generalized medical-support environments for smart medical beds.</description>
+        <baseCost>3500</baseCost>
+        <prerequisites>
+            <li>MEXY_IntelligentPhysiologicalRegulation</li>
+            <li>MEXY_GodEquation</li>
+        </prerequisites>
+        <researchViewX>8</researchViewX>
+        <researchViewY>6</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_EvolutionCatalysis</defName>
+        <label>Evolution Catalysis</label>
+        <description>Apply life-equation models to accelerate and stabilize directed genetic evolution, enabling gene archival and cultivation systems.</description>
+        <baseCost>3500</baseCost>
+        <prerequisites>
+            <li>MEXY_GodEquation</li>
+        </prerequisites>
+        <researchViewX>8</researchViewX>
+        <researchViewY>5.25</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_ControlledCultivation</defName>
+        <label>Controlled Cultivation</label>
+        <description>Stabilize life-essence cultivation parameters for controlled biological growth, enabling bio cultivation module construction.</description>
+        <baseCost>3500</baseCost>
+        <prerequisites>
+            <li>MEXY_EvolutionCatalysis</li>
+        </prerequisites>
+        <researchViewX>9</researchViewX>
+        <researchViewY>5.25</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <!-- Disabled: legacy Milira Advanced Field Tech projects.
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_FieldManipulating</defName>
+        <label>Field Manipulation</label>
+        <description>Study methods for indirectly manipulating and reshaping quantum fields in controlled environments to influence the flow of matter and energy.</description>
+        <baseCost>1500</baseCost>
+        <prerequisites>
+            <li>Milira_ParticleAcceleratorIII</li>
+            <li>Milira_FieldTrap</li>
+        </prerequisites>
+        <researchViewX>0</researchViewX>
+        <researchViewY>1</researchViewY>
+        <tab>MEXY_AdvancedFieldTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_FieldDisturbance</defName>
+        <label>Field Disturbance</label>
+        <description>Research techniques for generating precise interference in non-steady-state field domains to expand the controllable range.</description>
+        <baseCost>2500</baseCost>
+        <prerequisites>
+            <li>MEXY_FieldManipulating</li>
+        </prerequisites>
+        <researchViewX>1</researchViewX>
+        <researchViewY>0.5</researchViewY>
+        <tab>MEXY_AdvancedFieldTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_SpaceShaping</defName>
+        <label>Space Shaping</label>
+        <description>Study technologies to warp and sculpt spatial fields, allowing local creation of spatial distortions.</description>
+        <baseCost>5000</baseCost>
+        <prerequisites>
+            <li>MEXY_FieldDisturbance</li>
+        </prerequisites>
+        <researchViewX>2</researchViewX>
+        <researchViewY>0.5</researchViewY>
+        <tab>MEXY_AdvancedFieldTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_DimensionalFolding</defName>
+        <label>Dimensional Folding</label>
+        <description>Research folding techniques based on spatial manifolds to impose extreme effects on dimensional space.</description>
+        <baseCost>10000</baseCost>
+        <prerequisites>
+            <li>MEXY_SpaceShaping</li>
+        </prerequisites>
+        <researchViewX>3</researchViewX>
+        <researchViewY>0.5</researchViewY>
+        <tab>MEXY_AdvancedFieldTech</tab>
+    </ResearchProjectDef>
+
+
+    
+
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_PsyDomainSpatialInterference</defName>
+        <label>Psydomain Spatial Interference</label>
+        <description>Develop a psionic-driven spatial interference mechanism that enables a consciousness—augmented by specialized devices—to tune and amplify psi energy and project it to locally alter physical space.</description>
+        <baseCost>2000</baseCost>
+        <prerequisites>
+            <li>MEXY_MindAttunementInterface</li>
+            <li>MEXY_FieldDisturbance</li>
+        </prerequisites>
+        <researchViewX>2</researchViewX>
+        <researchViewY>2.5</researchViewY>
+        <tab>MEXY_AdvancedFieldTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_GuardianOfEthereal</defName>
+        <label>Guardian Of Ethereal</label>
+        <description>Construct a psionic apparatus of dense materials operating under strict protocol constraints; its AI-simulated consciousness can wield vast psionic power to enact large-scale reality interventions.</description>
+        <baseCost>5000</baseCost>
+        <prerequisites>
+            <li>MEXY_PsyDomainSpatialInterference</li>
+        </prerequisites>
+        <researchViewX>3.5</researchViewX>
+        <researchViewY>2.5</researchViewY>
+        <tab>MEXY_AdvancedFieldTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_SentientAegisFramework</defName>
+        <label>Sentient Aegis Framework</label>
+        <description>Build an adaptive shield network that forms a psionic link with the user, senses incoming energy, and dynamically redistributes energy focal points to maximize protection.</description>
+        <baseCost>7500</baseCost>
+        <prerequisites>
+            <li>MEXY_PsyDomainSpatialInterference</li>
+            <li>MEXY_SpaceShaping</li>
+        </prerequisites>
+        <researchViewX>3</researchViewX>
+        <researchViewY>1.5</researchViewY>
+        <tab>MEXY_AdvancedFieldTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_PhaseInterference</defName>
+        <label>Phase Interference</label>
+        <description>Study the interference patterns between different spatial phases.</description>
+        <baseCost>3500</baseCost>
+        <prerequisites>
+            <li>MEXY_PsyDomainSpatialInterference</li>
+        </prerequisites>
+        <researchViewX>3</researchViewX>
+        <researchViewY>3.5</researchViewY>
+        <tab>MEXY_AdvancedFieldTech</tab>
+    </ResearchProjectDef>
+
+
+
+
+
+
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_ConsciousnessResonanceProtocol</defName>
+        <label>Consciousness Resonance Protocol</label>
+        <description>Establish standardized protocols for synchronizing a sentient consciousness with target substrates to achieve deep resonance.</description>
+        <baseCost>3000</baseCost>
+        <researchViewX>0</researchViewX>
+        <researchViewY>4</researchViewY>
+        <tab>MEXY_AdvancedFieldTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_MindAttunementInterface</defName>
+        <label>Mind Attunement Interface</label>
+        <description>Develop an interface for tuning mental frequencies, amplifying psychic commands, and converting them into precise field-modulation signals.</description>
+        <baseCost>1500</baseCost>
+        <prerequisites>
+            <li>MEXY_ConsciousnessResonanceProtocol</li>
+        </prerequisites>
+        <researchViewX>1</researchViewX>
+        <researchViewY>4.5</researchViewY>
+        <tab>MEXY_AdvancedFieldTech</tab>
+    </ResearchProjectDef>
+    -->
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_WeaverOfLife</defName>
+        <label>Weaver Of Life</label>
+        <description>Weave refined life essence patterns into stable restorative matrices, enabling essence cultivation pod construction.</description>
+        <baseCost>1500</baseCost>
+        <prerequisites>
+            <li>MEXY_ControlledCultivation</li>
+            <li>MEXY_UniversalizedCare</li>
+        </prerequisites>
+        <researchViewX>10</researchViewX>
+        <researchViewY>6</researchViewY>
+        <tab>MEXY_FutureTech</tab>
+    </ResearchProjectDef>
+
+    <!-- Disabled: legacy Milira Advanced Field Tech projects.
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_CognitiveSurgeResonance</defName>
+        <label>Cognitive Surge Resonance</label>
+        <description>Tune the consciousness through resonant waveforms to concentrate and amplify mental power like tidal surges.</description>
+        <baseCost>2500</baseCost>
+        <prerequisites>
+            <li>MEXY_MindAttunementInterface</li>
+        </prerequisites>
+        <researchViewX>2</researchViewX>
+        <researchViewY>5</researchViewY>
+        <tab>MEXY_AdvancedFieldTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_SanctisOracle</defName>
+        <label>Sanctis Oracle</label>
+        <description>A major breakthrough in psionic technology, as the linking patterns between sentient life and the psionic realm are initially revealed, new psionic products allow for effects on living beings akin to miracles.</description>
+        <baseCost>5000</baseCost>
+        <prerequisites>
+            <li>MEXY_WeaverOfLife</li>
+            <li>MEXY_CognitiveSurgeResonance</li>
+        </prerequisites>
+        <researchViewX>3</researchViewX>
+        <researchViewY>5.5</researchViewY>
+        <tab>MEXY_AdvancedFieldTech</tab>
+    </ResearchProjectDef>
+
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_NeuralLinkArmature</defName>
+        <label>Neuro-Link Armature</label>
+        <description>Create a hybrid framework uniting sentient consciousness with specialized hardware substrates, enabling deep interference with inorganic matter.</description>
+        <baseCost>5000</baseCost>
+        <prerequisites>
+            <li>MEXY_CognitiveSurgeResonance</li>
+            <li>MEXY_PsyDomainSpatialInterference</li>
+        </prerequisites>
+        <researchViewX>3</researchViewX>
+        <researchViewY>4</researchViewY>
+        <tab>MEXY_AdvancedFieldTech</tab>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef ParentName="MEXY_TechBase">
+        <defName>MEXY_CognitiveDelugeStabilization</defName>
+        <label>Cognitive Deluge Stabilization</label>
+        <description>Study how to controllably release destabilized psionic energy—after high-amplitude waveform resonance of a consciousness—like unleashing a controlled cataclysmic flood.</description>
+        <baseCost>7500</baseCost>
+        <prerequisites>
+            <li>MEXY_CognitiveSurgeResonance</li>
+            <li>MEXY_DimensionalFolding</li>
+        </prerequisites>
+        <researchViewX>6</researchViewX>
+        <researchViewY>2.5</researchViewY>
+        <tab>MEXY_AdvancedFieldTech</tab>
+    </ResearchProjectDef>
+    -->
+
+
+
+
+
+</Defs>

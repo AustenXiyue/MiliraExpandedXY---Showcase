@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<Obfuscator>
+  <Var name="InPath" value="C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\MiliraExpandedXY\1.6\Assemblies" />
+  <Var name="OutPath" value="C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\MiliraExpandedXY\Build\Obfuscated\1.6\Assemblies" />
+
+  <Var name="KeepPublicApi" value="true" />
+  <Var name="HidePrivateApi" value="true" />
+  <Var name="HideStrings" value="false" />
+  <Var name="SkipGenerated" value="true" />
+  <Var name="SkipSpecialName" value="true" />
+
+  <AssemblySearchPath path="C:\Program Files (x86)\Steam\steamapps\common\RimWorld\RimWorldWin64_Data\Managed" />
+  <AssemblySearchPath path="C:\Users\auste\.nuget\packages\lib.harmony\2.3.3\lib\net48" />
+  <AssemblySearchPath path="C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Ancot Library-Master\1.6\Assemblies" />
+  <AssemblySearchPath path="C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Milira Race-Master\1.6\Assemblies" />
+
+  <Module file="C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\MiliraExpandedXY\1.6\Assemblies\MiliraExpandedXY.dll">
+    <SkipNamespace name="MiliraExpandedXY.Harmony*" />
+  </Module>
+</Obfuscator>

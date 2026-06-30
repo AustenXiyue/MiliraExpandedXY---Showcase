@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <MEXY_FoldedSpace_Normal_Tag>轨迹</MEXY_FoldedSpace_Normal_Tag>
+    <MEXY_FoldedSpace_Normal_Label>常规模式</MEXY_FoldedSpace_Normal_Label>
+    <MEXY_FoldedSpace_Focused_Tag>聚能</MEXY_FoldedSpace_Focused_Tag>
+    <MEXY_FoldedSpace_Focused_Label>聚能弹丸模式</MEXY_FoldedSpace_Focused_Label>
+    <MEXY_FoldedSpace_Programmed_Tag>阻能</MEXY_FoldedSpace_Programmed_Tag>
+    <MEXY_FoldedSpace_Programmed_Label>阻能编程弹丸模式</MEXY_FoldedSpace_Programmed_Label>
+    <MEXY_PsyonicTuner>灵能调谐器</MEXY_PsyonicTuner>
+    <MEXY_SmartShieldCore>智能护盾</MEXY_SmartShieldCore>
+    <MEXY_WeaponCharge>武器充能</MEXY_WeaponCharge>
+  
+    <MEXY_Default_Tag>默认</MEXY_Default_Tag>
+    <MEXY_NormalMode_Label>常规模式</MEXY_NormalMode_Label>
+    <MEXY_RiftEdge_Pierce_Tag>贯刺</MEXY_RiftEdge_Pierce_Tag>
+    <MEXY_RiftEdge_Pierce_Label>贯刺模式</MEXY_RiftEdge_Pierce_Label>
+    <MEXY_RiftEdge_Blade_Tag>锋刃</MEXY_RiftEdge_Blade_Tag>
+    <MEXY_RiftEdge_Blade_Label>锋刃模式</MEXY_RiftEdge_Blade_Label>
+    <MEXY_RiftEdge_Decay_Tag>废能</MEXY_RiftEdge_Decay_Tag>
+    <MEXY_RiftEdge_Decay_Label>废能模式</MEXY_RiftEdge_Decay_Label>
+    <MEXY_ConcentratePower_Tag>穿甲</MEXY_ConcentratePower_Tag>
+    <MEXY_ConcentratePower_Label>聚能模式</MEXY_ConcentratePower_Label>
+    <MEXY_ExplosionBullet_Tag>爆裂</MEXY_ExplosionBullet_Tag>
+    <MEXY_ExplosionBullet_Label>爆裂模式</MEXY_ExplosionBullet_Label>
+    <MEXY_StromShot_Tag>速射</MEXY_StromShot_Tag>
+    <MEXY_StromShot_Label>压制模式</MEXY_StromShot_Label>
+    <MEXY_RailStrike_Tag>轨道</MEXY_RailStrike_Tag>
+    <MEXY_RailStrike_Label>轨道打击模式</MEXY_RailStrike_Label>
+    <MEXY_PsiTuner_Term_Charge>充能</MEXY_PsiTuner_Term_Charge>
+    <MEXY_PsiTuner_Term_Restore>恢复</MEXY_PsiTuner_Term_Restore>
+    <MEXY_PsiTuner_Term_Cleanse>清除</MEXY_PsiTuner_Term_Cleanse>
+    <MEXY_PsiTuner_Term_Greater>高于</MEXY_PsiTuner_Term_Greater>
+    <MEXY_PsiTuner_Term_Lower>低于</MEXY_PsiTuner_Term_Lower>
+    <MEXY_PsiTuner_Term_Ready>就绪</MEXY_PsiTuner_Term_Ready>
+    <MEXY_PsiTuner_Term_Cooldown>冷却中</MEXY_PsiTuner_Term_Cooldown>
+    <MEXY_PsiTuner_Term_Boosting>超频中</MEXY_PsiTuner_Term_Boosting>
+    <MEXY_PsiTuner_Term_NeuroLink>精神共振中</MEXY_PsiTuner_Term_NeuroLink>
+    <MEXY_PsiTuner_Term_Seconds>秒</MEXY_PsiTuner_Term_Seconds>
+    <MEXY_SharedCharge_NotEnough>充能不足</MEXY_SharedCharge_NotEnough>
+    <MEXY_Resurrection_InvalidTarget>无法选中机械族或敌对单位</MEXY_Resurrection_InvalidTarget>
+    <MEXY_PsiTuner_ThresHold_Des>
+<![CDATA[<b>调谐器 · {0}{1}</b>
+{0}与调谐器充能的转换比率为<b>1:{2}</b>。
+
+<b>左键点击：</b>
+设置“{0}{1}阈值”。当佩戴者的{0}{3}此阈值时，调谐器会自动消耗充能并{1}{0}，直到达到设定目标。
+
+<b>右键点击：</b>
+启用后，调谐器持续消耗充能，{1}{0}并保持在 {4}。
+        ]]>
+    </MEXY_PsiTuner_ThresHold_Des>
+    <MEXY_PsiTuner_ChargeBar_Des>
+<![CDATA[<b>{0} · {1}</b>
+每秒恢复<b>{2}</b>点充能。
+        ]]>
+    </MEXY_PsiTuner_ChargeBar_Des>
+    <MEXY_WeaponMode_Des>
+<![CDATA[<b>武器模式</b>
+左键选择武器模式。
+        ]]>
+    </MEXY_WeaponMode_Des>
+    <MEXY_PsiTuner_ShieldBoost_Des>
+<![CDATA[<b>护盾超频</b>
+当前状态：{0}
+超频剩余时间：{1}
+冷却剩余时间：{2}秒
+左键选择护盾超频模式。
+
+<b>基础模式</b>
+激活后，护盾容量会翻倍并立刻回复全部护盾值，在超频期结束后护盾会进入冷却期，冷却期内护盾容量为默认值的10%，且回复速度减为10%。
+基础超频时长：{3}秒
+基础冷却时长：{4}秒
+
+<b>精神过载</b>
+激活后，护盾容量会翻倍并立刻回复全部护盾值，同时智能护盾会链接佩戴者的精神体，将佩戴者的精神体同步超频过载。佩戴者持续击杀单位即可延长精神过载和护盾超频的持续时间，且可以缩短超频结束后的冷却时间。
+        ]]>
+    </MEXY_PsiTuner_ShieldBoost_Des>
+
+    <!-- Teleport Gizmo -->
+    <MEXY_TeleportPawn>传送单位</MEXY_TeleportPawn>
+    <MEXY_TeleportPawn_Desc>选择一个友方单位进行传送，同时传送目标周围2格范围内的所有物品。消耗{0}点充能。</MEXY_TeleportPawn_Desc>
+    <MEXY_TeleportStarted>准备将{PAWN}传送到{DESTINATION}...</MEXY_TeleportStarted>
+
+    <!-- Resurrect Gizmo -->
+    <MEXY_OracleAmulet_Resurrect>起死回生</MEXY_OracleAmulet_Resurrect>
+    <MEXY_OracleAmulet_Resurrect_Desc>复活一个已死亡的友方单位，将其灵魂从死亡拉回。被复活的单位将获得短暂的虚弱状态。消耗{0}点充能。</MEXY_OracleAmulet_Resurrect_Desc>
+    <MEXY_ResurrectStarted>准备复活{PAWN}...</MEXY_ResurrectStarted>
+    <MEXY_ResurrectSuccess>{0}已成功复活。</MEXY_ResurrectSuccess>
+    <MEXY_ResurrectFailed_Generic>复活失败。</MEXY_ResurrectFailed_Generic>
+
+    <!-- Guardshield Gizmo -->
+    <MEXY_PlaceGuardshield>放置护盾</MEXY_PlaceGuardshield>
+    <MEXY_PlaceGuardshield_Desc>在目标位置放置一个保护性护盾。护盾可在4.9格范围内拦截投射物，持续40秒。消耗{0}点充能。</MEXY_PlaceGuardshield_Desc>
+    <MEXY_GuardshieldPlacement_Started>准备在{DESTINATION}放置护盾...</MEXY_GuardshieldPlacement_Started>
+    <MEXY_GuardshieldPlacement_Success>护盾已成功放置在{DESTINATION}。</MEXY_GuardshieldPlacement_Success>
+    <MEXY_GuardshieldPlacement_Failed_InvalidLocation>无法放置护盾：位置无效。</MEXY_GuardshieldPlacement_Failed_InvalidLocation>
+    <MEXY_GuardshieldPlacement_Failed_AlreadyExists>无法放置护盾：该位置已存在护盾。</MEXY_GuardshieldPlacement_Failed_AlreadyExists>
+    <MEXY_GuardshieldPlacement_Failed_Blocked>无法放置护盾：位置被建筑物阻挡。</MEXY_GuardshieldPlacement_Failed_Blocked>
+    <MEXY_GuardshieldPlacement_Failed_Generic>放置护盾失败。</MEXY_GuardshieldPlacement_Failed_Generic>
+
+    <!-- Damage Absorber Gizmo -->
+    <MEXY_GrantDamageAbsorber>赐予护盾</MEXY_GrantDamageAbsorber>
+    <MEXY_GrantDamageAbsorber_Desc>为友方单位赐予一个伤害吸收护盾。护盾可吸收{1}点伤害。消耗{0}点充能。</MEXY_GrantDamageAbsorber_Desc>
+    <MEXY_DamageAbsorber_Started>准备为{0}赐予护盾（可吸收{1}点伤害）...</MEXY_DamageAbsorber_Started>
+    <MEXY_DamageAbsorber_Success>已成功为{0}赐予护盾（可吸收{1}点伤害）。</MEXY_DamageAbsorber_Success>
+    <MEXY_DamageAbsorber_Failed_Generic>护盾赐予失败。</MEXY_DamageAbsorber_Failed_Generic>
+
+    <!-- Eidolon Sigil Regeneration Gizmo -->
+    <MEXY_EidolonSigil_Regeneration>超速再生</MEXY_EidolonSigil_Regeneration>
+    <MEXY_EidolonSigil_Regeneration_Desc>为友方单位赐予快速再生能力。目标将快速治愈{1}点生命值的伤势。消耗{0}点充能。</MEXY_EidolonSigil_Regeneration_Desc>
+    <MEXY_EidolonSigil_RegenerationGranted>已为{0}赐予快速再生（{1}生命值治疗量）。</MEXY_EidolonSigil_RegenerationGranted>
+
+    <!-- Eidolon Sigil Bandage Wounds Gizmo -->
+    <MEXY_EidolonSigil_BandageWounds>战地急救</MEXY_EidolonSigil_BandageWounds>
+    <MEXY_EidolonSigil_BandageWounds_Desc>远程为友方单位的所有伤口进行包扎，医疗质量在{1}到{2}之间随机。消耗{0}点充能。</MEXY_EidolonSigil_BandageWounds_Desc>
+    <MEXY_EidolonSigil_WoundsBandaged>已为{0}包扎了{1}处伤口，医疗质量在{2}到{3}之间。</MEXY_EidolonSigil_WoundsBandaged>
+    <MEXY_EidolonSigil_NoWoundsToTend>{0}没有需要包扎的伤口。</MEXY_EidolonSigil_NoWoundsToTend>
+
+    <!-- Eidolon Sigil Restore Vitality Gizmo -->
+    <MEXY_EidolonSigil_RestoreVitality>活力回复</MEXY_EidolonSigil_RestoreVitality>
+    <MEXY_EidolonSigil_RestoreVitality_Desc>完全恢复友方单位的饱食和睡眠，并给予+{1}的心情奖励，持续{2}小时。消耗{0}点充能。</MEXY_EidolonSigil_RestoreVitality_Desc>
+    <MEXY_EidolonSigil_VitalityRestored>{0}的活力已完全恢复，获得+{1}心情奖励，持续{2}小时。</MEXY_EidolonSigil_VitalityRestored>
+
+    <!-- Eidolon Sigil Accelerate Crops Gizmo -->
+    <MEXY_EidolonSigil_AccelerateCrops>催熟作物</MEXY_EidolonSigil_AccelerateCrops>
+    <MEXY_EidolonSigil_AccelerateCrops_Desc>在{1}格半径内加速作物生长。为区域内所有作物分配{2}天的生长进度。消耗{0}点充能。</MEXY_EidolonSigil_AccelerateCrops_Desc>
+    <MEXY_EidolonSigil_CropsAccelerated>已为{0}株作物加速生长，共{1}天生长进度（平均每株{2}天）。</MEXY_EidolonSigil_CropsAccelerated>
+    <MEXY_EidolonSigil_NoCropsInArea>目标区域内没有找到作物。</MEXY_EidolonSigil_NoCropsInArea>
+
+    <!-- Miracle Enhancement Surgery -->
+    <MEXY_MiracleBionicSurgery_Success>奇迹强化手术成功完成。患者在接下来的15天内将拥有强化的生物机能。</MEXY_MiracleBionicSurgery_Success>
+    
+    <!-- Super Regeneration Surgery -->
+    <MEXY_SuperRegenerationSurgery_Success>超级再生手术成功完成。患者现在拥有1000点的超强愈合能力。</MEXY_SuperRegenerationSurgery_Success>
+    
+    <!-- Chronic Disease Cure Surgery -->
+    <MEXY_ChronicDiseaseCureSurgery_Success>{0}成功治愈了{1}的慢性疾病：{2}。</MEXY_ChronicDiseaseCureSurgery_Success>
+    <MEXY_ChronicDiseaseCureSurgery_NoChronicDiseases>{0}没有需要治疗的慢性疾病。</MEXY_ChronicDiseaseCureSurgery_NoChronicDiseases>
+
+    <!-- Miracle Comprehensive Cure Surgery -->
+    <MEXY_MiracleCure_CuredCrumbledMind>成功治愈了{0}的心智破碎状态。</MEXY_MiracleCure_CuredCrumbledMind>
+    <MEXY_MiracleCure_CuredCrumblingMind>成功治愈了{0}的心智崩解状态。</MEXY_MiracleCure_CuredCrumblingMind>
+    <MEXY_MiracleCure_NoConditionToCure>{0}没有可以通过此手术治疗的健康状况。</MEXY_MiracleCure_NoConditionToCure>
+
+    <!-- 复活技能损失 -->
+    <MEXY_Resurrection_SkillLoss>{0}因复活失去了{1}级{2}技能。</MEXY_Resurrection_SkillLoss>
+    <MEXY_Resurrection_SkillLoss_Letter_Title>复活副作用</MEXY_Resurrection_SkillLoss_Letter_Title>
+
+    <!-- Gene Cultivator -->
+    <MEXY_GeneCultivator_RecipeLabel>培育{0}异种胚</MEXY_GeneCultivator_RecipeLabel>
+    <MEXY_GeneCultivator_RecipeDesc>培育一个包含{0}基因的可植入异种胚。需要装置内储存{1}点生命源质，随后需要{2}完成培育。</MEXY_GeneCultivator_RecipeDesc>
+    <MEXY_GeneCultivator_RecipeJob>正在培育{0}异种胚。</MEXY_GeneCultivator_RecipeJob>
+    <MEXY_GeneCultivator_OpenPicker>培育异种胚</MEXY_GeneCultivator_OpenPicker>
+    <MEXY_GeneCultivator_OpenPickerDesc>打开基因培育选择界面。选中的基因会被培育成一个可植入的异种胚。</MEXY_GeneCultivator_OpenPickerDesc>
+    <MEXY_GeneCultivator_AlreadyCultivating>基因培育装置已经在培育异种胚。</MEXY_GeneCultivator_AlreadyCultivating>
+    <MEXY_GeneCultivator_NoFuelTank>基因培育装置没有生命源质燃料槽。</MEXY_GeneCultivator_NoFuelTank>
+    <MEXY_GeneCultivator_NoCultivableGenes>没有可培育的基因。</MEXY_GeneCultivator_NoCultivableGenes>
+    <MEXY_GeneCultivator_NotEnoughLifeEssence>生命源质不足。需要{0}点生命源质。</MEXY_GeneCultivator_NotEnoughLifeEssence>
+    <MEXY_GeneCultivator_Started>已开始培育{0}个基因，消耗{1}点生命源质。预计培育时间：{2}。</MEXY_GeneCultivator_Started>
+    <MEXY_GeneCultivator_Completed>异种胚培育完成，包含{0}个基因。</MEXY_GeneCultivator_Completed>
+    <MEXY_GeneCultivator_InspectCultivating>正在培育{0}个基因：剩余{1}（已完成{2}）</MEXY_GeneCultivator_InspectCultivating>
+    <MEXY_GeneCultivator_PausedNoPower>培育已暂停：没有电力。</MEXY_GeneCultivator_PausedNoPower>
+    <MEXY_GeneCultivator_PickerTitle>基因培育</MEXY_GeneCultivator_PickerTitle>
+    <MEXY_GeneCultivator_PickerSubtitle>已选基因：{0}。生命源质消耗：{1}。预计时间：{2}。</MEXY_GeneCultivator_PickerSubtitle>
+    <MEXY_GeneCultivator_PickerSelectionHeader>已选：{0} / 消耗：{1} / 时间：{2}</MEXY_GeneCultivator_PickerSelectionHeader>
+    <MEXY_GeneCultivator_PickerConfirm>培育</MEXY_GeneCultivator_PickerConfirm>
+    <MEXY_GeneCultivator_SelectedGeneLine>{0}  消耗{1}  时间{2}</MEXY_GeneCultivator_SelectedGeneLine>
+    <MEXY_GeneCultivator_CostTooltip><![CDATA[<b>{0}</b>
+基础消耗：{1}
+从未发现惩罚：+{2}
+过去存档记录：{3}
+过去存档造价折扣：-{4}
+本存档已发现：{5}
+基础时间：{6}
+
+最终消耗：{7}
+最终时间：{8}]]></MEXY_GeneCultivator_CostTooltip>
+    <MEXY_GeneCultivator_DetailCostInfo>消耗 {0} / 时间 {1}</MEXY_GeneCultivator_DetailCostInfo>
+    <MEXY_GeneCultivator_Conflict>{0}与{1}互斥。</MEXY_GeneCultivator_Conflict>
+    <MEXY_GeneCultivator_Yes>是</MEXY_GeneCultivator_Yes>
+    <MEXY_GeneCultivator_No>否</MEXY_GeneCultivator_No>
+    <MEXY_CultivatedXenogerm_XenotypeName>培育异种胚（{0}个基因）</MEXY_CultivatedXenogerm_XenotypeName>
+    <MEXY_GeneCultivator_LifeEssenceCostLabel>消耗</MEXY_GeneCultivator_LifeEssenceCostLabel>
+    <MEXY_GeneCultivator_LifeEssenceCostDesc>开始培育时，从基因定向培育装置的内部燃料中消耗的生命源质。</MEXY_GeneCultivator_LifeEssenceCostDesc>
+
+    <!-- Bio Cultivation Module -->
+    <MEXY_BioCultivation_SelectAnimal>选择动物</MEXY_BioCultivation_SelectAnimal>
+    <MEXY_BioCultivation_SelectAnimalDesc>选择一个已被 Codex 收录的动物，在该模块内部进行培育。</MEXY_BioCultivation_SelectAnimalDesc>
+    <MEXY_BioCultivation_ToggleMode>模式：{0}</MEXY_BioCultivation_ToggleMode>
+    <MEXY_BioCultivation_ToggleModeDesc>在宰杀模式与副产物产出模式之间切换。</MEXY_BioCultivation_ToggleModeDesc>
+    <MEXY_BioCultivation_Mode_Slaughter>宰杀</MEXY_BioCultivation_Mode_Slaughter>
+    <MEXY_BioCultivation_Mode_Products>副产物</MEXY_BioCultivation_Mode_Products>
+    <MEXY_BioCultivation_GrowthMode_Maintain>维生</MEXY_BioCultivation_GrowthMode_Maintain>
+    <MEXY_BioCultivation_GrowthMode_Grow>生长</MEXY_BioCultivation_GrowthMode_Grow>
+    <MEXY_BioCultivation_GrowthMode_Force>催生</MEXY_BioCultivation_GrowthMode_Force>
+    <MEXY_BioCultivation_NoAnimalSelected>尚未选择动物。</MEXY_BioCultivation_NoAnimalSelected>
+    <MEXY_BioCultivation_InspectAnimal>正在培育：{0}</MEXY_BioCultivation_InspectAnimal>
+    <MEXY_BioCultivation_InspectMode>模式：{0}</MEXY_BioCultivation_InspectMode>
+    <MEXY_BioCultivation_InspectMetabolism>代谢速度：{0}</MEXY_BioCultivation_InspectMetabolism>
+    <MEXY_BioCultivation_InspectDailyFuel>每日生命源质消耗：{0}</MEXY_BioCultivation_InspectDailyFuel>
+    <MEXY_BioCultivation_InspectGrowth>成长进度：{0}（以当前代谢还需 {1} 天）</MEXY_BioCultivation_InspectGrowth>
+    <MEXY_BioCultivation_InspectAdult>成年体已就绪。</MEXY_BioCultivation_InspectAdult>
+    <MEXY_BioCultivation_InspectForcedMaintain>电力不可用，正在以维生模式运行。</MEXY_BioCultivation_InspectForcedMaintain>
+    <MEXY_BioCultivation_PausedNoPower>已暂停：没有电力。</MEXY_BioCultivation_PausedNoPower>
+    <MEXY_BioCultivation_PausedNoFuel>已暂停：生命源质不足。</MEXY_BioCultivation_PausedNoFuel>
+    <MEXY_BioCultivation_NoProducts>该动物没有常规副产物。</MEXY_BioCultivation_NoProducts>
+    <MEXY_BioCultivation_NoProductsModeBlocked>{0} 没有常规副产物，无法切换到副产物模式。</MEXY_BioCultivation_NoProductsModeBlocked>
+    <MEXY_BioCultivation_CodexUnavailable>Codex 不可用。</MEXY_BioCultivation_CodexUnavailable>
+    <MEXY_BioCultivation_InvalidGrowth>没有有效的幼年到成年成长周期</MEXY_BioCultivation_InvalidGrowth>
+    <MEXY_BioCultivation_NoEligibleAnimals>没有可培育的 Codex 动物。</MEXY_BioCultivation_NoEligibleAnimals>
+    <MEXY_BioCultivation_SelectedAnimal>已选择培育 {0}。</MEXY_BioCultivation_SelectedAnimal>
+    <MEXY_BioCultivation_SlaughterComplete>{0} 培育周期完成，成年产物已弹出。</MEXY_BioCultivation_SlaughterComplete>
+    <MEXY_BioCultivation_AdultReady>{0} 已在培育模块内成长为成年体。</MEXY_BioCultivation_AdultReady>
+    <MEXY_BioCultivation_PickerTitle>生化培育选择</MEXY_BioCultivation_PickerTitle>
+    <MEXY_BioCultivation_PickerNoPending>选择一个动物图鉴条目后确认。</MEXY_BioCultivation_PickerNoPending>
+    <MEXY_BioCultivation_PickerPending>将切换为：{0}</MEXY_BioCultivation_PickerPending>
+    <MEXY_BioCultivation_PickerConfirm>确认</MEXY_BioCultivation_PickerConfirm>
+    <MEXY_BioCultivation_PickerCancel>取消</MEXY_BioCultivation_PickerCancel>
+    <MEXY_BioCultivation_PickerClear>清除</MEXY_BioCultivation_PickerClear>
+    <MEXY_BioCultivation_PickerInvalidSelection>没有选中有效的动物图鉴条目。</MEXY_BioCultivation_PickerInvalidSelection>
+    <MEXY_BioCultivation_ClearedAnimal>已清除生化培育模块的动物选择。</MEXY_BioCultivation_ClearedAnimal>
+    <MEXY_BioCultivation_GizmoSelect>选择</MEXY_BioCultivation_GizmoSelect>
+    <MEXY_BioCultivation_GizmoIdle>生化培育模块休眠</MEXY_BioCultivation_GizmoIdle>
+    <MEXY_BioCultivation_GizmoHeader>{0} / 代谢 {1} / 产率 {2}</MEXY_BioCultivation_GizmoHeader>
+    <MEXY_BioCultivation_GizmoMode>模式：{0}</MEXY_BioCultivation_GizmoMode>
+    <MEXY_BioCultivation_GizmoDormant>休眠</MEXY_BioCultivation_GizmoDormant>
+    <MEXY_BioCultivation_GizmoGrowth>成长 {0}</MEXY_BioCultivation_GizmoGrowth>
+    <MEXY_BioCultivation_GizmoProductProgress>副产物 {0}</MEXY_BioCultivation_GizmoProductProgress>
+    <MEXY_BioCultivation_GizmoNoProductBar>没有副产物</MEXY_BioCultivation_GizmoNoProductBar>
+    <MEXY_BioCultivation_GizmoAdultReady>成年体就绪</MEXY_BioCultivation_GizmoAdultReady>
+    <MEXY_BioCultivation_GizmoProducts>产物：{0}</MEXY_BioCultivation_GizmoProducts>
+    <MEXY_BioCultivation_GizmoNoSelectionProducts>产物：未选择</MEXY_BioCultivation_GizmoNoSelectionProducts>
+    <MEXY_BioCultivation_GizmoDiscoveryNever>发现状态：从未发现。基础代谢率为 50%。</MEXY_BioCultivation_GizmoDiscoveryNever>
+    <MEXY_BioCultivation_GizmoDiscoveryGlobal>发现状态：曾在其他存档发现。基础代谢率为 100%。</MEXY_BioCultivation_GizmoDiscoveryGlobal>
+    <MEXY_BioCultivation_GizmoDiscoveryLocal>发现状态：本存档已发现。基础代谢率为 200%。</MEXY_BioCultivation_GizmoDiscoveryLocal>
+    <MEXY_BioCultivation_GizmoDiscoveryRecords>发现记录：{0} 次。产物产率：{1}。</MEXY_BioCultivation_GizmoDiscoveryRecords>
+    <MEXY_BioCultivation_GizmoSlaughterProducts>宰杀产物：{0}</MEXY_BioCultivation_GizmoSlaughterProducts>
+    <MEXY_BioCultivation_GizmoByproducts>副产物：{0}</MEXY_BioCultivation_GizmoByproducts>
+    <MEXY_BioCultivation_GizmoSelectTooltip>打开 Codex 动物选择界面。确认新的动物后，会重置当前培育周期。</MEXY_BioCultivation_GizmoSelectTooltip>
+    <MEXY_BioCultivation_GizmoOutputModeTooltip><![CDATA[当前产出模式：{0}
+
+宰杀：
+成年体会转化为肉和皮革，然后开始下一轮培育。
+
+副产物：
+保留成年体，并周期性弹出奶、毛或蛋。]]></MEXY_BioCultivation_GizmoOutputModeTooltip>
+    <MEXY_BioCultivation_GizmoGrowthModeTooltip><![CDATA[当前培育模式：{0}
+
+维生：
+代谢和生命源质消耗降为 0%，耗电 0W。
+
+生长：
+正常代谢，正常耗电。
+
+催生：
+代谢和成长/副产物速度翻倍。
+耗电变为 150%，并额外增加 50% 生命源质消耗。
+
+电力不可用时：
+生长和催生会临时按维生运行，但按钮仍保留原本选择。]]></MEXY_BioCultivation_GizmoGrowthModeTooltip>
+
+    <!-- Gene Comprehensive Analyzer -->
+    <MEXY_GeneAnalyzer_OpenSampler>基因采样</MEXY_GeneAnalyzer_OpenSampler>
+    <MEXY_GeneAnalyzer_OpenSamplerDesc>打开已装入目标的基因采样界面。</MEXY_GeneAnalyzer_OpenSamplerDesc>
+    <MEXY_GeneAnalyzer_LoadCorpse>装入尸体</MEXY_GeneAnalyzer_LoadCorpse>
+    <MEXY_GeneAnalyzer_LoadCorpseDesc>选择一具尸体并将其搬入基因综合分析装置。</MEXY_GeneAnalyzer_LoadCorpseDesc>
+    <MEXY_GeneAnalyzer_LoadPawn>装入 pawn</MEXY_GeneAnalyzer_LoadPawn>
+    <MEXY_GeneAnalyzer_LoadPawnDesc>选择己方 pawn 或被麻醉的敌对 pawn 进行基因分析。</MEXY_GeneAnalyzer_LoadPawnDesc>
+    <MEXY_GeneAnalyzer_Eject>弹出内容物</MEXY_GeneAnalyzer_Eject>
+    <MEXY_GeneAnalyzer_EjectDesc>在采样开始前弹出已装入目标。</MEXY_GeneAnalyzer_EjectDesc>
+    <MEXY_GeneAnalyzer_InspectHeld>已装入：{0}</MEXY_GeneAnalyzer_InspectHeld>
+    <MEXY_GeneAnalyzer_InspectSampling>正在采样 {0}（{1}/{2}）：剩余 {3}（已完成 {4}）</MEXY_GeneAnalyzer_InspectSampling>
+    <MEXY_GeneAnalyzer_InspectPendingLoad>等待装入：{0}</MEXY_GeneAnalyzer_InspectPendingLoad>
+    <MEXY_GeneAnalyzer_PausedNoPower>采样暂停：没有电力。</MEXY_GeneAnalyzer_PausedNoPower>
+    <MEXY_GeneAnalyzer_NoContents>尚未装入目标。</MEXY_GeneAnalyzer_NoContents>
+    <MEXY_GeneAnalyzer_AlreadySampling>装置已经在进行基因采样。</MEXY_GeneAnalyzer_AlreadySampling>
+    <MEXY_GeneAnalyzer_AlreadyLoaded>装置已经装入目标。</MEXY_GeneAnalyzer_AlreadyLoaded>
+    <MEXY_GeneAnalyzer_PendingAlreadyQueued>该装置已经有等待装入的目标。</MEXY_GeneAnalyzer_PendingAlreadyQueued>
+    <MEXY_GeneAnalyzer_InvalidTarget>目标无效。</MEXY_GeneAnalyzer_InvalidTarget>
+    <MEXY_GeneAnalyzer_AlreadyRecorded>该 pawn 正处于基因过度活化状态，暂时无法再次采样。</MEXY_GeneAnalyzer_AlreadyRecorded>
+    <MEXY_GeneAnalyzer_NoSampleableGenes>没有可采样基因。</MEXY_GeneAnalyzer_NoSampleableGenes>
+    <MEXY_GeneAnalyzer_InvalidPawnFaction>活体目标必须是己方 pawn 或被麻醉的敌对 pawn。</MEXY_GeneAnalyzer_InvalidPawnFaction>
+    <MEXY_GeneAnalyzer_BiotechRequired>需要 Biotech DLC。</MEXY_GeneAnalyzer_BiotechRequired>
+    <MEXY_GeneAnalyzer_NotEnoughLifeEssence>生命源质不足。需要 {0} 点生命源质。</MEXY_GeneAnalyzer_NotEnoughLifeEssence>
+    <MEXY_GeneAnalyzer_SamplingStarted>开始采样 {0} 个基因，消耗 {1} 点生命源质。预计耗时：{2}。</MEXY_GeneAnalyzer_SamplingStarted>
+    <MEXY_GeneAnalyzer_GeneRecorded>基因样本已记录：{0}。</MEXY_GeneAnalyzer_GeneRecorded>
+    <MEXY_GeneAnalyzer_CorpseConsumed>{0} 的尸体已在基因采样中销毁。</MEXY_GeneAnalyzer_CorpseConsumed>
+    <MEXY_GeneAnalyzer_PawnCompleted>{0} 的基因样本已记录，并引发了暂时的基因过度活化。</MEXY_GeneAnalyzer_PawnCompleted>
+    <MEXY_GeneAnalyzer_Loaded>{0} 已装入基因综合分析装置。</MEXY_GeneAnalyzer_Loaded>
+    <MEXY_GeneAnalyzer_PendingQueued>{0} 已排队装入 {1}。</MEXY_GeneAnalyzer_PendingQueued>
+    <MEXY_GeneAnalyzer_NoEligibleCorpses>没有可用尸体。</MEXY_GeneAnalyzer_NoEligibleCorpses>
+    <MEXY_GeneAnalyzer_NoEligiblePawns>没有可用 pawn。</MEXY_GeneAnalyzer_NoEligiblePawns>
+    <MEXY_GeneAnalyzer_FloatMenuEnter>进入 {0} 接受基因采样</MEXY_GeneAnalyzer_FloatMenuEnter>
+    <MEXY_GeneAnalyzer_FloatMenuLoadCorpse>将尸体装入 {0}...</MEXY_GeneAnalyzer_FloatMenuLoadCorpse>
+    <MEXY_GeneAnalyzer_FloatMenuLoadPawn>将 pawn 装入 {0}...</MEXY_GeneAnalyzer_FloatMenuLoadPawn>
+    <MEXY_GeneAnalyzer_PickerTitle>基因采样</MEXY_GeneAnalyzer_PickerTitle>
+    <MEXY_GeneAnalyzer_PickerSubtitle>已选基因：{0}。生命源质消耗：{1}。</MEXY_GeneAnalyzer_PickerSubtitle>
+    <MEXY_GeneAnalyzer_PickerSelectionHeader>已选：{0} / 消耗：{1}</MEXY_GeneAnalyzer_PickerSelectionHeader>
+    <MEXY_GeneAnalyzer_PickerNoSelection>请选择一个或多个基因条目。</MEXY_GeneAnalyzer_PickerNoSelection>
+    <MEXY_GeneAnalyzer_PickerConfirm>采样</MEXY_GeneAnalyzer_PickerConfirm>
+    <MEXY_GeneAnalyzer_PickerClear>清除</MEXY_GeneAnalyzer_PickerClear>
+    <MEXY_GeneAnalyzer_PickerCancel>取消</MEXY_GeneAnalyzer_PickerCancel>
+
+    <!-- Essence Cultivation Pod -->
+    <MEXY_EssencePod_StartHealing>开始治愈周期</MEXY_EssencePod_StartHealing>
+    <MEXY_EssencePod_StartHealingDesc>让一个 pawn 进入培育仓，进行 {1} 的治愈周期。消耗 {0} 点生命源质，效果相当于一次治愈机械液。</MEXY_EssencePod_StartHealingDesc>
+    <MEXY_EssencePod_StartResurrection>复活尸体</MEXY_EssencePod_StartResurrection>
+    <MEXY_EssencePod_StartResurrectionDesc>选择一具尸体进行 {1} 的复活培育。消耗 {0} 点生命源质，完成后复活该 pawn。</MEXY_EssencePod_StartResurrectionDesc>
+    <MEXY_EssencePod_NotEnoughLifeEssence>生命源质不足。需要 {0} 点生命源质。</MEXY_EssencePod_NotEnoughLifeEssence>
+    <MEXY_EssencePod_AlreadyWorking>培育仓已经在运行培育周期。</MEXY_EssencePod_AlreadyWorking>
+    <MEXY_EssencePod_InvalidTarget>目标无效。</MEXY_EssencePod_InvalidTarget>
+    <MEXY_EssencePod_NoHealableCondition>没有可被治愈机械液治愈的健康状态。</MEXY_EssencePod_NoHealableCondition>
+    <MEXY_EssencePod_NoEligiblePawns>没有可用 pawn。</MEXY_EssencePod_NoEligiblePawns>
+    <MEXY_EssencePod_NoEligibleHaulers>没有可用搬运者。</MEXY_EssencePod_NoEligibleHaulers>
+    <MEXY_EssencePod_HealingStarted>{0} 已进入源质培育仓接受治愈。</MEXY_EssencePod_HealingStarted>
+    <MEXY_EssencePod_ResurrectionStarted>{0} 的尸体已装入源质培育仓。</MEXY_EssencePod_ResurrectionStarted>
+    <MEXY_EssencePod_HealingCompleted>{0} 的治愈周期已完成。</MEXY_EssencePod_HealingCompleted>
+    <MEXY_EssencePod_InspectCycle>{0} {1}：剩余 {2}（已完成 {3}）</MEXY_EssencePod_InspectCycle>
+    <MEXY_EssencePod_PausedNoPower>周期暂停：没有电力。</MEXY_EssencePod_PausedNoPower>
+    <MEXY_EssencePod_Mode_Healing>治愈</MEXY_EssencePod_Mode_Healing>
+    <MEXY_EssencePod_Mode_Resurrection>复活</MEXY_EssencePod_Mode_Resurrection>
+    <MEXY_EssencePod_Mode_HealingPawn>治愈搬运</MEXY_EssencePod_Mode_HealingPawn>
+    <MEXY_EssencePod_Mode_ResurrectionCorpse>复活搬运</MEXY_EssencePod_Mode_ResurrectionCorpse>
+    <MEXY_EssencePod_InspectPendingLoad>等待{0}：{1}</MEXY_EssencePod_InspectPendingLoad>
+    <MEXY_EssencePod_PendingQueued>{0} 已排队搬入 {1}。</MEXY_EssencePod_PendingQueued>
+    <MEXY_EssencePod_PendingAlreadyQueued>该培育仓已有等待搬入的目标。</MEXY_EssencePod_PendingAlreadyQueued>
+    <MEXY_EssencePod_FloatMenuEnterHealing>进入 {0} 接受治愈</MEXY_EssencePod_FloatMenuEnterHealing>
+    <MEXY_EssencePod_FloatMenuHaulCorpse>将尸体搬入 {0}...</MEXY_EssencePod_FloatMenuHaulCorpse>
+    <MEXY_EssencePod_FloatMenuHaulDownedPawn>将失去行动能力的 pawn 搬入 {0}...</MEXY_EssencePod_FloatMenuHaulDownedPawn>
+    <MEXY_EssencePod_NoEligibleCorpses>没有可用尸体。</MEXY_EssencePod_NoEligibleCorpses>
+    <MEXY_EssencePod_NoEligibleDownedPawns>没有可用的失去行动能力 pawn。</MEXY_EssencePod_NoEligibleDownedPawns>
+    <MEXY_EssencePod_ResurrectionLetterTitle>源质复活副作用</MEXY_EssencePod_ResurrectionLetterTitle>
+    <MEXY_EssencePod_ResurrectionLetterText>{0} 已通过源质培育复活。培育开始时身体损伤比例为 {1}；所有技能经验已按该比例扣除。复生恍惚将持续 {2}。</MEXY_EssencePod_ResurrectionLetterText>
+
+    <MEXY_EssencePod_GizmoHealButton>治愈</MEXY_EssencePod_GizmoHealButton>
+    <MEXY_EssencePod_GizmoResurrectButton>复活</MEXY_EssencePod_GizmoResurrectButton>
+    <MEXY_EssencePod_GizmoIdle>源质培育仓待命</MEXY_EssencePod_GizmoIdle>
+    <MEXY_EssencePod_GizmoActive>{0}：{1}</MEXY_EssencePod_GizmoActive>
+    <MEXY_EssencePod_GizmoPending>等待{0}：{1}</MEXY_EssencePod_GizmoPending>
+    <MEXY_EssencePod_GizmoRemaining>剩余：{0}</MEXY_EssencePod_GizmoRemaining>
+    <MEXY_EssencePod_GizmoMemoryLoss>记忆损失：{0}</MEXY_EssencePod_GizmoMemoryLoss>
+    <MEXY_EssencePod_GizmoMemoryLossPrevented>记忆损失：0%（上行芯片已植入）</MEXY_EssencePod_GizmoMemoryLossPrevented>
+    <MEXY_EssencePod_GizmoQueued>已排队搬入</MEXY_EssencePod_GizmoQueued>
+    <MEXY_EssencePod_GizmoReady>就绪 / 周期 {0}</MEXY_EssencePod_GizmoReady>
+    <MEXY_EssencePod_GizmoHealProgress>治愈 {0}</MEXY_EssencePod_GizmoHealProgress>
+    <MEXY_EssencePod_GizmoResurrectionProgress>复活 {0}</MEXY_EssencePod_GizmoResurrectionProgress>
+    <MEXY_EssencePod_GizmoHealQueued>治愈目标等待搬入</MEXY_EssencePod_GizmoHealQueued>
+    <MEXY_EssencePod_GizmoResurrectionQueued>复活目标等待搬入</MEXY_EssencePod_GizmoResurrectionQueued>
+    <MEXY_EssencePod_GizmoHealReady>治愈：{0} 源质 / {1}</MEXY_EssencePod_GizmoHealReady>
+    <MEXY_EssencePod_GizmoResurrectionReady>复活：{0} 源质 / {1}</MEXY_EssencePod_GizmoResurrectionReady>
+
+    </LanguageData>

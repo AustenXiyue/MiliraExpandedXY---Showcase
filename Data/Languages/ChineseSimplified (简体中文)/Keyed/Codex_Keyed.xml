@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- 图鉴窗口 -->
+  <MEXY_Codex_WindowTitle>图鉴</MEXY_Codex_WindowTitle>
+  <MEXY_Codex_OpenButton>图鉴</MEXY_Codex_OpenButton>
+  <MEXY_Codex_TabDefault>默认</MEXY_Codex_TabDefault>
+  <MEXY_Codex_TabRecords>记录</MEXY_Codex_TabRecords>
+  <MEXY_Codex_SelectEntryHint>从列表中选择图鉴条目查看详情。</MEXY_Codex_SelectEntryHint>
+  <MEXY_Codex_All>全部</MEXY_Codex_All>
+  <MEXY_Codex_FilterDefaultInfo>默认视图：展示当前分类条目。</MEXY_Codex_FilterDefaultInfo>
+  <MEXY_Codex_FilterRecordsInfo>本分类下解锁进度：{0}/{1}（{2}）</MEXY_Codex_FilterRecordsInfo>
+  <MEXY_Codex_FilterVisibleInfo>当前可见：{0}/{1}</MEXY_Codex_FilterVisibleInfo>
+  <MEXY_Codex_FilterUnlockedOff>显示全部</MEXY_Codex_FilterUnlockedOff>
+  <MEXY_Codex_FilterUnlockedOn>仅已点亮</MEXY_Codex_FilterUnlockedOn>
+  <MEXY_Codex_FilterFavoriteOff>显示收藏</MEXY_Codex_FilterFavoriteOff>
+  <MEXY_Codex_FilterFavoriteOn>仅收藏</MEXY_Codex_FilterFavoriteOn>
+  <MEXY_Codex_SortLabelAsc>名称↑</MEXY_Codex_SortLabelAsc>
+  <MEXY_Codex_SortLabelDesc>名称↓</MEXY_Codex_SortLabelDesc>
+  <MEXY_Codex_SortDiscovery>点亮数</MEXY_Codex_SortDiscovery>
+  <MEXY_Codex_SortFavorite>收藏</MEXY_Codex_SortFavorite>
+
+  <!-- 详情与描述 -->
+  <MEXY_Codex_DetailName>名称：{0}</MEXY_Codex_DetailName>
+  <MEXY_Codex_ItemDescription>物品描述</MEXY_Codex_ItemDescription>
+  <MEXY_Codex_TotalTimesLit>点亮总次数：{0}</MEXY_Codex_TotalTimesLit>
+  <MEXY_Codex_AdditionalIntroLabel>物品额外介绍</MEXY_Codex_AdditionalIntroLabel>
+  <MEXY_Codex_NoDescription>—</MEXY_Codex_NoDescription>
+  <MEXY_Codex_LocalDiscovery>本存档发现：{0} {1}</MEXY_Codex_LocalDiscovery>
+  <MEXY_Codex_LocalUnlockedStatus>本存档已经点亮。</MEXY_Codex_LocalUnlockedStatus>
+  <MEXY_Codex_LocalLockedStatus>本存档尚未点亮。</MEXY_Codex_LocalLockedStatus>
+  <MEXY_Codex_AnimalNameTags>{0} - {1}</MEXY_Codex_AnimalNameTags>
+  <MEXY_Codex_AnimalIntroLabel>介绍</MEXY_Codex_AnimalIntroLabel>
+  <MEXY_Codex_AnimalAdultMeatAmount>屠宰肉量(成年)：{0}</MEXY_Codex_AnimalAdultMeatAmount>
+  <MEXY_Codex_AnimalAdultLeatherAmount>屠宰皮革产出量(成年)：{0}</MEXY_Codex_AnimalAdultLeatherAmount>
+  <MEXY_Codex_AnimalDailyNutritionConsumed>日消耗营养值：{0}</MEXY_Codex_AnimalDailyNutritionConsumed>
+  <MEXY_Codex_AnimalGrowthTimeToAdult>成长到成年需要的时间：{0}</MEXY_Codex_AnimalGrowthTimeToAdult>
+  <MEXY_Codex_AnimalDays>{0}天</MEXY_Codex_AnimalDays>
+  <MEXY_Codex_AnimalAdultDailyMeatNutrition>每日长肉量(成年，营养)：{0}</MEXY_Codex_AnimalAdultDailyMeatNutrition>
+  <MEXY_Codex_AnimalAdultDailyNutritionLoss>每日营养损耗(成年)：{0}</MEXY_Codex_AnimalAdultDailyNutritionLoss>
+  <MEXY_Codex_AnimalProductsHeader>产物</MEXY_Codex_AnimalProductsHeader>
+  <MEXY_Codex_AnimalProductName>产物：{0}</MEXY_Codex_AnimalProductName>
+  <MEXY_Codex_AnimalProductAmount>产量：{0}</MEXY_Codex_AnimalProductAmount>
+  <MEXY_Codex_AnimalProductFrequency>产出频率：{0}</MEXY_Codex_AnimalProductFrequency>
+  <MEXY_Codex_AnimalProductAverageDaily>平均每日产出：{0}</MEXY_Codex_AnimalProductAverageDaily>
+  <MEXY_Codex_AnimalProductEveryDays>每 {0} 天</MEXY_Codex_AnimalProductEveryDays>
+  <MEXY_Codex_AnimalNoProducts>无可定期收获产物</MEXY_Codex_AnimalNoProducts>
+  <MEXY_Codex_AnimalNoTags>无标签</MEXY_Codex_AnimalNoTags>
+  <MEXY_Codex_AnimalNoMeatAmount>—</MEXY_Codex_AnimalNoMeatAmount>
+
+  <!-- 点亮记录 -->
+  <MEXY_Codex_RecordsHeader>点亮记录：</MEXY_Codex_RecordsHeader>
+  <MEXY_Codex_NoRecords>暂无记录。</MEXY_Codex_NoRecords>
+  <MEXY_Codex_DataLost>数据丢失</MEXY_Codex_DataLost>
+  <MEXY_Codex_RecordAtBiome>在{0}处记录</MEXY_Codex_RecordAtBiome>
+  <MEXY_Codex_RecordAtUnknown>在(—)处记录</MEXY_Codex_RecordAtUnknown>
+  <MEXY_Codex_RecordLine>星区{0}·恒星系{1}·{2}·{3}·{4}</MEXY_Codex_RecordLine>
+
+  <!-- 日期格式：季节 + 日 -->
+  <MEXY_Codex_DateFormat>{0} {1}日</MEXY_Codex_DateFormat>
+  <MEXY_Codex_DateUnknown>—</MEXY_Codex_DateUnknown>
+
+  <!-- 存档相关 -->
+  <MEXY_Codex_UnknownSave>未知存档</MEXY_Codex_UnknownSave>
+
+  <!-- 占位 -->
+  <MEXY_Codex_UnknownEntryLabel>?</MEXY_Codex_UnknownEntryLabel>
+</LanguageData>

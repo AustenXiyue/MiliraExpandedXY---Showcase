@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <HediffDef>
+        <defName>MEXY_ScytheMark</defName>
+        <label>Omen’s Mark</label>
+        <hediffClass>MiliraExpandedXY.Hediffs.SeverityLevelDisplay_HediffWithComps</hediffClass>
+        <everCurableByItem>false</everCurableByItem>
+        <maxSeverity>10</maxSeverity>
+        <initialSeverity>1</initialSeverity>
+        <isBad>true</isBad>
+        <defaultLabelColor>(1, 0.2, 0.2)</defaultLabelColor>
+        <description>The target’s psychic field has been torn open by the war scythe; subsequent psychic damage will be far more devastating.</description>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <disappearsAfterTicks>30000</disappearsAfterTicks>
+                <showRemainingTime>true</showRemainingTime>
+            </li>
+        </comps>
+    </HediffDef>
+    <HediffDef>
+        <defName>MEXY_DeathOmen</defName>
+        <label>Death Omen Approaching</label>
+        <hediffClass>MiliraExpandedXY.Hediffs.DeathOmen_Hediff</hediffClass>
+        <everCurableByItem>false</everCurableByItem>
+        <maxSeverity>100</maxSeverity>
+        <initialSeverity>0</initialSeverity>
+        <isBad>true</isBad>
+        <defaultLabelColor>(1, 0.2, 0.2)</defaultLabelColor>
+        <description>A fatal omen accumulating in the target's psychic field. When the omen fully arrives, death follows immediately.</description>
+    </HediffDef>
+    <HediffDef>
+        <defName>MEXY_BladeII_PreventMove</defName>
+        <label>Movement Immobilization</label>
+        <hediffClass>MiliraExpandedXY.Hediffs.SeverityLevelDisplay_HediffWithComps</hediffClass>
+        <everCurableByItem>false</everCurableByItem>
+        <maxSeverity>1</maxSeverity>
+        <initialSeverity>1</initialSeverity>
+        <isBad>true</isBad>
+        <defaultLabelColor>(1, 0.2, 0.2)</defaultLabelColor>
+        <description>After suffering an impact and involuntary spatial displacement, the creature temporarily loses the ability to move.</description>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <disappearsAfterTicks>360</disappearsAfterTicks>
+                <showRemainingTime>true</showRemainingTime>
+            </li>
+        </comps>    
+        <stages>
+            <li>
+                <statFactors>
+                    <MoveSpeed>0.01</MoveSpeed>
+                </statFactors>
+            </li>
+        </stages>
+    </HediffDef>
+    <HediffDef>
+        <defName>MEXY_ScytheChain_PreventMove</defName>
+        <label>Scythe Chain Immobilization</label>
+        <hediffClass>MiliraExpandedXY.Hediffs.SeverityLevelDisplay_HediffWithComps</hediffClass>
+        <everCurableByItem>false</everCurableByItem>
+        <maxSeverity>1</maxSeverity>
+        <initialSeverity>1</initialSeverity>
+        <isBad>true</isBad>
+        <defaultLabelColor>(1, 0.2, 0.2)</defaultLabelColor>
+        <description>The target is briefly locked in place by the scythe chain's psychic pierce field.</description>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <disappearsAfterTicks>120</disappearsAfterTicks>
+                <showRemainingTime>true</showRemainingTime>
+            </li>
+        </comps>
+        <stages>
+            <li>
+                <statFactors>
+                    <MoveSpeed>0</MoveSpeed>
+                </statFactors>
+            </li>
+        </stages>
+    </HediffDef>
+</Defs> 

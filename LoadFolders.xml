@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<loadFolders>
+    <v1.5>
+        <li>Content</li>
+        <li>Data</li>
+        <li>1.5</li>
+        <li IfModActive="CETeam.CombatExtended">1.5/CE</li>
+        <li IfModActive="CETeam.CombatExtended">Data/ModEnviornment/CE</li>
+        <li IfModActive="Ludeon.RimWorld.Biotech">1.5/Biotech</li>
+    </v1.5>
+    <v1.6>
+        <li>Content</li>
+        <li>Data</li>
+        <li>1.6</li>
+        <li IfModActive="CETeam.CombatExtended">1.6/CE</li>
+        <li IfModActive="CETeam.CombatExtended">Data/ModEnviornment/CE</li>
+        <li IfModActive="Ludeon.RimWorld.Biotech">1.6/Biotech</li>
+    </v1.6>
+</loadFolders>

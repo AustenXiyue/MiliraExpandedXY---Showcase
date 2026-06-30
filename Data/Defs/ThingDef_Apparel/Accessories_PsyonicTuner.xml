@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="MEXY_ApparelBase">
+        <defName>MEXY_Psyonic_Tuner_Prototype</defName>
+        <label>Psyonic Tuner Prototype</label>
+        <description>A psionic device that bonds deeply with its wearer’s mind. It houses a sub-conscious entity that supplies psi energy and mitigates mental overheating. As a universal control platform, it interfaces with a wide array of psionic equipment.  
+    The Tuner must remain worn for an extended period to achieve full mind-sync with its user (its capacity grows over time until reaching a maximum).</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Apparel/PsionicTunerProto</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1</drawSize>
+        </graphicData>
+        <recipeMaker>
+            <recipeUsers Inherit="false">
+                <li>Milira_UniversalBench</li>
+            </recipeUsers>
+            <researchPrerequisite>MEXY_ConsciousnessTheory</researchPrerequisite>
+            <effectWorking></effectWorking>
+            <soundWorking></soundWorking>
+            <skillRequirements Inherit="false">
+                <Crafting>5</Crafting>
+                <Intellectual>10</Intellectual>
+            </skillRequirements>
+        </recipeMaker>
+        <costList>
+            <ComponentSpacer>1</ComponentSpacer>
+            <Milira_SolarCrystal>3</Milira_SolarCrystal>
+            <Milira_SplendidSteel>300</Milira_SplendidSteel>
+        </costList>
+        <scatterableOnMapGen>false</scatterableOnMapGen>
+        <statBases>
+            <WorkToMake>10000</WorkToMake>
+            <MEXY_PsyonicTunerMaxCharge>250</MEXY_PsyonicTunerMaxCharge>
+            <MEXY_PsyonicTunerChargeRate>0.1</MEXY_PsyonicTunerChargeRate>
+        </statBases>
+        <equippedStatOffsets>
+            <PsychicSensitivity>0.25</PsychicSensitivity>
+        </equippedStatOffsets>
+        <apparel>
+            <layers>
+                <li>MEXY_Psyonic_Tuner</li>
+            </layers>
+        </apparel>
+        <comps>
+            <li Class="MiliraExpandedXY.Apparels.CompProperties_PsyonicTuner">
+                <ratioPsyfocus>1</ratioPsyfocus>
+                <ratioEntropy>15</ratioEntropy>
+                <ratioShield>0.2</ratioShield>
+                <fullTunedTicks>1</fullTunedTicks>
+            </li>
+            <li>
+                <compClass>MiliraExpandedXY.CompPawnPsionicGizmo</compClass>
+            </li>
+        </comps>
+        <tradeTags></tradeTags>
+        <allowedArchonexusCount>1</allowedArchonexusCount>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_ApparelBase">
+        <defName>MEXY_Psyonic_Tuner</defName>
+        <label>Psyonic Tuner</label>
+        <description>A psionic device that bonds deeply with its wearer’s mind. It houses a sub-conscious entity that supplies psi energy and mitigates mental overheating. As a universal control platform, it interfaces with a wide array of psionic equipment.  
+    The Tuner must remain worn for an extended period to achieve full mind-sync with its user (its capacity grows over time until reaching a maximum).</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Apparel/PsionicTuner</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1</drawSize>
+        </graphicData>
+        <recipeMaker>
+            <researchPrerequisite>MEXY_MindInterface</researchPrerequisite>
+        </recipeMaker>
+        <costList>
+            <MEXY_Psyonic_Tuner_Prototype>1</MEXY_Psyonic_Tuner_Prototype>
+            <MEXY_PsycholuxCrystal>2</MEXY_PsycholuxCrystal>
+        </costList>
+        <scatterableOnMapGen>false</scatterableOnMapGen>
+        <statBases>
+            <WorkToMake>20000</WorkToMake>
+            <MEXY_PsyonicTunerMaxCharge>1000</MEXY_PsyonicTunerMaxCharge>
+            <MEXY_PsyonicTunerChargeRate>0.25</MEXY_PsyonicTunerChargeRate>
+        </statBases>
+        <equippedStatOffsets>
+            <PsychicSensitivity>1</PsychicSensitivity>
+        </equippedStatOffsets>
+        <apparel>
+            <layers>
+                <li>MEXY_Psyonic_Tuner</li>
+            </layers>
+        </apparel>
+        <comps>
+            <li Class="MiliraExpandedXY.Apparels.CompProperties_PsyonicTuner">
+                <ratioPsyfocus>1</ratioPsyfocus>
+                <ratioEntropy>15</ratioEntropy>
+                <ratioShield>0.2</ratioShield>
+            </li>
+            <li Class="CompProperties_Biocodable">
+                <biocodeOnEquip>true</biocodeOnEquip>
+            </li>
+            <li>
+                <compClass>MiliraExpandedXY.CompPawnPsionicGizmo</compClass>
+            </li>
+        </comps>
+        <tradeTags></tradeTags>
+        <allowedArchonexusCount>1</allowedArchonexusCount>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_ApparelBase">
+        <defName>MEXY_CognitiveDelugeRegulator</defName>
+        <label>Cognitive Deluge Regulator</label>
+        <description>Amplifies the wearer’s psyche like tidal waves surging over a calm sea, enabling staggered bursts of high-energy output while continuously regulating and neutralizing resulting mental dissonance.  
+    This unit significantly boosts damage for Milira’s psionic combat skills and unlocks the “Solaris Explosion” ability—maximizing the wearer’s psionic surge to guide cataclysmic energies for controlled reality intervention.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Apparel/PsionicTunerB</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1</drawSize>
+        </graphicData>
+        <costList>
+            <ComponentSpacer>3</ComponentSpacer>
+            <MEXY_GravilatticeAlloy>80</MEXY_GravilatticeAlloy>
+            <MEXY_OverloadCrystal>10</MEXY_OverloadCrystal>
+        </costList>
+        <apparel>
+            <layers>
+                <li>MEXY_CognitiveRegulator</li>
+            </layers>
+        </apparel>
+        <statBases>
+            <WorkToMake>80000</WorkToMake>
+            <MEXY_CognitionOverdriveBonus>0.4</MEXY_CognitionOverdriveBonus>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisites>
+                <li>MEXY_MindInterface</li>
+                <li>MEXY_EnergyBodyStasis</li>
+            </researchPrerequisites>
+        </recipeMaker>
+        <tradeTags></tradeTags>
+        <allowedArchonexusCount>1</allowedArchonexusCount>
+        <comps>
+            <li Class="CompProperties_ApparelReloadable">
+                <maxCharges>1</maxCharges>
+                <destroyOnEmpty>true</destroyOnEmpty>
+                <hotKey>Misc4</hotKey>
+                <chargeNoun>charge</chargeNoun>
+                <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+            </li>
+            <li Class="MiliraExpandedXY.Apparels.CompProperties_ApparelAttachAbility">
+                <defaultAbilities>
+                    <li>MEXY_SolarisExplosion</li>
+                    <li>MEXY_SolarisExplosion_Test</li>
+                </defaultAbilities>
+            </li>
+        </comps>
+    </ThingDef>
+
+</Defs>
+

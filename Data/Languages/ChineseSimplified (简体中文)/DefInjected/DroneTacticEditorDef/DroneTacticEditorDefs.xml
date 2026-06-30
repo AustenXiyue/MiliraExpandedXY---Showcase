@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MEXY_DroneTacticEditor_ForceDecayShield.label>力场衰变护盾索敌</MEXY_DroneTacticEditor_ForceDecayShield.label>
+  <MEXY_DroneTacticEditor_ForceDecayShield.description>选择敌对原版护盾作为力场衰变扰动目标。</MEXY_DroneTacticEditor_ForceDecayShield.description>
+  <MEXY_DroneTacticEditor_AoeHediff.label>区域异常压制</MEXY_DroneTacticEditor_AoeHediff.label>
+  <MEXY_DroneTacticEditor_AoeHediff.description>为区域异常效果选择敌对目标。</MEXY_DroneTacticEditor_AoeHediff.description>
+  <MEXY_DroneTacticEditor_IdleWanderNearOwner.label>待命环绕</MEXY_DroneTacticEditor_IdleWanderNearOwner.label>
+  <MEXY_DroneTacticEditor_IdleWanderNearOwner.description>没有更高优先级策略时，让无人机在主人附近悬停待命。</MEXY_DroneTacticEditor_IdleWanderNearOwner.description>
+  <MEXY_DroneTacticEditor_AutoPierceRun.label>自动贯穿突击</MEXY_DroneTacticEditor_AutoPierceRun.label>
+  <MEXY_DroneTacticEditor_AutoPierceRun.description>规划并执行穿过敌对目标的高速贯穿突击。</MEXY_DroneTacticEditor_AutoPierceRun.description>
+  <MEXY_DroneTacticEditor_SustainedPierce.label>持续贯穿</MEXY_DroneTacticEditor_SustainedPierce.label>
+  <MEXY_DroneTacticEditor_SustainedPierce.description>通过反复贯穿与环绕重定位，持续压制敌对目标。</MEXY_DroneTacticEditor_SustainedPierce.description>
+  <MEXY_DroneTacticEditor_MaintainPersonalShield.label>维持个体护盾</MEXY_DroneTacticEditor_MaintainPersonalShield.label>
+  <MEXY_DroneTacticEditor_MaintainPersonalShield.description>选择友方目标并刷新其个体护盾效果。</MEXY_DroneTacticEditor_MaintainPersonalShield.description>
+  <MEXY_DroneTacticEditor_MaintainOwnerInvisibility.label>维持主人隐身</MEXY_DroneTacticEditor_MaintainOwnerInvisibility.label>
+  <MEXY_DroneTacticEditor_MaintainOwnerInvisibility.description>让无人机停留在主人附近，并持续刷新主人的心灵隐身效果。</MEXY_DroneTacticEditor_MaintainOwnerInvisibility.description>
+  <MEXY_DroneTacticEditor_AutoShieldNodeProjection.label>自动护盾节点投射</MEXY_DroneTacticEditor_AutoShieldNodeProjection.label>
+  <MEXY_DroneTacticEditor_AutoShieldNodeProjection.description>自动创建或加入附近护盾节点，为编队提供保护。</MEXY_DroneTacticEditor_AutoShieldNodeProjection.description>
+  <MEXY_DroneTacticEditor_ManualShieldNodeProjection.label>手动护盾节点投射</MEXY_DroneTacticEditor_ManualShieldNodeProjection.label>
+  <MEXY_DroneTacticEditor_ManualShieldNodeProjection.description>维持手动分配的护盾节点投射行为。</MEXY_DroneTacticEditor_ManualShieldNodeProjection.description>
+  <MEXY_DroneTacticEditor_ConstructionAssist.label>辅助建造</MEXY_DroneTacticEditor_ConstructionAssist.label>
+  <MEXY_DroneTacticEditor_ConstructionAssist.description>选择已经完成材料投递的建筑框架，并让无人机进入位置执行建造光束。</MEXY_DroneTacticEditor_ConstructionAssist.description>
+  <MEXY_DroneTacticEditor_AutoSeekBasic.label>自动索敌</MEXY_DroneTacticEditor_AutoSeekBasic.label>
+  <MEXY_DroneTacticEditor_AutoSeekBasic.description>寻找敌对目标，并让无人机保持可配置的射击距离。</MEXY_DroneTacticEditor_AutoSeekBasic.description>
+  <MEXY_DroneTacticEditor_OwnerFollowAttack.label>跟随主人攻击</MEXY_DroneTacticEditor_OwnerFollowAttack.label>
+  <MEXY_DroneTacticEditor_OwnerFollowAttack.description>跟随主人，并攻击与主人战斗状态相关的威胁。</MEXY_DroneTacticEditor_OwnerFollowAttack.description>
+  <MEXY_DroneTacticEditor_GarrisonInner.label>内圈驻防</MEXY_DroneTacticEditor_GarrisonInner.label>
+  <MEXY_DroneTacticEditor_GarrisonInner.description>防御主人内圈威胁，并优先响应近距离危险。</MEXY_DroneTacticEditor_GarrisonInner.description>
+  <MEXY_DroneTacticEditor_GarrisonOuter.label>外圈驻防</MEXY_DroneTacticEditor_GarrisonOuter.label>
+  <MEXY_DroneTacticEditor_GarrisonOuter.description>防御主人外圈威胁，同时保持战斗间距。</MEXY_DroneTacticEditor_GarrisonOuter.description>
+  <MEXY_DroneTacticEditor_TendWoundedAlly.label>治疗受伤友军</MEXY_DroneTacticEditor_TendWoundedAlly.label>
+  <MEXY_DroneTacticEditor_TendWoundedAlly.description>选择受伤友军目标，并分配医疗执行行为。</MEXY_DroneTacticEditor_TendWoundedAlly.description>
+</LanguageData>

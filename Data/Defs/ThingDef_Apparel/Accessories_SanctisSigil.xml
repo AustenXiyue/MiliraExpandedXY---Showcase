@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="MEXY_ApparelBaseNoQuality">
+        <defName>MEXY_SanctisSigil</defName>
+        <label>Sanctis Sigil</label>
+        <description>A mystical sigil that enhances the wearer's psychic abilities and provides a protective barrier against mental attacks.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Apparel/SanctisSigil</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1</drawSize>
+        </graphicData>
+        <costList>
+            <ComponentSpacer>5</ComponentSpacer>
+            <MEXY_GravilatticeAlloy>60</MEXY_GravilatticeAlloy>
+            <MEXY_OracleCrystal>1</MEXY_OracleCrystal>
+        </costList>
+        <statBases>
+            <WorkToMake>15000</WorkToMake>
+        </statBases>
+        <recipeMaker Inherit="false">
+            <recipeUsers Inherit="false" />
+        </recipeMaker>
+        <equippedStatOffsets>
+            <MentalBreakThreshold>-1</MentalBreakThreshold>
+            <MeditationFocusGain>0.5</MeditationFocusGain>
+            <PawnBeauty>6</PawnBeauty>
+        </equippedStatOffsets>
+        <apparel>
+            <layers>
+                <li>MEXY_Sigil</li>
+            </layers>
+        </apparel>
+        <comps>
+            <li Class="MiliraExpandedXY.SharedChargeGizmoComp_Props">
+                <maxCharges>60</maxCharges>
+                <initialCharges>20</initialCharges>
+                <ammoDef>MEXY_OracleCrystal</ammoDef>
+                <chargesPerAmmo>20</chargesPerAmmo>
+                <overchargeStrategy>Refuse</overchargeStrategy>
+                <baseReloadTicks>30</baseReloadTicks>
+                <soundReload>Standard_Reload</soundReload>
+                <hotKey>Misc4</hotKey>
+                <chargeNoun>charge</chargeNoun>
+                <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+                <maxReloadConfigurable>true</maxReloadConfigurable>
+                <showResourceBar>true</showResourceBar>
+                <verbGizmoDesc>High-efficiency crystal charging system with smart charge optimization.</verbGizmoDesc>
+                <verbGizmoOverrideColor>(1,1,1)</verbGizmoOverrideColor>
+                
+                <!-- Gizmos configuration -->
+                <gizmos>
+                    <li Class="MiliraExpandedXY.ResurrectGizmoEntry">
+                        <labelKey>MEXY_OracleAmulet_Resurrect</labelKey>
+                        <descKey>MEXY_OracleAmulet_Resurrect_Desc</descKey>
+                        <iconPath>MiliraExpandedXY/Item/OracleCrystal</iconPath>
+                        <chargeCost>20</chargeCost>
+                        <range>30</range>
+                        <order>999</order>
+                        <jobTicks>600</jobTicks>
+                    </li>
+                    <li Class="MiliraExpandedXY.TeleportPawnGizmoEntry">
+                        <labelKey>MEXY_TeleportPawn</labelKey>
+                        <descKey>MEXY_TeleportPawn_Desc</descKey>
+                        <iconPath>MiliraExpandedXY/Item/OracleCrystal</iconPath>
+                        <chargeCost>2</chargeCost>
+                        <range>80</range>
+                        <order>998</order>
+                        <jobTicks>20</jobTicks>
+                    </li>
+                    <li Class="MiliraExpandedXY.GuardshieldGizmoEntry">
+                        <labelKey>MEXY_PlaceGuardshield</labelKey>
+                        <descKey>MEXY_PlaceGuardshield_Desc</descKey>
+                        <iconPath>MiliraExpandedXY/Item/OracleCrystal</iconPath>
+                        <chargeCost>10</chargeCost>
+                        <range>60</range>
+                        <order>997</order>
+                        <jobTicks>120</jobTicks>
+                    </li>
+                    <li Class="MiliraExpandedXY.DamageAbsorberGizmoEntry">
+                        <labelKey>MEXY_GrantDamageAbsorber</labelKey>
+                        <descKey>MEXY_GrantDamageAbsorber_Desc</descKey>
+                        <iconPath>MiliraExpandedXY/Item/OracleCrystal</iconPath>
+                        <chargeCost>2</chargeCost>
+                        <range>30</range>
+                        <absorptionAmount>250</absorptionAmount>
+                        <order>996</order>
+                        <jobTicks>60</jobTicks>
+                    </li>
+                </gizmos>
+            </li>
+        </comps>
+    </ThingDef>
+
+</Defs> 
+

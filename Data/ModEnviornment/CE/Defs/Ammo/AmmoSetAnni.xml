@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!-- ==================== AmmoSet ========================== -->
+
+    <CombatExtended.AmmoSetDef>
+        <defName>AmmoSet_MEXYAnniStorm</defName>
+        <label>Solaris Matter Cell</label>
+        <ammoTypes>
+            <li Class="MiliraExpandedXYCE.Charged_AmmoLink">
+                <ammo>Ammo_SolarisMatterCell</ammo>
+                <projectile>MEXY_BulletCE_AnniStorm</projectile>
+                <chargedProjectile>MEXY_BulletCE_AnniStorm_Charged</chargedProjectile>
+                <alteredProjectile>MEXY_BulletCE_AnniStormConcen</alteredProjectile>
+                <alteredChargedProjectile>MEXY_BulletCE_AnniStormConcen_Charged</alteredChargedProjectile>
+            </li>
+            <li Class="MiliraExpandedXYCE.Charged_AmmoLink">
+                <ammo>Ammo_SolarisMatterCellEMP</ammo>
+                <projectile>MEXY_BulletCE_AnniStormEMP</projectile>
+                <chargedProjectile>MEXY_BulletCE_AnniStormEMP_Charged</chargedProjectile>
+                <alteredProjectile>MEXY_BulletCE_AnniStormEMPConcen</alteredProjectile>
+                <alteredChargedProjectile>MEXY_BulletCE_AnniStormEMPConcen_Charged</alteredChargedProjectile>
+            </li>
+            <li Class="MiliraExpandedXYCE.Charged_AmmoLink">
+                <ammo>Ammo_SolarisMatterCellOverload</ammo>
+                <projectile>MEXY_BulletCE_AnniStormOverload</projectile>
+                <chargedProjectile>MEXY_BulletCE_AnniStormOverload_Charged</chargedProjectile>
+                <alteredProjectile>MEXY_BulletCE_AnniStormOverloadConcen</alteredProjectile>
+                <alteredChargedProjectile>MEXY_BulletCE_AnniStormOverloadConcen_Charged</alteredChargedProjectile>
+            </li>
+        </ammoTypes>
+    </CombatExtended.AmmoSetDef>
+
+
+    <!-- ================== Projectiles ================== -->
+
+    <!-- ================== Normal Ammo ================== -->
+
+    <ThingDef ParentName="BaseBulletCE" Name="MEXY_BulletCE_AnniStorm">
+        <defName>MEXY_BulletCE_AnniStorm</defName>
+        <label>Solaris Beam</label>
+        <thingClass>MiliraExpandedXYCE.CustomBullet_BulletCE</thingClass>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageDef>MEXY_SolarErosion</damageDef>
+            <damageAmountBase>18</damageAmountBase>
+            <armorPenetrationSharp>15</armorPenetrationSharp>
+            <armorPenetrationBlunt>22.5</armorPenetrationBlunt>
+            <stoppingPower>3</stoppingPower>
+            <speed>70</speed>
+            <pelletCount>6</pelletCount>
+            <spreadMult>9</spreadMult>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/Bullet_AnniStorm</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>1, 1</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_BulletCE_AnniStorm">
+        <defName>MEXY_BulletCE_AnniStorm_Charged</defName>
+        <label>Solaris Beam Charged</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>24</damageAmountBase>
+            <armorPenetrationSharp>20</armorPenetrationSharp>
+            <armorPenetrationBlunt>30</armorPenetrationBlunt>
+            <stoppingPower>4.5</stoppingPower>
+            <speed>105</speed>
+            <pelletCount>6</pelletCount>
+            <spreadMult>6</spreadMult>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/Bullet_AnniStorm</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>1, 1</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_BulletCE_AnniStorm">
+        <defName>MEXY_BulletCE_AnniStormConcen</defName>
+        <label>Solaris Beam Concentrated</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>60</damageAmountBase>
+            <armorPenetrationSharp>26</armorPenetrationSharp>
+            <armorPenetrationBlunt>40</armorPenetrationBlunt>
+            <stoppingPower>8</stoppingPower>
+            <speed>100</speed>
+            <pelletCount>1</pelletCount>
+            <spreadMult>1</spreadMult>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/Bullet_AnniStorm</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>1, 2</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_BulletCE_AnniStorm">
+        <defName>MEXY_BulletCE_AnniStormConcen_Charged</defName>
+        <label>Solaris Beam Concentrated Charged</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>80</damageAmountBase>
+            <armorPenetrationSharp>40</armorPenetrationSharp>
+            <armorPenetrationBlunt>60</armorPenetrationBlunt>
+            <stoppingPower>12</stoppingPower>
+            <speed>150</speed>
+            <pelletCount>1</pelletCount>
+            <spreadMult>1</spreadMult>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/Bullet_AnniStorm</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>1, 2</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <!-- ================== EMP Ammo ================== -->
+
+    <ThingDef ParentName="BaseBulletCE" Name="MEXY_BulletCE_AnniStormEMP">
+        <defName>MEXY_BulletCE_AnniStormEMP</defName>
+        <label>Solaris EMP Beam</label>
+        <thingClass>MiliraExpandedXYCE.CustomBullet_BulletCE</thingClass>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageDef>MEXY_SolarErosion</damageDef>
+            <damageAmountBase>9</damageAmountBase>
+            <secondaryDamage Inherit="False">
+                <li>
+                    <def>EMP</def>
+                    <amount>9</amount>
+                </li>
+            </secondaryDamage>
+            <empShieldBreakChance>0.05</empShieldBreakChance>
+            <armorPenetrationSharp>15</armorPenetrationSharp>
+            <armorPenetrationBlunt>22.5</armorPenetrationBlunt>
+            <stoppingPower>3</stoppingPower>
+            <speed>70</speed>
+            <pelletCount>6</pelletCount>
+            <spreadMult>9</spreadMult>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/Bullet_AnniStormEMP</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>1, 1</drawSize>
+        </graphicData>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_BulletCE_AnniStormEMP">
+        <defName>MEXY_BulletCE_AnniStormEMP_Charged</defName>
+        <label>Solaris EMP Beam Charged</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>12</damageAmountBase>
+            <secondaryDamage Inherit="False">
+                <li>
+                    <def>EMP</def>
+                    <amount>12</amount>
+                </li>
+            </secondaryDamage>
+            <empShieldBreakChance>0.075</empShieldBreakChance>
+            <armorPenetrationSharp>20</armorPenetrationSharp>
+            <armorPenetrationBlunt>30</armorPenetrationBlunt>
+            <stoppingPower>4.5</stoppingPower>
+            <speed>105</speed>
+            <pelletCount>6</pelletCount>
+            <spreadMult>6</spreadMult>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/Bullet_AnniStormEMP</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>1, 1</drawSize>
+        </graphicData>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_BulletCE_AnniStormEMP">
+        <defName>MEXY_BulletCE_AnniStormEMPConcen</defName>
+        <label>Solaris EMP Beam Concentrated</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>30</damageAmountBase>
+            <secondaryDamage Inherit="False">
+                <li>
+                    <def>EMP</def>
+                    <amount>30</amount>
+                </li>
+            </secondaryDamage>
+            <empShieldBreakChance>0.15</empShieldBreakChance>
+            <armorPenetrationSharp>26</armorPenetrationSharp>
+            <armorPenetrationBlunt>40</armorPenetrationBlunt>
+            <stoppingPower>8</stoppingPower>
+            <speed>100</speed>
+            <pelletCount>1</pelletCount>
+            <spreadMult>1</spreadMult>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/Bullet_AnniStormEMP</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>1, 2</drawSize>
+        </graphicData>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_BulletCE_AnniStormEMP">
+        <defName>MEXY_BulletCE_AnniStormEMPConcen_Charged</defName>
+        <label>Solaris EMP Beam Concentrated Charged</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>40</damageAmountBase>
+            <secondaryDamage Inherit="False">
+                <li>
+                    <def>EMP</def>
+                    <amount>40</amount>
+                </li>
+            </secondaryDamage>
+            <empShieldBreakChance>0.2</empShieldBreakChance>
+            <armorPenetrationSharp>40</armorPenetrationSharp>
+            <armorPenetrationBlunt>60</armorPenetrationBlunt>
+            <stoppingPower>12</stoppingPower>
+            <speed>150</speed>
+            <pelletCount>1</pelletCount>
+            <spreadMult>1</spreadMult>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/Bullet_AnniStormEMP</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>1, 2</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <!-- ================== Overload Ammo ================== -->
+    <ThingDef ParentName="BaseBulletCE" Name="MEXY_BulletCE_AnniStormOverload">
+        <defName>MEXY_BulletCE_AnniStormOverload</defName>
+        <label>Solaris Overload Beam</label>
+        <thingClass>MiliraExpandedXYCE.CustomBullet_BulletCE</thingClass>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageDef>MEXY_SolarErosion</damageDef>
+            <damageAmountBase>27</damageAmountBase>
+            <armorPenetrationSharp>7.5</armorPenetrationSharp>
+            <armorPenetrationBlunt>11.25</armorPenetrationBlunt>
+            <stoppingPower>3</stoppingPower>
+            <speed>70</speed>
+            <pelletCount>6</pelletCount>
+            <spreadMult>9</spreadMult>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/Bullet_AnniStormOverload</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>1, 1</drawSize>
+        </graphicData>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_BulletCE_AnniStormOverload">
+        <defName>MEXY_BulletCE_AnniStormOverload_Charged</defName>
+        <label>Solaris Overload Beam Charged</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>36</damageAmountBase>
+            <armorPenetrationSharp>10</armorPenetrationSharp>
+            <armorPenetrationBlunt>15</armorPenetrationBlunt>
+            <stoppingPower>4.5</stoppingPower>
+            <speed>105</speed>
+            <pelletCount>6</pelletCount>
+            <spreadMult>6</spreadMult>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/Bullet_AnniStormOverload</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>1, 1</drawSize>
+        </graphicData>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_BulletCE_AnniStormOverload">
+        <defName>MEXY_BulletCE_AnniStormOverloadConcen</defName>
+        <label>Solaris Overload Beam Concentrated</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>90</damageAmountBase>
+            <armorPenetrationSharp>13</armorPenetrationSharp>
+            <armorPenetrationBlunt>20</armorPenetrationBlunt>
+            <stoppingPower>8</stoppingPower>
+            <speed>100</speed>
+            <pelletCount>1</pelletCount>
+            <spreadMult>1</spreadMult>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/Bullet_AnniStormOverload</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>1, 2</drawSize>
+        </graphicData>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_BulletCE_AnniStormOverload">
+        <defName>MEXY_BulletCE_AnniStormOverloadConcen_Charged</defName>
+        <label>Solaris Overload Beam Concentrated Charged</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>120</damageAmountBase>
+            <armorPenetrationSharp>20</armorPenetrationSharp>
+            <armorPenetrationBlunt>30</armorPenetrationBlunt>
+            <stoppingPower>12</stoppingPower>
+            <speed>150</speed>
+            <pelletCount>1</pelletCount>
+            <spreadMult>1</spreadMult>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/Bullet_AnniStormOverload</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>1, 2</drawSize>
+        </graphicData>
+    </ThingDef>
+
+</Defs>

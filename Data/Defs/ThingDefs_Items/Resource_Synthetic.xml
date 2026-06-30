@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef Name="MEXY_ResourceBase" ParentName="ResourceBase" Abstract="True">
+        <possessionCount>20</possessionCount>
+        <resourceReadoutPriority>Middle</resourceReadoutPriority>
+        <soundInteract>Standard_Drop</soundInteract>
+        <soundDrop>Standard_Drop</soundDrop>
+        <stackLimit>20</stackLimit>
+        <useHitPoints>false</useHitPoints>
+        <scatterableOnMapGen>false</scatterableOnMapGen>
+        <statBases>
+            <MaxHitPoints>1000</MaxHitPoints>
+            <Mass>0.1</Mass>
+            <Flammability>0.0</Flammability>
+            <Beauty>10</Beauty>
+            <DeteriorationRate>0.0</DeteriorationRate>
+        </statBases>
+        <thingCategories>
+            <li>Manufactured</li>
+        </thingCategories>
+        <tradeability>Sellable</tradeability>
+        <techLevel>Archotech</techLevel>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_ResourceBase">
+        <defName>MEXY_PsycholuxCrystal</defName>
+        <label>Psycholux Crystal</label>
+        <description>A specialized crystal produced by exposing a Solar Crystal to extreme high-energy conditions and irradiating it with high-energy rays at specific frequencies. It contains hundreds of layers of resonantly etched patterns, granting extreme stability and an affinity for sentient consciousness.
+
+When used, it can bestow or enhance the user's psychic abilities.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Item/PsycholuxCrystal</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <comps>
+            <li Class="CompProperties_Usable">
+                <compClass>CompUsableImplant</compClass>
+                <useJob>UseItem</useJob>
+                <useLabel>Use to form psylink</useLabel>
+                <showUseGizmo>true</showUseGizmo>
+            </li>
+            <li Class="CompProperties_UseEffectInstallImplant">
+                <hediffDef>PsychicAmplifier</hediffDef>
+                <bodyPart>Brain</bodyPart>
+                <canUpgrade>true</canUpgrade>
+            </li>
+            <li Class="CompProperties_UseEffectPlaySound">
+                <soundOnUsed>PsyAmpInstalled</soundOnUsed>
+            </li>
+            <li Class="CompProperties_UseEffectDestroySelf" />
+
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_ResourceBase">
+        <defName>MEXY_OverloadCrystal</defName>
+        <label>Overload Crystal</label>
+        <description>Manufactured in a process similar to the Psycholux Crystal, but the intricate etched patterns within are greatly simplified. Instead, abundant energy flows through specialized energy circuits. Psionic resonance devices can, after proper tuning, channel energy surges into their storage modules.
+
+Upon use, it instantly provides a large charge to a Psionic Tuner but burdens the user's consciousness; excessive use may result in unconsciousness.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Item/OverloadCrystel</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <comps>
+            <li Class="CompProperties_Usable">
+                <useJob>UseItem</useJob>
+                <useLabel>Use to charge Psionic Tuner</useLabel>
+                <showUseGizmo>true</showUseGizmo>
+            </li>
+            <li Class="MiliraExpandedXY.CompProperties_PsyonicCrystal">
+                <hediffDef>MEXY_NeuroOverload</hediffDef>
+                <bodyPart>Brain</bodyPart>
+                <severityPerUse>2</severityPerUse>
+                <tunerCharge>300</tunerCharge>
+            </li>
+            <li Class="CompProperties_UseEffectPlaySound">
+                <soundOnUsed>PsyAmpInstalled</soundOnUsed>
+            </li>
+            <li Class="CompProperties_UseEffectDestroySelf" />
+
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_ResourceBase">
+        <defName>MEXY_OracleCrystal</defName>
+        <label>Oracle Crystal</label>
+        <description>A breakthrough product of Milira's psionic research, possessing the power to reshape minds and resurrect the dead, like an oracle. Its manufacturing process remains classified at the highest level, and only the most skilled Solar Artisans can complete its creation in the Solar Furnace.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Item/OracleCrystal</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <comps>
+            <li Class="CompProperties_Usable">
+                <useJob>UseItem</useJob>
+                <useLabel>Use {0_label}</useLabel>
+                <useDuration>0</useDuration>
+                <warmupMote>Mote_ResurrectAbility</warmupMote>
+                <showUseGizmo>true</showUseGizmo>
+            </li>
+            <li Class="CompProperties_Targetable">
+                <compClass>CompTargetable_SingleCorpse</compClass>
+                <fleshCorpsesOnly>true</fleshCorpsesOnly>
+                <nonDessicatedCorpsesOnly>false</nonDessicatedCorpsesOnly>
+            </li>
+            <li>
+                <compClass>MiliraExpandedXY.OracleResurrect_CompTargetEffect</compClass>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_ResourceBase">
+        <defName>MEXY_MiracleCrystal</defName>
+        <label>Miracle Crystal</label>
+        <description>A milestone product of Milira's psionic research. The life energy it contains can heal almost any injury or disease and fulfill the needs of all life forms. Its manufacturing process is similar to the Overload Crystal, but the infused energy is replaced with restorative life energy.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Item/MiracleCrystal</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <comps></comps>
+    </ThingDef>
+
+
+    <ThingDef ParentName="MEXY_ResourceBase">
+        <defName>MEXY_GravilatticeAlloy</defName>
+        <label>Gravilattice Alloy</label>
+        <description>The cornerstone of Milira's spatial technology. Its density is sufficient to induce spatial phenomena, and it incorporates control-logic matrices that allow the creation of directional spatial warping at specific coordinates, similar to distortions caused by extreme mass.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Item/GravilatticeAlloy</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+            <drawSize>1</drawSize>
+        </graphicData>
+        <statBases>
+            <Mass>0.4</Mass>
+            <StuffPower_Armor_Sharp>2.5</StuffPower_Armor_Sharp>
+            <StuffPower_Armor_Blunt>2</StuffPower_Armor_Blunt>
+            <StuffPower_Armor_Heat>5</StuffPower_Armor_Heat>
+            <StuffPower_Insulation_Cold>50</StuffPower_Insulation_Cold>
+            <StuffPower_Insulation_Heat>50</StuffPower_Insulation_Heat>
+            <SharpDamageMultiplier>2.5</SharpDamageMultiplier>
+            <BluntDamageMultiplier>3</BluntDamageMultiplier>
+        </statBases>
+        <burnableByRecipe>false</burnableByRecipe>
+        <smeltable>true</smeltable>
+        <stuffProps>
+            <categories>
+                <li>Metallic</li>
+            </categories>
+            <appearance>Metal</appearance>
+            <commonality>0</commonality>
+            <constructEffect>ConstructMetal</constructEffect>
+            <color>(84,237,255)</color>
+            <soundMeleeHitSharp>MeleeHit_Metal_Sharp</soundMeleeHitSharp>
+            <soundMeleeHitBlunt>MeleeHit_Metal_Blunt</soundMeleeHitBlunt>
+            <statFactors>
+                <MaxHitPoints>10</MaxHitPoints>
+                <Beauty>5</Beauty>
+                <Flammability>0</Flammability>
+                <WorkToMake>6</WorkToMake>
+                <WorkToBuild>6</WorkToBuild>
+                <MeleeWeapon_CooldownMultiplier>0.5</MeleeWeapon_CooldownMultiplier>
+                <Ancot_PhysicalShieldResetTime>0.4</Ancot_PhysicalShieldResetTime>
+                <Ancot_PhysicalShieldStaminaCost_Melee>0.5</Ancot_PhysicalShieldStaminaCost_Melee>
+                <Ancot_PhysicalShieldStaminaCost_Ranged>0.5</Ancot_PhysicalShieldStaminaCost_Ranged>
+                <Ancot_PhysicalShieldStaminaRecoverRate>1.2</Ancot_PhysicalShieldStaminaRecoverRate>
+                <Ancot_PhysicalShieldStaminaRecoverRate_Holding>1.2</Ancot_PhysicalShieldStaminaRecoverRate_Holding>
+            </statFactors>
+            <statOffsets>
+                <PsychicEntropyRecoveryRateOffset>0.2</PsychicEntropyRecoveryRateOffset>
+            </statOffsets>
+        </stuffProps>
+        <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+        <allowedArchonexusCount>80</allowedArchonexusCount>
+    </ThingDef>
+
+
+
+    <ThingDef ParentName="MEXY_ResourceBase">
+        <defName>MEXY_GravilatticeSilk</defName>
+        <label>Gravilattice Silk</label>
+        <description>A high-density fabric formed by composite compression of Gravilattice Alloy and Feather Thread. While its structural integrity is weakened and cannot produce the complete spatial warping effects of pure Gravilattice Alloy, in exchange, its distributed gravitational field effects provide exceptional toughness and protective strength comparable to high-strength alloys.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Item/GravilatticeSilk</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+            <drawSize>1</drawSize>
+        </graphicData>
+        <statBases>
+            <Mass>0.4</Mass>
+            <StuffPower_Armor_Sharp>3</StuffPower_Armor_Sharp>
+            <StuffPower_Armor_Blunt>2</StuffPower_Armor_Blunt>
+            <StuffPower_Armor_Heat>6</StuffPower_Armor_Heat>
+            <StuffPower_Insulation_Cold>60</StuffPower_Insulation_Cold>
+            <StuffPower_Insulation_Heat>70</StuffPower_Insulation_Heat>
+        </statBases>
+        <burnableByRecipe>true</burnableByRecipe>
+        <healthAffectsPrice>false</healthAffectsPrice>
+        <rotatable>true</rotatable>
+        <stuffProps>
+            <categories>
+                <li>Fabric</li>
+            </categories>
+            <commonality>0</commonality>
+            <constructEffect>ConstructMetal</constructEffect>
+            <color>(84,237,255)</color>
+            <statFactors>
+                <MaxHitPoints>3</MaxHitPoints>
+                <Beauty>15</Beauty>
+                <Flammability>0</Flammability>
+            </statFactors>
+            <statOffsets>
+                <PsychicEntropyRecoveryRateOffset>0.2</PsychicEntropyRecoveryRateOffset>
+            </statOffsets>
+        </stuffProps>
+        <allowedArchonexusCount>80</allowedArchonexusCount>
+    </ThingDef>
+
+</Defs>

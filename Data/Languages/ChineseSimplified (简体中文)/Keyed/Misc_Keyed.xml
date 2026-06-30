@@ -1,0 +1,575 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+    <LetterLabelPawnHypnotizedPreventedByShield>{PAWN_nameDef}免疫了催眠</LetterLabelPawnHypnotizedPreventedByShield>
+
+    <LetterPawnHypnotizedPreventByShield>幽魂试图催眠{PAWN_nameDef}，但被智能护盾的精神共振系统阻止了。</LetterPawnHypnotizedPreventByShield>
+    <MEXY_Charged>充能-</MEXY_Charged>
+    <TunerChargeLetter>调谐</TunerChargeLetter>
+    <SharedChargeCost>充能消耗</SharedChargeCost>
+    <MEXY_TuningLevel>共振同步率</MEXY_TuningLevel>
+    <MEXY_MindTunerLevel>调谐器-共振同步率</MEXY_MindTunerLevel>
+    <MEXY_ShieldBoost_Normal>基础过载</MEXY_ShieldBoost_Normal>
+    <MEXY_ShieldBoost_Overcharge>精神共振</MEXY_ShieldBoost_Overcharge>
+
+
+
+
+    <MEXY_MultiShootMode>可变射击模式</MEXY_MultiShootMode>
+    <MEXY_Projectile>子弹</MEXY_Projectile>
+    <MEXY_ProjectileCharged>充能子弹</MEXY_ProjectileCharged>
+    <MEXY_BurstCount>连射次数: {0}</MEXY_BurstCount>
+    <MEXY_TickPerBurst>连射间隔: {0}</MEXY_TickPerBurst>
+    <MEXY_Warmup>瞄准时间: {0}</MEXY_Warmup>
+    <MEXY_Range>射程: {0}</MEXY_Range>
+    <MEXY_PsyfocusCostPerShot>每次射击消耗精神力: {0}</MEXY_PsyfocusCostPerShot>
+    <MEXY_ChargeCostPerShot>每次射击消耗武器充能: {0}</MEXY_ChargeCostPerShot>
+    <MEXY_DamageAmount>伤害: {0}</MEXY_DamageAmount>
+    <MEXY_Penetration>护甲穿透: {0}</MEXY_Penetration>
+    <MEXY_ProjectileSpeed>速度: {0}</MEXY_ProjectileSpeed>
+    <MEXY_ProjectInstantHit>瞬间命中</MEXY_ProjectInstantHit>
+    <MEXY_Second>秒</MEXY_Second>
+    <MEXY_AmmoCostPerShot>每次射击消耗子弹: {0}</MEXY_AmmoCostPerShot>
+    <MEXY_UseAlteredProjectile>特殊子弹</MEXY_UseAlteredProjectile>
+    <MEXY_Recoil>后坐力: {0}</MEXY_Recoil>
+    <MEXY_Solringen_Mode>切换战斗模式</MEXY_Solringen_Mode>
+    <MEXY_Solringen_ModeDesc>在战斗模式与非战斗模式之间切换。</MEXY_Solringen_ModeDesc>
+
+    <MEXY_CannotUseHediffSeverityTooHigh>心智过载达到极限，无法继续吸收</MEXY_CannotUseHediffSeverityTooHigh>
+    <MEXY_CannotUsePsyonicTunerNotFound>未找到调谐器</MEXY_CannotUsePsyonicTunerNotFound>
+    <MEXY_WillExceedHediffMaxSeverity>超过最大限制</MEXY_WillExceedHediffMaxSeverity>
+    <CommandTunerNotEnoughCharge>调谐器充能不足，无法支撑此次释放</CommandTunerNotEnoughCharge>
+    <ScytheLux_CompLabel_TunerCharge>调谐器充能</ScytheLux_CompLabel_TunerCharge>
+    <ScytheLux_CompLabel_Psyfocus>当前精神力</ScytheLux_CompLabel_Psyfocus>
+    <ScytheLux_CompLabel_FocusCostPerTarget>单目标消耗量</ScytheLux_CompLabel_FocusCostPerTarget>
+    <ScytheLux_CompLabel_MaxTarget>最大目标数量</ScytheLux_CompLabel_MaxTarget>
+    <ScytheLux_CompLabel_TargetCount>当前目标数量</ScytheLux_CompLabel_TargetCount>
+
+    <MEXY_DeathOmen_Arrived>死兆已至</MEXY_DeathOmen_Arrived>
+
+    <MEXY_ResetDefaults>重置</MEXY_ResetDefaults>
+
+    <MEXY_SkillSettings>技能</MEXY_SkillSettings>
+    <MEXY_Katana>战刀</MEXY_Katana>
+    <MEXY_GreatSword>大剑</MEXY_GreatSword>
+    <MEXY_Hammer>战锤</MEXY_Hammer>
+    <MEXY_Lance>骑枪</MEXY_Lance>
+    <MEXY_Scythe>战镰</MEXY_Scythe>
+    <MEXY_Spear>战矛</MEXY_Spear>
+    <MEXY_LuxPlume>辉光阵列</MEXY_LuxPlume>
+
+    <MEXY_PsyFocusConsumption>精神力-消耗: {0}</MEXY_PsyFocusConsumption>
+    <MEXY_EntropyGain>心灵熵-增长: {0}</MEXY_EntropyGain>
+    <MEXY_ProjectileCount>投射物-数量：</MEXY_ProjectileCount>
+
+    <MEXY_ProjDirDamage>投射物-伤害: {0}</MEXY_ProjDirDamage>
+    <MEXY_ProjDirPenetration>投射物-穿透: {0}</MEXY_ProjDirPenetration>
+    <MEXY_ProjDirStunRatio>投射物-伤害转换眩晕值比例: {0}</MEXY_ProjDirStunRatio>
+    <MEXY_ProjDirBuildingScale>投射物-额外对建筑伤害倍率: {0}</MEXY_ProjDirBuildingScale>
+    <MEXY_ProjDirRange>投射物-伤害判定范围: {0}</MEXY_ProjDirRange>
+    <MEXY_ProjDirCEPenetration>投射物-伤害穿透(CE): {0}</MEXY_ProjDirCEPenetration>
+
+
+    <MEXY_ProjExpDamage>投射物-爆炸伤害: {0}</MEXY_ProjExpDamage>
+    <MEXY_ProjExpPenetration>投射物-爆炸穿透: {0}</MEXY_ProjExpPenetration>
+    <MEXY_ProjExpStunRatio>投射物-爆炸伤害转换眩晕值比例: {0}</MEXY_ProjExpStunRatio>
+    <MEXY_ProjExpBuildingScale>投射物-爆炸额外对建筑伤害倍率: {0}</MEXY_ProjExpBuildingScale>
+    <MEXY_ProjExpRange>投射物-爆炸范围: {0}</MEXY_ProjExpRange>
+    <MEXY_ProjExpCEPenetration>投射物-爆炸伤害穿透(CE): {0}</MEXY_ProjExpCEPenetration>
+
+    <MEXY_FlyDirDamage>伤害: {0}</MEXY_FlyDirDamage>
+    <MEXY_FlyDirPenetration>穿透: {0}</MEXY_FlyDirPenetration>
+    <MEXY_FlyDirStunRatio>伤害转换眩晕值比例: {0}</MEXY_FlyDirStunRatio>
+    <MEXY_FlyDirBuildingScale>额外对建筑伤害倍率: {0}</MEXY_FlyDirBuildingScale>
+    <MEXY_FlyDirRange>伤害判定范围: {0}</MEXY_FlyDirRange>
+    <MEXY_FlyDirCEPenetration>伤害穿透(CE): {0}</MEXY_FlyDirCEPenetration>
+
+    <MEXY_FlyExpDamage>爆炸伤害: {0}</MEXY_FlyExpDamage>
+    <MEXY_FlyExpPenetration>爆炸穿透: {0}</MEXY_FlyExpPenetration>
+    <MEXY_FlyExpStunRatio>爆炸伤害转换眩晕值比例: {0}</MEXY_FlyExpStunRatio>
+    <MEXY_FlyExpBuildingScale>爆炸额外对建筑伤害倍率: {0}</MEXY_FlyExpBuildingScale>
+    <MEXY_FlyExpRange>爆炸范围: {0}</MEXY_FlyExpRange>
+    <MEXY_FlyExpCEPenetration>爆炸伤害穿透(CE): {0}</MEXY_FlyExpCEPenetration>
+
+
+
+    <MEXY_GreatSword_LuxPlume>诗嘉尔的破阵</MEXY_GreatSword_LuxPlume>
+    <MEXY_GreatSword_LuxPlumeAdvanced>诗嘉尔的熔灭射线</MEXY_GreatSword_LuxPlumeAdvanced>
+    <MEXY_Hammer_LuxPlume>斯露德的裂地</MEXY_Hammer_LuxPlume>
+    <MEXY_Hammer_LuxPlumeAdvanced>斯露德的坠星轰击</MEXY_Hammer_LuxPlumeAdvanced>
+    <MEXY_LanceCharge_LuxPlume>洁萝尔的军势</MEXY_LanceCharge_LuxPlume>
+    <MEXY_LanceVolly_LuxPlume>洁萝尔的环阵连袭</MEXY_LanceVolly_LuxPlume>
+    <MEXY_ScytheSlash_LuxPlume>古娜的魂击</MEXY_ScytheSlash_LuxPlume>
+    <MEXY_ScytheChain_LuxPlume>古娜的死兆链斩</MEXY_ScytheChain_LuxPlume>
+    <MEXY_RiftEdgeScreenSlash_LuxPlume>裂隙锋刃-空痕断斩</MEXY_RiftEdgeScreenSlash_LuxPlume>
+    <MEXY_Spear_LuxPlume>萝塔的光矛</MEXY_Spear_LuxPlume>
+    <MEXY_Spear_LuxPlume_Advanced>萝塔的星落陨击</MEXY_Spear_LuxPlume_Advanced>
+    <MEXY_BladeSlash_LuxPlume>马莲娜的斩击</MEXY_BladeSlash_LuxPlume>
+    <MEXY_BladeLuxAdv_LuxPlume>马莲娜的日蚀剑舞</MEXY_BladeLuxAdv_LuxPlume>
+    <MEXY_BladeLuxAdv_LuxPlume1>日蚀剑舞-阶段1</MEXY_BladeLuxAdv_LuxPlume1>
+    <MEXY_BladeLuxAdv_LuxPlume2>日蚀剑舞-阶段2</MEXY_BladeLuxAdv_LuxPlume2>
+    <MEXY_BladeLuxAdv_LuxPlume3>日蚀剑舞-阶段3</MEXY_BladeLuxAdv_LuxPlume3>
+
+    <MEXY_BurstMove_LuxPlume_Advanced>相位冲刺</MEXY_BurstMove_LuxPlume_Advanced>
+    <MEXY_BurstEnergy_LuxPlume_Advanced>过载导能</MEXY_BurstEnergy_LuxPlume_Advanced>
+    <MEXY_RoundSlash_LuxPlume_Advanced>天翼旋斩</MEXY_RoundSlash_LuxPlume_Advanced>
+    <MEXY_Base_Luxplume_Skyfaller>天羽轰炸</MEXY_Base_Luxplume_Skyfaller>
+
+    <!-- 武器设置 -->
+    <MEXY_WeaponSettings>武器设置</MEXY_WeaponSettings>
+    <MEXY_Aetherim_Judicator>上界裁决</MEXY_Aetherim_Judicator>
+    <MEXY_Annihilation_Storm>湮灭风暴</MEXY_Annihilation_Storm>
+    
+    <!-- 武器模式标签 -->
+    <MEXY_NormalMode_Label>标准模式</MEXY_NormalMode_Label>
+    <MEXY_ExplosionBullet_Label>爆炸模式</MEXY_ExplosionBullet_Label>
+    <MEXY_RailStrike_Label>轨道打击</MEXY_RailStrike_Label>
+    <MEXY_ConcentratePower_Label>集中能量</MEXY_ConcentratePower_Label>
+    <MEXY_StromShot_Label>风暴射击</MEXY_StromShot_Label>
+    
+    <!-- 武器设置标签 -->
+    <MEXY_WeaponMode>武器模式: {0}</MEXY_WeaponMode>
+    <MEXY_RequireLineOfSight>需要视线</MEXY_RequireLineOfSight>
+    <MEXY_CanGoWild>可能发狂射击</MEXY_CanGoWild>
+    <MEXY_StoppingPower>阻滞力: {0}</MEXY_StoppingPower>
+    
+    <!-- 投射物设置标签 -->
+    <MEXY_ProjectileSettings>投射物: {0}</MEXY_ProjectileSettings>
+    
+    <!-- 武器页面标签 -->
+    <MEXY_BasicData>基础数据</MEXY_BasicData>
+    <MEXY_ShootingModes>射击模式</MEXY_ShootingModes>
+    <MEXY_ProjectileData>弹药数据</MEXY_ProjectileData>
+    <MEXY_WeaponBasicDataPlaceholder>基础武器数据设置（待实现）</MEXY_WeaponBasicDataPlaceholder>
+
+    <!-- Drone Behavior Editor -->
+    <MEXY_DroneEditor_Title>无人机行为编程</MEXY_DroneEditor_Title>
+    <MEXY_DroneEditor_Drone>无人机</MEXY_DroneEditor_Drone>
+    <MEXY_DroneEditor_DroneSlots>无人机 {0}/{1}</MEXY_DroneEditor_DroneSlots>
+    <MEXY_DroneEditor_StatusEnergy>能量库</MEXY_DroneEditor_StatusEnergy>
+    <MEXY_DroneEditor_StatusDroneSlots>无人机槽位</MEXY_DroneEditor_StatusDroneSlots>
+    <MEXY_DroneEditor_DroneInfo>无人机信息</MEXY_DroneEditor_DroneInfo>
+    <MEXY_DroneEditor_NoDroneOnPlatform>该平台上没有无人机。</MEXY_DroneEditor_NoDroneOnPlatform>
+    <MEXY_DroneEditor_NoDroneSelected>未选择无人机。</MEXY_DroneEditor_NoDroneSelected>
+    <MEXY_DroneEditor_Selected>已选择：{0}</MEXY_DroneEditor_Selected>
+    <MEXY_DroneEditor_PowerEfficiency>战斗 x{0} | 强化耗能 x{1} | 耗能 x{2}</MEXY_DroneEditor_PowerEfficiency>
+    <MEXY_DroneEditor_AutoReleaseWhenDrafted>征召时自动释放</MEXY_DroneEditor_AutoReleaseWhenDrafted>
+    <MEXY_DroneEditor_AutoReturnWhileDrafted>征召时自动返航</MEXY_DroneEditor_AutoReturnWhileDrafted>
+    <MEXY_DroneEditor_DraftedIdleReturnDelay>征召闲置返航延迟</MEXY_DroneEditor_DraftedIdleReturnDelay>
+    <MEXY_DroneEditor_AutoReturnWhileUndrafted>非征召时自动返航</MEXY_DroneEditor_AutoReturnWhileUndrafted>
+    <MEXY_DroneEditor_UndraftedIdleReturnDelay>非征召闲置返航延迟</MEXY_DroneEditor_UndraftedIdleReturnDelay>
+    <MEXY_DroneEditor_CurrentSeconds>当前：{0}秒</MEXY_DroneEditor_CurrentSeconds>
+    <MEXY_DroneCarrier_DefaultLabel>无人机载机</MEXY_DroneCarrier_DefaultLabel>
+    <MEXY_DroneCarrier_MissingDrone>&lt;无人机缺失&gt;</MEXY_DroneCarrier_MissingDrone>
+    <MEXY_DroneCarrier_StatusStored>已收纳</MEXY_DroneCarrier_StatusStored>
+    <MEXY_DroneCarrier_StatusDeployed>已释放</MEXY_DroneCarrier_StatusDeployed>
+    <MEXY_DroneCarrier_MenuDroneLabel>{0}（{1}）</MEXY_DroneCarrier_MenuDroneLabel>
+    <MEXY_DroneCarrier_MenuAllStored>所有已收纳无人机（{0}）</MEXY_DroneCarrier_MenuAllStored>
+    <MEXY_DroneCarrier_MenuAllDeployed>所有已释放无人机（{0}）</MEXY_DroneCarrier_MenuAllDeployed>
+    <MEXY_DroneCarrier_NoStoredDrones>没有已收纳无人机</MEXY_DroneCarrier_NoStoredDrones>
+    <MEXY_DroneCarrier_NoDeployedDrones>没有已释放无人机</MEXY_DroneCarrier_NoDeployedDrones>
+    <MEXY_DroneCarrier_NoDrones>没有无人机</MEXY_DroneCarrier_NoDrones>
+    <MEXY_DroneCarrier_NoCarrier>没有无人机载机</MEXY_DroneCarrier_NoCarrier>
+    <MEXY_DroneCarrier_MenuCarrierLabel>{0}（{1}/{2}，{3}/{4}）</MEXY_DroneCarrier_MenuCarrierLabel>
+    <MEXY_DroneCarrier_AutoTargetMenuLabel>{0} / {1}</MEXY_DroneCarrier_AutoTargetMenuLabel>
+    <MEXY_DroneCarrier_AutoTargetModeAuto>自动</MEXY_DroneCarrier_AutoTargetModeAuto>
+    <MEXY_DroneCarrier_AutoTargetModeManual>手动</MEXY_DroneCarrier_AutoTargetModeManual>
+    <MEXY_DroneCarrier_AutoTargetAllAuto>全部自动</MEXY_DroneCarrier_AutoTargetAllAuto>
+    <MEXY_DroneCarrier_AutoTargetAllManual>全部手动</MEXY_DroneCarrier_AutoTargetAllManual>
+    <MEXY_DroneCarrier_On>开启</MEXY_DroneCarrier_On>
+    <MEXY_DroneCarrier_Off>关闭</MEXY_DroneCarrier_Off>
+    <MEXY_DroneCarrier_InvalidTarget>目标无效。</MEXY_DroneCarrier_InvalidTarget>
+    <MEXY_DroneCarrier_UnableToStartModuleCommand>无法启动无人机模块命令。</MEXY_DroneCarrier_UnableToStartModuleCommand>
+    <MEXY_DroneCarrier_MessageReleased>[MEXY Drone] 已释放 {0} 架无人机。</MEXY_DroneCarrier_MessageReleased>
+    <MEXY_DroneCarrier_MessageStoredDroneNotAllowed>[MEXY Drone] 已收纳无人机不被该载机允许。</MEXY_DroneCarrier_MessageStoredDroneNotAllowed>
+    <MEXY_DroneCarrier_MessageNoStoredToRelease>[MEXY Drone] 没有可释放的已收纳无人机。</MEXY_DroneCarrier_MessageNoStoredToRelease>
+    <MEXY_DroneCarrier_MessageRecalling>[MEXY Drone] 正在召回 {0} 架无人机。</MEXY_DroneCarrier_MessageRecalling>
+    <MEXY_DroneCarrier_MessageNoDeployedToRecall>[MEXY Drone] 没有可召回的已释放无人机。</MEXY_DroneCarrier_MessageNoDeployedToRecall>
+    <MEXY_DroneCarrier_CannotReachEditor>[MEXY Drone] 无法到达编辑工作台。</MEXY_DroneCarrier_CannotReachEditor>
+    <MEXY_DroneCarrier_MessageNoLongerAvailable>[MEXY Drone] 无人机载机不再可用。</MEXY_DroneCarrier_MessageNoLongerAvailable>
+    <MEXY_DroneCarrier_CommandReleaseLabel>释放</MEXY_DroneCarrier_CommandReleaseLabel>
+    <MEXY_DroneCarrier_CommandReleaseTooltip>从该角色的无人机载机中释放已收纳无人机。</MEXY_DroneCarrier_CommandReleaseTooltip>
+    <MEXY_DroneCarrier_CommandRecallLabel>召回</MEXY_DroneCarrier_CommandRecallLabel>
+    <MEXY_DroneCarrier_CommandRecallTooltip>将已释放无人机召回到该角色的无人机载机中。</MEXY_DroneCarrier_CommandRecallTooltip>
+    <MEXY_DroneCarrier_EnergyFuelLabel>燃料 {0}/{1}</MEXY_DroneCarrier_EnergyFuelLabel>
+    <MEXY_DroneCarrier_EnergyTooltipFuel>载机燃料能量&#10;能量 {0} / {1}&#10;来源：无人机载机燃料储备。</MEXY_DroneCarrier_EnergyTooltipFuel>
+    <MEXY_DroneCarrier_EnergyTooltipPsyfocus>精神力能量&#10;能量 {0} / {1}&#10;精神力：{2}&#10;来源：拥有者精神力。</MEXY_DroneCarrier_EnergyTooltipPsyfocus>
+    <MEXY_DroneCarrier_AutoFuelLabel>燃料：{0}</MEXY_DroneCarrier_AutoFuelLabel>
+    <MEXY_DroneCarrier_AutoFuelTooltip>自动燃料补充：{0}。点击切换。</MEXY_DroneCarrier_AutoFuelTooltip>
+    <MEXY_DroneCarrier_SupportManualTooltip>左键：为带有该模块的已释放无人机指定手动目标。</MEXY_DroneCarrier_SupportManualTooltip>
+    <MEXY_DroneCarrier_SupportAutoTooltip>右键：切换带有该模块的已收纳或已释放无人机的自动索敌。</MEXY_DroneCarrier_SupportAutoTooltip>
+    <MEXY_DroneCarrier_AutoSeekLabel>自动索敌</MEXY_DroneCarrier_AutoSeekLabel>
+    <MEXY_DroneCarrier_AutoSeekManualTooltip>左键：为已释放的自动索敌无人机指定敌对目标。</MEXY_DroneCarrier_AutoSeekManualTooltip>
+    <MEXY_DroneCarrier_AutoSeekAutoTooltip>右键：切换已收纳或已释放自动索敌无人机的自动索敌。</MEXY_DroneCarrier_AutoSeekAutoTooltip>
+    <MEXY_DroneCarrier_ShieldNodeLabel>护盾节点</MEXY_DroneCarrier_ShieldNodeLabel>
+    <MEXY_DroneCarrier_ShieldNodeTooltip>左键：命令护盾节点核心无人机创建护盾节点。</MEXY_DroneCarrier_ShieldNodeTooltip>
+    <MEXY_DroneCarrier_ShieldNodeDismissTooltip>右键：命令护盾节点核心无人机解散其护盾节点。</MEXY_DroneCarrier_ShieldNodeDismissTooltip>
+    <MEXY_DroneCarrier_ShieldSupportLabel>护盾支援</MEXY_DroneCarrier_ShieldSupportLabel>
+    <MEXY_DroneCarrier_ShieldSupportTooltip>左键：命令护盾节点支援无人机加入已有护盾节点。</MEXY_DroneCarrier_ShieldSupportTooltip>
+    <MEXY_DroneCarrier_ShieldSupportLeaveTooltip>右键：命令护盾节点支援无人机离开其护盾节点。</MEXY_DroneCarrier_ShieldSupportLeaveTooltip>
+    <MEXY_DroneCarrier_AutoJoinLabel>自动加入</MEXY_DroneCarrier_AutoJoinLabel>
+    <MEXY_DroneCarrier_AutoJoinTooltip>打开护盾支援自动加入控制。</MEXY_DroneCarrier_AutoJoinTooltip>
+    <MEXY_DroneCarrier_EditFloatMenu>编辑无人机载机...</MEXY_DroneCarrier_EditFloatMenu>
+    <MEXY_DroneEditor_CopiedDroneSettings>已复制无人机设置。</MEXY_DroneEditor_CopiedDroneSettings>
+    <MEXY_DroneEditor_PastedDroneSettings>已粘贴无人机设置。</MEXY_DroneEditor_PastedDroneSettings>
+    <MEXY_DroneEditor_CopiedExemodSettings>已复制执行模块设置。</MEXY_DroneEditor_CopiedExemodSettings>
+    <MEXY_DroneEditor_PastedExemodSettings>已粘贴执行模块设置。</MEXY_DroneEditor_PastedExemodSettings>
+    <MEXY_DroneEditor_CopiedDecisionUnitSettings>已复制决策单元设置。</MEXY_DroneEditor_CopiedDecisionUnitSettings>
+    <MEXY_DroneEditor_PastedDecisionUnitSettings>已粘贴决策单元设置。</MEXY_DroneEditor_PastedDecisionUnitSettings>
+    <MEXY_DroneEditor_CopiedDroneInfoSettings>已复制无人机信息设置。</MEXY_DroneEditor_CopiedDroneInfoSettings>
+    <MEXY_DroneEditor_PastedDroneInfoSettings>已粘贴无人机信息设置。</MEXY_DroneEditor_PastedDroneInfoSettings>
+    <MEXY_DroneEditor_ExemodCapacityInsufficient>执行模块容量不足：已复制 {0}，目标容量 {1}。</MEXY_DroneEditor_ExemodCapacityInsufficient>
+    <MEXY_DroneEditor_DecisionUnitCapacityInsufficient>决策单元容量不足：已复制 {0}，目标容量 {1}。</MEXY_DroneEditor_DecisionUnitCapacityInsufficient>
+    <MEXY_DroneEditor_SkippedDecisionUnitWhilePastingDroneSettings>粘贴无人机设置时跳过的决策单元</MEXY_DroneEditor_SkippedDecisionUnitWhilePastingDroneSettings>
+    <MEXY_DroneEditor_RemovedDecisionUnitAfterExemodPaste>粘贴执行模块后移除的决策单元</MEXY_DroneEditor_RemovedDecisionUnitAfterExemodPaste>
+    <MEXY_DroneEditor_SkippedDecisionUnitWhilePasting>粘贴时跳过的决策单元</MEXY_DroneEditor_SkippedDecisionUnitWhilePasting>
+    <MEXY_DroneEditor_Exemod>执行模块</MEXY_DroneEditor_Exemod>
+    <MEXY_DroneEditor_ExemodSlots>执行模块 {0}/{1}</MEXY_DroneEditor_ExemodSlots>
+    <MEXY_DroneEditor_ExemodInfo>执行模块信息</MEXY_DroneEditor_ExemodInfo>
+    <MEXY_DroneEditor_NoExecuteModuleSelectedDetails>未选择执行模块。&#10;详情：&lt;占位&gt;</MEXY_DroneEditor_NoExecuteModuleSelectedDetails>
+    <MEXY_DroneEditor_NoExecuteModuleInstalled>未安装执行模块。</MEXY_DroneEditor_NoExecuteModuleInstalled>
+    <MEXY_DroneEditor_SelectedDetails>已选择：{0}&#10;ID：{1}&#10;{2}</MEXY_DroneEditor_SelectedDetails>
+    <MEXY_DroneEditor_Tactic>策略</MEXY_DroneEditor_Tactic>
+    <MEXY_DroneEditor_SelectExemodFirst>请先选择执行模块。</MEXY_DroneEditor_SelectExemodFirst>
+    <MEXY_DroneEditor_SelectExemodFirstDetails>请先选择执行模块。&#10;详情：&lt;占位&gt;</MEXY_DroneEditor_SelectExemodFirstDetails>
+    <MEXY_DroneEditor_SessionTacticInfo>会话/策略信息</MEXY_DroneEditor_SessionTacticInfo>
+    <MEXY_DroneEditor_NoValidTacticForExemod>该执行模块没有可用策略。</MEXY_DroneEditor_NoValidTacticForExemod>
+    <MEXY_DroneEditor_NoSessionTacticSelectedDetails>未选择会话/策略。&#10;详情：&lt;占位&gt;</MEXY_DroneEditor_NoSessionTacticSelectedDetails>
+    <MEXY_DroneEditor_SelectedTacticDetails>已选择：{0}&#10;ID：{1}&#10;{2}</MEXY_DroneEditor_SelectedTacticDetails>
+    <MEXY_DroneEditor_DecisionUnit>决策单元</MEXY_DroneEditor_DecisionUnit>
+    <MEXY_DroneEditor_DecisionUnitSlots>决策单元 {0}/{1}</MEXY_DroneEditor_DecisionUnitSlots>
+    <MEXY_DroneEditor_DecisionUnitStats>权重={0}</MEXY_DroneEditor_DecisionUnitStats>
+    <MEXY_DroneEditor_ComputeUse>执行功耗 x{0}</MEXY_DroneEditor_ComputeUse>
+    <MEXY_DroneEditor_NoDecisionUnitConfigured>未配置决策单元。</MEXY_DroneEditor_NoDecisionUnitConfigured>
+    <MEXY_DroneEditor_NoDroneCapacityAvailable>没有可用无人机容量</MEXY_DroneEditor_NoDroneCapacityAvailable>
+    <MEXY_DroneEditor_NoEditorAddableDronePreset>没有可由编辑器添加的无人机预设</MEXY_DroneEditor_NoEditorAddableDronePreset>
+    <MEXY_DroneEditor_NoExemodSlotAvailable>没有可用执行模块槽位</MEXY_DroneEditor_NoExemodSlotAvailable>
+    <MEXY_DroneEditor_NoMoreExemodAvailable>没有更多可用执行模块</MEXY_DroneEditor_NoMoreExemodAvailable>
+    <MEXY_DroneEditor_Changes>变更</MEXY_DroneEditor_Changes>
+    <MEXY_DroneEditor_Reset>重置</MEXY_DroneEditor_Reset>
+    <MEXY_DroneEditor_Confirm>确认</MEXY_DroneEditor_Confirm>
+    <MEXY_DroneEditor_Cancel>取消</MEXY_DroneEditor_Cancel>
+    <MEXY_DroneEditor_StagedChanges>待应用变更</MEXY_DroneEditor_StagedChanges>
+    <MEXY_DroneEditor_NoStagedChanges>没有待应用变更。</MEXY_DroneEditor_NoStagedChanges>
+    <MEXY_DroneEditor_MaterialChanges>材料变更</MEXY_DroneEditor_MaterialChanges>
+    <MEXY_DroneEditor_RequiredMaterials>所需材料</MEXY_DroneEditor_RequiredMaterials>
+    <MEXY_DroneEditor_NoStagedMaterialCost>没有待应用材料消耗。</MEXY_DroneEditor_NoStagedMaterialCost>
+    <MEXY_DroneEditor_MissingDef>&lt;缺失定义&gt;</MEXY_DroneEditor_MissingDef>
+    <MEXY_DroneEditor_MaterialCount>{0} x{1}</MEXY_DroneEditor_MaterialCount>
+    <MEXY_DroneEditor_MaterialAvailability>{0} {1}/{2}</MEXY_DroneEditor_MaterialAvailability>
+    <MEXY_DroneEditor_NotEnoughMaterials>材料不足：{0}</MEXY_DroneEditor_NotEnoughMaterials>
+    <MEXY_DroneEditor_DebugBypassMaterials>调试模式：已无视资源限制并应用变更。</MEXY_DroneEditor_DebugBypassMaterials>
+    <MEXY_DroneEditor_RefundedMaterials>返还材料</MEXY_DroneEditor_RefundedMaterials>
+    <MEXY_DroneEditor_NoStagedMaterialRefund>没有待应用材料返还。</MEXY_DroneEditor_NoStagedMaterialRefund>
+    <MEXY_DroneEditor_ChangeAddDrone>添加无人机：{0}</MEXY_DroneEditor_ChangeAddDrone>
+    <MEXY_DroneEditor_ChangeDestroyDrone>销毁无人机：{0}</MEXY_DroneEditor_ChangeDestroyDrone>
+    <MEXY_DroneEditor_ChangeUpdateAutoReturnSettings>更新自动返航设置：{0}</MEXY_DroneEditor_ChangeUpdateAutoReturnSettings>
+    <MEXY_DroneEditor_ChangeInstallExemod>安装执行模块：{0} -&gt; {1}</MEXY_DroneEditor_ChangeInstallExemod>
+    <MEXY_DroneEditor_ChangeUpdateExemod>更新执行模块：{0} -&gt; {1}</MEXY_DroneEditor_ChangeUpdateExemod>
+    <MEXY_DroneEditor_ChangeUninstallExemod>卸载执行模块：{0} &lt;- {1}</MEXY_DroneEditor_ChangeUninstallExemod>
+    <MEXY_DroneEditor_ChangeAddDecision>添加决策：{0} + {1} -&gt; {2}</MEXY_DroneEditor_ChangeAddDecision>
+    <MEXY_DroneEditor_ChangeUpdateDecision>更新决策：{0} + {1} -&gt; {2}</MEXY_DroneEditor_ChangeUpdateDecision>
+    <MEXY_DroneEditor_ChangeRemoveDecision>移除决策：{0} + {1} &lt;- {2}</MEXY_DroneEditor_ChangeRemoveDecision>
+    <MEXY_DroneEditor_PlatformUnknownPawn>平台：&lt;未知角色&gt;</MEXY_DroneEditor_PlatformUnknownPawn>
+    <MEXY_DroneEditor_PlatformPawn>平台：{0} #{1}</MEXY_DroneEditor_PlatformPawn>
+    <MEXY_DroneEditor_HeaderCarrier>{0} | 载机：{1} {2}/{3}</MEXY_DroneEditor_HeaderCarrier>
+    <MEXY_DroneEditor_DecisionUnitMissingExemod>{0}：缺少执行模块 {1}</MEXY_DroneEditor_DecisionUnitMissingExemod>
+    <MEXY_DroneEditor_None>无</MEXY_DroneEditor_None>
+    <MEXY_DroneEditor_MissingTactic>&lt;缺失策略&gt;</MEXY_DroneEditor_MissingTactic>
+    <MEXY_DroneEditor_NoDescription>无描述。</MEXY_DroneEditor_NoDescription>
+    <MEXY_DroneEditor_DetailMessage>{0}：{1}</MEXY_DroneEditor_DetailMessage>
+    <MEXY_DroneEditor_MessagePrefix>[MEXY 无人机] {0}</MEXY_DroneEditor_MessagePrefix>
+    <MEXY_DroneEditor_NewDroneLabel>{0}（新建）</MEXY_DroneEditor_NewDroneLabel>
+    <MEXY_DroneEditor_NotSpawnedDroneLabel>{0}（未生成）</MEXY_DroneEditor_NotSpawnedDroneLabel>
+    <MEXY_DroneEditor_MissingDroneDef>&lt;缺失无人机定义&gt;</MEXY_DroneEditor_MissingDroneDef>
+    <MEXY_DroneEditor_MissingDrone>&lt;缺失无人机&gt;</MEXY_DroneEditor_MissingDrone>
+    <MEXY_DroneEditor_Base>基础</MEXY_DroneEditor_Base>
+    <MEXY_DroneEditor_Parameters>参数</MEXY_DroneEditor_Parameters>
+    <MEXY_DroneEditor_NoDecisionUnitSlotAvailable>没有可用决策单元槽位。</MEXY_DroneEditor_NoDecisionUnitSlotAvailable>
+    <MEXY_DroneEditor_NoField>没有字段。</MEXY_DroneEditor_NoField>
+    <MEXY_DroneEditor_NoneValue>&lt;无&gt;</MEXY_DroneEditor_NoneValue>
+    <MEXY_DroneEditor_EnumTypeMissing>{0} 缺少枚举类型。</MEXY_DroneEditor_EnumTypeMissing>
+    <MEXY_DroneEditor_InvalidDecisionField>无效决策字段 {0}。</MEXY_DroneEditor_InvalidDecisionField>
+    <MEXY_DroneEditor_RequiresInteger>{0} 需要整数。</MEXY_DroneEditor_RequiresInteger>
+    <MEXY_DroneEditor_RequiresNumber>{0} 需要数字。</MEXY_DroneEditor_RequiresNumber>
+    <MEXY_DroneEditor_Field_Tier>优先级</MEXY_DroneEditor_Field_Tier>
+    <MEXY_DroneEditor_FieldDesc_Tier>决策单元的执行优先级。当多个策略同时满足条件时，优先级较高的决策会更容易先被选中执行。</MEXY_DroneEditor_FieldDesc_Tier>
+    <MEXY_DroneEditor_Field_AutonomousTargeting>自主移动索敌</MEXY_DroneEditor_Field_AutonomousTargeting>
+    <MEXY_DroneEditor_FieldDesc_AutonomousTargeting>启用后，无人机会自行寻找合适的攻击位置并发动攻击。关闭后，无人机不再主动远离佩戴者索敌，而是跟随在佩戴者身边执行队形行为。</MEXY_DroneEditor_FieldDesc_AutonomousTargeting>
+    <MEXY_DroneEditor_Field_OwnerFollowTargetPriority>协同作战</MEXY_DroneEditor_Field_OwnerFollowTargetPriority>
+    <MEXY_DroneEditor_FieldDesc_OwnerFollowTargetPriority>启用后，无人机会优先响应佩戴者当前攻击或瞄准的有效目标，与佩戴者集中火力。关闭后，无人机按常规自主索敌逻辑选择目标。</MEXY_DroneEditor_FieldDesc_OwnerFollowTargetPriority>
+    <MEXY_DroneEditor_Field_OwnerThreatPriority>护卫索敌模式</MEXY_DroneEditor_Field_OwnerThreatPriority>
+    <MEXY_DroneEditor_FieldDesc_OwnerThreatPriority>启用后，无人机会优先处理佩戴者附近的威胁目标，例如进入护卫搜索范围、尤其是靠近危险圈的敌人；若没有合适威胁，则回到常规索敌。</MEXY_DroneEditor_FieldDesc_OwnerThreatPriority>
+    <MEXY_DroneEditor_Info_ExecutePower_Label>模块-耗能倍率</MEXY_DroneEditor_Info_ExecutePower_Label>
+    <MEXY_DroneEditor_Info_ExecutePower_Description>执行模块自身的耗能倍率。提升伤害、穿透、命中率等参数通常会提高该倍率，从而增加最终能耗。</MEXY_DroneEditor_Info_ExecutePower_Description>
+    <MEXY_DroneEditor_Info_DroneEnergy_Label>无人机-耗能倍率</MEXY_DroneEditor_Info_DroneEnergy_Label>
+    <MEXY_DroneEditor_Info_DroneEnergy_Description>无人机平台提供的耗能倍率，会乘算到模块最终能耗上。</MEXY_DroneEditor_Info_DroneEnergy_Description>
+    <MEXY_DroneEditor_Info_OperationEnergy_Label>能耗</MEXY_DroneEditor_Info_OperationEnergy_Label>
+    <MEXY_DroneEditor_Info_OperationEnergy_Description>模块单次执行所需能量；括号内为未计算倍率前的基础能耗。</MEXY_DroneEditor_Info_OperationEnergy_Description>
+    <MEXY_DroneEditor_Info_OperationEnergyPerSec_Label>能耗/秒</MEXY_DroneEditor_Info_OperationEnergyPerSec_Label>
+    <MEXY_DroneEditor_Info_OperationEnergyPerSec_Description>模块持续运作时每秒消耗的能量；括号内为未计算倍率前的基础能耗。</MEXY_DroneEditor_Info_OperationEnergyPerSec_Description>
+    <MEXY_DroneEditor_Info_DamageEnergyRatio_Label>伤害/耗能转化比</MEXY_DroneEditor_Info_DamageEnergyRatio_Label>
+    <MEXY_DroneEditor_Info_DamageEnergyRatio_Description>力场-护盾型每消耗 1 点载具能量可吸收的伤害，已计入战斗效率和最终耗能倍率。启用护盾硬化时，单次吸收命中的计费伤害会先被上限限制。</MEXY_DroneEditor_Info_DamageEnergyRatio_Description>
+    <MEXY_DroneEditor_Info_StrengthEnergyRatio_Label>强度/耗能转化比</MEXY_DroneEditor_Info_StrengthEnergyRatio_Label>
+    <MEXY_DroneEditor_Info_StrengthEnergyRatio_Description>力场-壁垒型每消耗 1 点载具能量可创建或恢复的护盾节点强度，已计入战斗效率和最终耗能倍率。</MEXY_DroneEditor_Info_StrengthEnergyRatio_Description>
+    <MEXY_DroneEditor_Info_BasicInfo_Label>基础信息</MEXY_DroneEditor_Info_BasicInfo_Label>
+    <MEXY_DroneEditor_Info_BaseWorkPerTick_Label>基础工作量/刻</MEXY_DroneEditor_Info_BaseWorkPerTick_Label>
+    <MEXY_DroneEditor_Info_BaseWorkPerTick_Description>计入无人机战斗效率前，每个生效 tick 施加的基础工作量。</MEXY_DroneEditor_Info_BaseWorkPerTick_Description>
+    <MEXY_DroneEditor_Info_ActualWorkPerTick_Label>实际工作量/刻</MEXY_DroneEditor_Info_ActualWorkPerTick_Label>
+    <MEXY_DroneEditor_Info_ActualWorkPerTick_Description>计入无人机战斗效率后，每个生效 tick 施加的实际工作量。</MEXY_DroneEditor_Info_ActualWorkPerTick_Description>
+    <MEXY_DroneEditor_Info_EnergyPerWork_Label>耗能/工作量</MEXY_DroneEditor_Info_EnergyPerWork_Label>
+    <MEXY_DroneEditor_Info_EnergyPerWork_Description>每点基础工作量消耗的载具能量。</MEXY_DroneEditor_Info_EnergyPerWork_Description>
+    <MEXY_DroneEditor_Info_WorkBonusPerSecond_Label>工作量加成/秒</MEXY_DroneEditor_Info_WorkBonusPerSecond_Label>
+    <MEXY_DroneEditor_Info_WorkBonusPerSecond_Description>计入无人机战斗效率后，每秒施加的实际工作量。括号内为计入战斗效率前的基础工作量。</MEXY_DroneEditor_Info_WorkBonusPerSecond_Description>
+    <MEXY_DroneEditor_Info_WorkBonusPerSecond_Value>{0}（基础 {1}）</MEXY_DroneEditor_Info_WorkBonusPerSecond_Value>
+    <MEXY_DroneEditor_Info_Warmup_Label>预热</MEXY_DroneEditor_Info_Warmup_Label>
+    <MEXY_DroneEditor_Info_Warmup_Description>模块开始施加效果前需要等待的时间。</MEXY_DroneEditor_Info_Warmup_Description>
+    <MEXY_DroneEditor_Info_Duration_Label>持续条件</MEXY_DroneEditor_Info_Duration_Label>
+    <MEXY_DroneEditor_Info_Duration_Description>让该模块保持运行的条件。</MEXY_DroneEditor_Info_Duration_Description>
+    <MEXY_DroneEditor_Info_Duration_UntilComplete>直到完成</MEXY_DroneEditor_Info_Duration_UntilComplete>
+    <MEXY_DroneEditor_Info_Duration_OwnerCrafting>主人制造中</MEXY_DroneEditor_Info_Duration_OwnerCrafting>
+    <MEXY_DroneEditor_Info_Mode_Label>模式</MEXY_DroneEditor_Info_Mode_Label>
+    <MEXY_DroneEditor_Info_CraftingMode_Description>工造-匠艺型当前使用的行为模式。</MEXY_DroneEditor_Info_CraftingMode_Description>
+    <MEXY_DroneEditor_Info_CraftingMode_SpeedWork>加速加工</MEXY_DroneEditor_Info_CraftingMode_SpeedWork>
+    <MEXY_DroneEditor_Info_CraftingMode_QualityWork>品质加工</MEXY_DroneEditor_Info_CraftingMode_QualityWork>
+    <MEXY_DroneEditor_Info_TreatmentTime_Label>治疗时间</MEXY_DroneEditor_Info_TreatmentTime_Label>
+    <MEXY_DroneEditor_Info_TreatmentTime_Description>治疗模块施加效果前所需的时间。</MEXY_DroneEditor_Info_TreatmentTime_Description>
+    <MEXY_DroneEditor_Info_WoundsPerUse_Label>每次伤病数</MEXY_DroneEditor_Info_WoundsPerUse_Label>
+    <MEXY_DroneEditor_Info_WoundsPerUse_Description>每次执行最多处理的伤口或病症数量。</MEXY_DroneEditor_Info_WoundsPerUse_Description>
+    <MEXY_DroneEditor_Info_TargetQuality_Label>目标质量</MEXY_DroneEditor_Info_TargetQuality_Label>
+    <MEXY_DroneEditor_Info_TargetQuality_Description>苏生-疗愈型会尝试提升低于此质量的已治疗伤病。</MEXY_DroneEditor_Info_TargetQuality_Description>
+    <MEXY_DroneEditor_Info_InitialQuality_Label>初次治疗质量</MEXY_DroneEditor_Info_InitialQuality_Label>
+    <MEXY_DroneEditor_Info_InitialQuality_Description>计入战斗效率后，新治疗伤口的质量范围。</MEXY_DroneEditor_Info_InitialQuality_Description>
+    <MEXY_DroneEditor_Info_RetendBaseGain_Label>复诊基础增益</MEXY_DroneEditor_Info_RetendBaseGain_Label>
+    <MEXY_DroneEditor_Info_RetendBaseGain_Description>计入战斗效率和编辑器增益前，每次复诊提升的基础质量范围。</MEXY_DroneEditor_Info_RetendBaseGain_Description>
+    <MEXY_DroneEditor_Info_RetendBoost_Label>复诊增益倍率</MEXY_DroneEditor_Info_RetendBoost_Label>
+    <MEXY_DroneEditor_Info_RetendBoost_Description>由无人机战斗效率和模块调校共同提供的复诊提升倍率。</MEXY_DroneEditor_Info_RetendBoost_Description>
+    <MEXY_DroneEditor_Info_RetendGain_Label>复诊质量提升</MEXY_DroneEditor_Info_RetendGain_Label>
+    <MEXY_DroneEditor_Info_RetendGain_Description>已治疗伤病每次复诊后的最终质量提升范围。</MEXY_DroneEditor_Info_RetendGain_Description>
+    <MEXY_DroneEditor_Info_EnergyPerWound_Label>耗能/伤病</MEXY_DroneEditor_Info_EnergyPerWound_Label>
+    <MEXY_DroneEditor_Info_EnergyPerWound_Description>每处理一处伤口或病症消耗的基础载具能量。</MEXY_DroneEditor_Info_EnergyPerWound_Description>
+    <MEXY_DroneEditor_Info_TreatmentSpeed_Label>治疗速度</MEXY_DroneEditor_Info_TreatmentSpeed_Label>
+    <MEXY_DroneEditor_Info_TreatmentSpeed_Description>施加到苏生-急救型治疗时间上的倍率。</MEXY_DroneEditor_Info_TreatmentSpeed_Description>
+    <MEXY_DroneEditor_Info_QualityBoost_Label>质量增益</MEXY_DroneEditor_Info_QualityBoost_Label>
+    <MEXY_DroneEditor_Info_QualityBoost_Description>与无人机战斗效率共同作用于苏生-急救型治疗质量的编辑器增益。</MEXY_DroneEditor_Info_QualityBoost_Description>
+    <MEXY_DroneEditor_Info_BaseQuality_Label>基础质量</MEXY_DroneEditor_Info_BaseQuality_Label>
+    <MEXY_DroneEditor_Info_BaseQuality_Description>计入效率增益前，苏生-急救型配置的治疗质量范围。</MEXY_DroneEditor_Info_BaseQuality_Description>
+    <MEXY_DroneEditor_Info_EffectiveQuality_Label>实际质量</MEXY_DroneEditor_Info_EffectiveQuality_Label>
+    <MEXY_DroneEditor_Info_EffectiveQuality_Description>计入战斗效率和质量增益后的苏生-急救型最终治疗质量范围。</MEXY_DroneEditor_Info_EffectiveQuality_Description>
+    <MEXY_DroneEditor_Info_QualityAtCombat_Value>战斗效率 {2}：{0} - {1}</MEXY_DroneEditor_Info_QualityAtCombat_Value>
+    <MEXY_DroneEditor_Info_RetendBoost_Value>{0}（战斗 {1}，增益 {2}）</MEXY_DroneEditor_Info_RetendBoost_Value>
+    <MEXY_DroneEditor_Info_BaseQuality_Value>{0} - {1}（基准 {2}）</MEXY_DroneEditor_Info_BaseQuality_Value>
+    <MEXY_DroneEditor_Info_EffectiveQuality_Value>{0} - {1}（战斗 {2}，增益 {3}）</MEXY_DroneEditor_Info_EffectiveQuality_Value>
+    <MEXY_DroneEditor_Info_ShieldDamage_Label>护盾伤害</MEXY_DroneEditor_Info_ShieldDamage_Label>
+    <MEXY_DroneEditor_Info_ShieldDamage_Description>力场衰变弹在扩散连锁前扣除的护盾能量。</MEXY_DroneEditor_Info_ShieldDamage_Description>
+    <MEXY_DroneEditor_Info_ForceDecayShieldDamage_Value>max(34%, 150) x {0}</MEXY_DroneEditor_Info_ForceDecayShieldDamage_Value>
+    <MEXY_DroneEditor_Info_AoeHediff_Hediff_Label>健康状态</MEXY_DroneEditor_Info_AoeHediff_Hediff_Label>
+    <MEXY_DroneEditor_Info_AoeHediff_Hediff_Description>该区域压制模块施加的健康状态。</MEXY_DroneEditor_Info_AoeHediff_Hediff_Description>
+    <MEXY_DroneEditor_Info_AoeHediff_HediffMax_Value>健康状态上限</MEXY_DroneEditor_Info_AoeHediff_HediffMax_Value>
+    <MEXY_DroneEditor_Info_AoeHediff_TargetRule_Label>目标规则</MEXY_DroneEditor_Info_AoeHediff_TargetRule_Label>
+    <MEXY_DroneEditor_Info_AoeHediff_TargetRule_Description>决定哪些敌对单位可被该模块的区域效果影响。</MEXY_DroneEditor_Info_AoeHediff_TargetRule_Description>
+    <MEXY_DroneEditor_Info_AoeHediff_TargetRule_Value>缺少效果或低于严重度阈值</MEXY_DroneEditor_Info_AoeHediff_TargetRule_Value>
+    <MEXY_DroneEditor_Info_Range_Label>射程</MEXY_DroneEditor_Info_Range_Label>
+    <MEXY_DroneEditor_Info_Range_Description>模块可接敌或发动效果的最大格数范围。</MEXY_DroneEditor_Info_Range_Description>
+    <MEXY_DroneEditor_Info_Projectile_Label>射弹</MEXY_DroneEditor_Info_Projectile_Label>
+    <MEXY_DroneEditor_Info_Projectile_Description>该模块发射的射弹 ThingDef。</MEXY_DroneEditor_Info_Projectile_Description>
+    <MEXY_DroneEditor_Info_DamageType_Label>伤害类型</MEXY_DroneEditor_Info_DamageType_Label>
+    <MEXY_DroneEditor_Info_DamageType_Description>该射弹或模块效果使用的伤害类型。</MEXY_DroneEditor_Info_DamageType_Description>
+    <MEXY_DroneEditor_Info_ArmorType_Label>护甲类型</MEXY_DroneEditor_Info_ArmorType_Label>
+    <MEXY_DroneEditor_Info_Damage_Label>伤害</MEXY_DroneEditor_Info_Damage_Label>
+    <MEXY_DroneEditor_Info_Damage_Description>经过模块调节和无人机战斗效率计算后的最终射弹伤害。括号内数值用于显示基础值对比。</MEXY_DroneEditor_Info_Damage_Description>
+    <MEXY_DroneEditor_Info_Penetration_Label>穿透</MEXY_DroneEditor_Info_Penetration_Label>
+    <MEXY_DroneEditor_Info_Penetration_Description>经过模块调节后的最终护甲穿透能力。数值越高，越适合对付高护甲目标。</MEXY_DroneEditor_Info_Penetration_Description>
+    <MEXY_DroneEditor_Info_ImplosionDamagePool_Label>内爆伤害池</MEXY_DroneEditor_Info_ImplosionDamagePool_Label>
+    <MEXY_DroneEditor_Info_GravityTrailPool_Label>重力轨迹池</MEXY_DroneEditor_Info_GravityTrailPool_Label>
+    <MEXY_DroneEditor_Info_NoPierceThreshold_Label>未穿透阈值</MEXY_DroneEditor_Info_NoPierceThreshold_Label>
+    <MEXY_DroneEditor_Info_OverpenetrationThreshold_Label>过穿阈值</MEXY_DroneEditor_Info_OverpenetrationThreshold_Label>
+    <MEXY_DroneEditor_Info_ShotsPerRound_Label>每轮射击数</MEXY_DroneEditor_Info_ShotsPerRound_Label>
+    <MEXY_DroneEditor_Info_ShotsPerRound_Description>连射次数：一次发射流程中会射出的射弹数量。</MEXY_DroneEditor_Info_ShotsPerRound_Description>
+    <MEXY_DroneEditor_Info_ShotInterval_Label>射击间隔</MEXY_DroneEditor_Info_ShotInterval_Label>
+    <MEXY_DroneEditor_Info_ShotInterval_Description>同一轮连射中，相邻两发射弹之间的时间间隔。</MEXY_DroneEditor_Info_ShotInterval_Description>
+    <MEXY_DroneEditor_Info_Cooldown_Label>冷却</MEXY_DroneEditor_Info_Cooldown_Label>
+    <MEXY_DroneEditor_Info_Cooldown_Description>完成一轮发射后，模块再次执行前需要等待的时间。</MEXY_DroneEditor_Info_Cooldown_Description>
+    <MEXY_DroneEditor_Info_HitChance_Label>命中率</MEXY_DroneEditor_Info_HitChance_Label>
+    <MEXY_DroneEditor_Info_HitChance_Description>经过模块调节后的最终射弹命中率，会影响预期伤害输出。</MEXY_DroneEditor_Info_HitChance_Description>
+    <MEXY_DroneEditor_Info_NeverMisses>必定命中</MEXY_DroneEditor_Info_NeverMisses>
+    <MEXY_DroneEditor_Info_EstimatedDps_Label>预计DPS</MEXY_DroneEditor_Info_EstimatedDps_Label>
+    <MEXY_DroneEditor_Info_EstimatedDps_Description>根据伤害、每轮射击数、射击间隔、冷却和命中率估算的每秒伤害。</MEXY_DroneEditor_Info_EstimatedDps_Description>
+    <MEXY_DroneEditor_Info_BeamDamage_Label>光束伤害</MEXY_DroneEditor_Info_BeamDamage_Label>
+    <MEXY_DroneEditor_Info_BeamPenetration_Label>光束穿深</MEXY_DroneEditor_Info_BeamPenetration_Label>
+    <MEXY_DroneEditor_Info_BeamDps_Label>光束DPS</MEXY_DroneEditor_Info_BeamDps_Label>
+    <MEXY_DroneEditor_Info_Diffraction_Label>衍射</MEXY_DroneEditor_Info_Diffraction_Label>
+    <MEXY_DroneEditor_Info_DiffractionRadius_Label>衍射半径</MEXY_DroneEditor_Info_DiffractionRadius_Label>
+    <MEXY_DroneEditor_Info_DiffractionDamage_Label>衍射伤害</MEXY_DroneEditor_Info_DiffractionDamage_Label>
+    <MEXY_DroneEditor_Info_DiffractionPenetration_Label>衍射穿深</MEXY_DroneEditor_Info_DiffractionPenetration_Label>
+    <MEXY_DroneEditor_Info_Projectile1Damage_Label>校射弹-伤害</MEXY_DroneEditor_Info_Projectile1Damage_Label>
+    <MEXY_DroneEditor_Info_Projectile1Penetration_Label>校射弹-穿透</MEXY_DroneEditor_Info_Projectile1Penetration_Label>
+    <MEXY_DroneEditor_Info_Projectile2Damage_Label>磁轨弹-伤害</MEXY_DroneEditor_Info_Projectile2Damage_Label>
+    <MEXY_DroneEditor_Info_Projectile2Penetration_Label>磁轨弹-穿透</MEXY_DroneEditor_Info_Projectile2Penetration_Label>
+    <MEXY_DroneEditor_Info_SmartCharge_Label>智能模式</MEXY_DroneEditor_Info_SmartCharge_Label>
+    <MEXY_DroneEditor_Info_SonicSuppression_HediffSeverity_Label>Hediff施加</MEXY_DroneEditor_Info_SonicSuppression_HediffSeverity_Label>
+    <MEXY_DroneEditor_Info_SonicSuppression_HediffSeverity_Description>对直接命中或弹道附近擦过的敌人施加Hediff。</MEXY_DroneEditor_Info_SonicSuppression_HediffSeverity_Description>
+    <MEXY_DroneEditor_Info_SonicSuppression_Direct>直接命中</MEXY_DroneEditor_Info_SonicSuppression_Direct>
+    <MEXY_DroneEditor_Info_SonicSuppression_Trail>临近轨迹</MEXY_DroneEditor_Info_SonicSuppression_Trail>
+    <MEXY_DroneEditor_Info_SonicSuppression_PsyfocusReduction_Label>灵能扰动-精神力削减</MEXY_DroneEditor_Info_SonicSuppression_PsyfocusReduction_Label>
+    <MEXY_DroneEditor_Info_SonicSuppression_PsyfocusReduction_Description>对拥有灵能链接的敌人额外削减精神力。</MEXY_DroneEditor_Info_SonicSuppression_PsyfocusReduction_Description>
+    <MEXY_DroneEditor_Info_SonicSuppression_EntropyGain_Label>灵能扰动-心灵熵施加</MEXY_DroneEditor_Info_SonicSuppression_EntropyGain_Label>
+    <MEXY_DroneEditor_Info_SonicSuppression_EntropyGain_Description>对拥有灵能链接的敌人额外施加心灵熵。</MEXY_DroneEditor_Info_SonicSuppression_EntropyGain_Description>
+    <MEXY_DroneEditor_Info_Disabled>已禁用</MEXY_DroneEditor_Info_Disabled>
+    <MEXY_DroneEditor_Info_SwitchOn>启用</MEXY_DroneEditor_Info_SwitchOn>
+    <MEXY_DroneEditor_Info_SwitchOff>关闭</MEXY_DroneEditor_Info_SwitchOff>
+    <MEXY_DroneEditor_Info_TargetScope_Label>目标范围</MEXY_DroneEditor_Info_TargetScope_Label>
+    <MEXY_DroneEditor_Info_TargetScope_Description>控制个体护盾的目标扫描是仅限主人同阵营，还是允许任何非敌对友方单位。</MEXY_DroneEditor_Info_TargetScope_Description>
+    <MEXY_DroneEditor_Info_TargetScope_SameFaction>同阵营</MEXY_DroneEditor_Info_TargetScope_SameFaction>
+    <MEXY_DroneEditor_Info_TargetScope_Friendly>友方</MEXY_DroneEditor_Info_TargetScope_Friendly>
+    <MEXY_DroneEditor_Info_DownedPriority_Label>倒地优先</MEXY_DroneEditor_Info_DownedPriority_Label>
+    <MEXY_DroneEditor_Info_DownedPriority_Description>显示选择个体护盾目标时，是否优先保护倒地友方单位。</MEXY_DroneEditor_Info_DownedPriority_Description>
+    <MEXY_DroneEditor_Info_DownedRetarget_Label>倒地转移</MEXY_DroneEditor_Info_DownedRetarget_Label>
+    <MEXY_DroneEditor_Info_DownedRetarget_Description>显示当前护盾维持过程中，是否允许转移到新发现的倒地友方。</MEXY_DroneEditor_Info_DownedRetarget_Description>
+    <MEXY_DroneEditor_Info_PsychicShroud_Label>灵能帷幕</MEXY_DroneEditor_Info_PsychicShroud_Label>
+    <MEXY_DroneEditor_Info_PsychicShroud_Description>显示个体护盾是否同时维持压制心灵敏感度的灵能帷幕 Hediff。</MEXY_DroneEditor_Info_PsychicShroud_Description>
+    <MEXY_DroneEditor_Info_PsylinkTargets_Label>灵能链接目标</MEXY_DroneEditor_Info_PsylinkTargets_Label>
+    <MEXY_DroneEditor_Info_PsylinkTargets_Description>显示灵能帷幕启用时，拥有灵能链接的单位是否可被选为护盾目标。</MEXY_DroneEditor_Info_PsylinkTargets_Description>
+    <MEXY_DroneEditor_Info_PsylinkTargets_Allowed>允许</MEXY_DroneEditor_Info_PsylinkTargets_Allowed>
+    <MEXY_DroneEditor_Info_PsylinkTargets_Excluded>排除</MEXY_DroneEditor_Info_PsylinkTargets_Excluded>
+    <MEXY_DroneEditor_Info_ShieldHardening_Label>护盾硬化</MEXY_DroneEditor_Info_ShieldHardening_Label>
+    <MEXY_DroneEditor_Info_ShieldHardening_Description>显示吸收命中时，是否先限制可计费伤害，再将该命中计入护盾维持消耗。</MEXY_DroneEditor_Info_ShieldHardening_Description>
+    <MEXY_DroneEditor_Info_HardeningBillableDamageCap_Label>硬化计费伤害上限</MEXY_DroneEditor_Info_HardeningBillableDamageCap_Label>
+    <MEXY_DroneEditor_Info_HardeningBillableDamageCap_Description>护盾硬化启用时，单次吸收命中可计费的最大伤害量。</MEXY_DroneEditor_Info_HardeningBillableDamageCap_Description>
+    <!-- Tactical Gear Editor -->
+    <MEXY_TacticalGear_EditFloatMenu>编辑战术装备...</MEXY_TacticalGear_EditFloatMenu>
+    <MEXY_TacticalGear_NoGear>没有战术装备</MEXY_TacticalGear_NoGear>
+    <MEXY_TacticalGear_MenuGearLabel>{0}（{1} 个模块，能量 {2}/{3}）</MEXY_TacticalGear_MenuGearLabel>
+    <MEXY_TacticalGear_CannotReachEditor>[MEXY Tactical] 无法抵达粒子构筑仪。</MEXY_TacticalGear_CannotReachEditor>
+    <MEXY_TacticalGear_GearUnavailable>[MEXY Tactical] 战术装备不再可用。</MEXY_TacticalGear_GearUnavailable>
+    <MEXY_TacticalGear_EditorTitle>战术装备编辑器</MEXY_TacticalGear_EditorTitle>
+    <MEXY_TacticalGear_HeaderGear>{0} | 战术装备：{1} {2}/{3}</MEXY_TacticalGear_HeaderGear>
+    <MEXY_TacticalGear_MissingGear>&lt;缺失战术装备&gt;</MEXY_TacticalGear_MissingGear>
+    <MEXY_TacticalGear_MissingModule>&lt;缺失战术模块&gt;</MEXY_TacticalGear_MissingModule>
+    <MEXY_TacticalGear_ModuleSummary>战术模块总览</MEXY_TacticalGear_ModuleSummary>
+    <MEXY_TacticalGear_SustainedModules>持续性战术模块</MEXY_TacticalGear_SustainedModules>
+    <MEXY_TacticalGear_ActiveModules>主动释放型战术模块</MEXY_TacticalGear_ActiveModules>
+    <MEXY_TacticalGear_NoModulesInstalled>未安装战术模块。</MEXY_TacticalGear_NoModulesInstalled>
+    <MEXY_TacticalGear_SummaryRow>能耗 {0} | 材料：{1}</MEXY_TacticalGear_SummaryRow>
+    <MEXY_TacticalGear_ModuleInfo>战术模块信息</MEXY_TacticalGear_ModuleInfo>
+    <MEXY_TacticalGear_NoModuleSelectedDetails>未选择战术模块。&#10;详情：&lt;占位&gt;</MEXY_TacticalGear_NoModuleSelectedDetails>
+    <MEXY_TacticalGear_NoMoreModulesAvailable>没有更多可用战术模块。</MEXY_TacticalGear_NoMoreModulesAvailable>
+    <MEXY_TacticalGear_ModuleLimitReached>{0}槽位已满（{1}/{2}）。</MEXY_TacticalGear_ModuleLimitReached>
+    <MEXY_TacticalGear_StatusTitle>战术携行系统</MEXY_TacticalGear_StatusTitle>
+    <MEXY_TacticalGear_StatusEnergy>能量库</MEXY_TacticalGear_StatusEnergy>
+    <MEXY_TacticalGear_DashboardTitle>配置总览</MEXY_TacticalGear_DashboardTitle>
+    <MEXY_TacticalGear_MaxSustainedDuration>最大持续时间：{0}</MEXY_TacticalGear_MaxSustainedDuration>
+    <MEXY_TacticalGear_MaxSustainedDurationNone>不适用</MEXY_TacticalGear_MaxSustainedDurationNone>
+    <MEXY_TacticalGear_ActiveDashboardDetails>最大装填：{0}&#10;装填材料：{1}&#10;构筑材料：{2}</MEXY_TacticalGear_ActiveDashboardDetails>
+    <MEXY_TacticalGear_DashboardSustainedRow>能耗 {0} / {1} | 构筑：{2}</MEXY_TacticalGear_DashboardSustainedRow>
+    <MEXY_TacticalGear_ModuleNarrativeDetails>{0}&#10;类型：{1}&#10;&#10;{2}&#10;&#10;{3}</MEXY_TacticalGear_ModuleNarrativeDetails>
+    <MEXY_TacticalGear_ModuleActiveNumericDetails>释放射程：{0}&#10;影响范围：{1}&#10;前摇时间：{2}</MEXY_TacticalGear_ModuleActiveNumericDetails>
+    <MEXY_TacticalGear_ActiveEffectFallback>预备主动战术效果。选择模块后可查看其释放参数。</MEXY_TacticalGear_ActiveEffectFallback>
+    <MEXY_TacticalGear_ModuleSustainedNarrativeProfile>持续表现：{0}</MEXY_TacticalGear_ModuleSustainedNarrativeProfile>
+    <MEXY_TacticalGear_SustainedNarrativeDetector>周期性扫掠周围空间并显露敌对隐匿单位</MEXY_TacticalGear_SustainedNarrativeDetector>
+    <MEXY_TacticalGear_SustainedNarrativeRefractive>折转佩戴者周围的感知并维持遮蔽</MEXY_TacticalGear_SustainedNarrativeRefractive>
+    <MEXY_TacticalGear_SustainedNarrativeHediff>在佩戴者身上维持 {0}</MEXY_TacticalGear_SustainedNarrativeHediff>
+    <MEXY_TacticalGear_SustainedNarrativeGeneric>通过携行具维持连续战术姿态</MEXY_TacticalGear_SustainedNarrativeGeneric>
+    <MEXY_TacticalGear_Detail_RefractiveField>每个循环刷新佩戴者身上的心灵隐身。模块供能期间会持续维持遮蔽；能量不足时持续场会自动关闭。</MEXY_TacticalGear_Detail_RefractiveField>
+    <MEXY_TacticalGear_Detail_Exoskeleton>启用时施加塑能外骨骼：移动速度 x1.5，近战伤害系数 x1.5，硬直持续系数 x0。供能期间每个循环刷新该状态。</MEXY_TacticalGear_Detail_Exoskeleton>
+    <MEXY_TacticalGear_Detail_MindStabilizer>启用时施加心智稳定器：射击精度 +10，瞄准延迟 x0.5，心情被维持在最大值的 75%。供能期间每个循环刷新该状态。</MEXY_TacticalGear_Detail_MindStabilizer>
+    <MEXY_TacticalGear_Detail_Detector>每 0.5 秒扫描佩戴者周围 9 格。敌对隐身单位会被强制显形，移除可侦测隐身状态，并被眩晕 2500 tick。</MEXY_TacticalGear_Detail_Detector>
+    <MEXY_TacticalGear_Detail_Healing>接触前摇完成后消耗 1 次装填，为目标提供 50 点快速再生储备。若目标已有再生储备，则额外增加 50 点并刷新至 7500 tick。</MEXY_TacticalGear_Detail_Healing>
+    <MEXY_TacticalGear_Detail_Requiem>影响释放半径内的敌对非机械体。目标获得安魂沉睡 2500 tick，意识上限被压至 5%；受到直接伤害会解除沉睡。</MEXY_TacticalGear_Detail_Requiem>
+    <MEXY_TacticalGear_Detail_Veil>选择最远相距 20 格的两个格子，在两点连线上生成致盲烟雾。本模块关闭释放闪光和扭曲视觉。</MEXY_TacticalGear_Detail_Veil>
+    <MEXY_TacticalGear_Detail_Dawn>生成持续 15000 tick 的战术光源。每 120 tick 检查 18 格范围，移除心灵隐身或隐身状态，并强制受影响单位显形。</MEXY_TacticalGear_Detail_Dawn>
+    <MEXY_TacticalGear_Detail_Edict>指定一个敌对单位并施加律令昏迷 60000 tick。持续期间目标意识上限被压至 1%。</MEXY_TacticalGear_Detail_Edict>
+    <MEXY_TacticalGear_Detail_Omen>影响释放半径内的敌对非机械体。每个有效目标会被强制唤醒，并随机陷入恐慌逃跑或狂暴混乱。</MEXY_TacticalGear_Detail_Omen>
+    <MEXY_TacticalGear_Detail_Skyfire>在释放半径内所有可站立格生成持续 2500 tick 的战术火焰。每 60 tick，火焰会销毁所在格尸体，并对站在其中的活体造成 6 点烧伤伤害。</MEXY_TacticalGear_Detail_Skyfire>
+    <MEXY_TacticalGear_NoMaterialCost>无材料消耗</MEXY_TacticalGear_NoMaterialCost>
+    <MEXY_TacticalGear_ChangeInstallModule>安装{0}：{1}</MEXY_TacticalGear_ChangeInstallModule>
+    <MEXY_TacticalGear_ChangeUninstallModule>卸载{0}：{1}</MEXY_TacticalGear_ChangeUninstallModule>
+    <MEXY_TacticalGear_EnergyGizmo>能量 {0} / {1}</MEXY_TacticalGear_EnergyGizmo>
+    <MEXY_TacticalGear_ToggleModuleLabel>切换{0}</MEXY_TacticalGear_ToggleModuleLabel>
+    <MEXY_TacticalGear_ToggleModuleDesc>切换{0}。启用期间每 {2} 消耗 {1} 点能量。</MEXY_TacticalGear_ToggleModuleDesc>
+    <MEXY_TacticalGear_ModuleDisabledNoEnergy>{0}已关闭：战术装备能量耗尽。</MEXY_TacticalGear_ModuleDisabledNoEnergy>
+    <MEXY_TacticalGear_ReloadModuleLabel>装填{0}</MEXY_TacticalGear_ReloadModuleLabel>
+    <MEXY_TacticalGear_ReloadModuleDesc>装填{0}。当前次数：{1}/{2}。消耗：{3}</MEXY_TacticalGear_ReloadModuleDesc>
+    <MEXY_TacticalGear_ScanReloadLabel>扫描战术装填</MEXY_TacticalGear_ScanReloadLabel>
+    <MEXY_TacticalGear_ScanReloadDesc>扫描已安装战术模块可用的装填材料，并让佩戴者为一个模块执行装填。</MEXY_TacticalGear_ScanReloadDesc>
+    <MEXY_TacticalGear_GizmoSustainedSlot>运转</MEXY_TacticalGear_GizmoSustainedSlot>
+    <MEXY_TacticalGear_GizmoActiveSlot>主动 {0}</MEXY_TacticalGear_GizmoActiveSlot>
+    <MEXY_TacticalGear_GizmoEmptySlot>空槽</MEXY_TacticalGear_GizmoEmptySlot>
+    <MEXY_TacticalGear_GizmoOn>开</MEXY_TacticalGear_GizmoOn>
+    <MEXY_TacticalGear_GizmoOff>关</MEXY_TacticalGear_GizmoOff>
+    <MEXY_TacticalGear_GizmoUse>用</MEXY_TacticalGear_GizmoUse>
+    <MEXY_TacticalGear_GizmoUseSlot>技能 {0}</MEXY_TacticalGear_GizmoUseSlot>
+    <MEXY_TacticalGear_GizmoReload>装填</MEXY_TacticalGear_GizmoReload>
+    <MEXY_TacticalGear_GizmoAutoReload>自动装填</MEXY_TacticalGear_GizmoAutoReload>
+    <MEXY_TacticalGear_GizmoAutoReloadDesc>切换穿戴者未征召且可行动时的自动装填检测。</MEXY_TacticalGear_GizmoAutoReloadDesc>
+    <MEXY_TacticalGear_GizmoReloadCost>装填：{0}</MEXY_TacticalGear_GizmoReloadCost>
+    <MEXY_TacticalGear_GizmoReloadSlotTooltip>{0}：{1}
+次数：{2} / {3}
+点击后只为该模块检测并执行装填。
+装填：{4}</MEXY_TacticalGear_GizmoReloadSlotTooltip>
+    <MEXY_TacticalGear_GizmoSustainedButtonTooltip>{0}
+能耗：{1} / {2}
+征召时自动激活：{3}
+左键切换模块开关。右键切换征召时自动激活。</MEXY_TacticalGear_GizmoSustainedButtonTooltip>
+    <MEXY_TacticalGear_GizmoActiveButtonTooltip>{0}：{1}
+次数：{2} / {3}
+左键释放。右键只为该模块检测并执行装填。
+装填：{4}</MEXY_TacticalGear_GizmoActiveButtonTooltip>
+    <MEXY_TacticalGear_GizmoSustainedActive>运转：{0} / {1}</MEXY_TacticalGear_GizmoSustainedActive>
+    <MEXY_TacticalGear_GizmoSustainedInactive>待机：{0} / {1}</MEXY_TacticalGear_GizmoSustainedInactive>
+    <MEXY_TacticalGear_UseModuleLabel>使用{0}</MEXY_TacticalGear_UseModuleLabel>
+    <MEXY_TacticalGear_UseModuleDesc>使用{0}。次数：{1}/{2}</MEXY_TacticalGear_UseModuleDesc>
+    <MEXY_TacticalGear_NoCharges>没有已装填次数。</MEXY_TacticalGear_NoCharges>
+    <MEXY_TacticalGear_AlreadyFull>已装填至上限。</MEXY_TacticalGear_AlreadyFull>
+    <MEXY_TacticalGear_NotEnoughReloadMaterials>装填材料不足：{0}</MEXY_TacticalGear_NotEnoughReloadMaterials>
+    <MEXY_TacticalGear_Reloaded>{0}已装填：{1}次。</MEXY_TacticalGear_Reloaded>
+    <MEXY_TacticalGear_ReloadAlreadyPending>已有战术装填任务正在等待执行。</MEXY_TacticalGear_ReloadAlreadyPending>
+    <MEXY_TacticalGear_ReloadJobStarted>正在为{0}装填 {1} 次。</MEXY_TacticalGear_ReloadJobStarted>
+    <MEXY_TacticalGear_AllReloadsFull>所有已安装的战术模块均已装填至上限。</MEXY_TacticalGear_AllReloadsFull>
+    <MEXY_TacticalGear_NoReloadMaterialsForAnyModule>没有已安装的战术模块拥有足够的装填材料。</MEXY_TacticalGear_NoReloadMaterialsForAnyModule>
+    <MEXY_TacticalGear_NoReloadCandidate>当前没有可装填的战术模块。</MEXY_TacticalGear_NoReloadCandidate>
+    <MEXY_TacticalGear_ReloadFailed>战术装填失败。</MEXY_TacticalGear_ReloadFailed>
+    <MEXY_TacticalGear_TargetOutOfRange>目标超出战术模块射程。</MEXY_TacticalGear_TargetOutOfRange>
+    <MEXY_TacticalGear_DebugFillChargesLabel>Debug：充满战术装填</MEXY_TacticalGear_DebugFillChargesLabel>
+    <MEXY_TacticalGear_DebugFillChargesDesc>立即将所有已安装的主动战术模块装填至上限。</MEXY_TacticalGear_DebugFillChargesDesc>
+    <MEXY_TacticalGear_DebugFilledCharges>已充满 {0} 个主动战术模块的装填。</MEXY_TacticalGear_DebugFilledCharges>
+    <MEXY_TacticalModule_RefractiveField_Label>屈光立场</MEXY_TacticalModule_RefractiveField_Label>
+    <MEXY_TacticalModule_RefractiveField_Description>开启后持续消耗能量，为佩戴者持续施加隐身效果。</MEXY_TacticalModule_RefractiveField_Description>
+    <MEXY_TacticalModule_Exoskeleton_Label>塑能外骨骼</MEXY_TacticalModule_Exoskeleton_Label>
+    <MEXY_TacticalModule_Exoskeleton_Description>强化佩戴者的身体机能。激活期间不会因受到攻击而减速，无法被阻挡，移动速度提高 50%，近战伤害提高 50%。</MEXY_TacticalModule_Exoskeleton_Description>
+    <MEXY_TacticalModule_MindStabilizer_Label>思维稳定器</MEXY_TacticalModule_MindStabilizer_Label>
+    <MEXY_TacticalModule_MindStabilizer_Description>稳定佩戴者的思维，压制情绪并加速思考。激活期间射击精度 +10，瞄准时间降低 50%，心情锁定为 75%。</MEXY_TacticalModule_MindStabilizer_Description>
+    <MEXY_TacticalModule_Detector_Label>侦测模块</MEXY_TacticalModule_Detector_Label>
+    <MEXY_TacticalModule_Detector_Description>每隔 0.5 秒探测周围 9 格范围，使隐形单位显形并陷入约 1 小时的眩晕。</MEXY_TacticalModule_Detector_Description>
+    <MEXY_TacticalModule_Healing_Label>治愈</MEXY_TacticalModule_Healing_Label>
+    <MEXY_TacticalModule_Healing_Description>每次使用消耗 3 个生命源质，最多装填 3 次。选中目标，走到目标身边或对自身激活，60tick 后为目标施加总计可恢复 50 点部位血量的恢复效果。</MEXY_TacticalModule_Healing_Description>
+    <MEXY_TacticalModule_Requiem_Label>安魂曲</MEXY_TacticalModule_Requiem_Label>
+    <MEXY_TacticalModule_Requiem_Description>每次使用消耗 1 个启明晶核和 2 个生命源质，最多装填 2 次。迫使目标周围敌对非机械族陷入睡眠，只有自身受到攻击才会被唤醒。</MEXY_TacticalModule_Requiem_Description>
+    <MEXY_TacticalModule_Veil_Label>帷幕</MEXY_TacticalModule_Veil_Label>
+    <MEXY_TacticalModule_Veil_Description>每次使用消耗 5 个化合燃料和 2 个标准物质单元，最多装填 3 次。选择两个点，在其间直线上制造烟幕，最大距离 20 格。</MEXY_TacticalModule_Veil_Description>
+    <MEXY_TacticalModule_Dawn_Label>晨曦</MEXY_TacticalModule_Dawn_Label>
+    <MEXY_TacticalModule_Dawn_Description>每次使用消耗 5 个日光燃料、1 个高能物质单元和 3 个标准物质单元，最多装填 2 次。制造持续约 6 小时的大范围光源，可压过异象-黑夜并使异象-夜枭显形。</MEXY_TacticalModule_Dawn_Description>
+    <MEXY_TacticalModule_Edict_Label>敕令</MEXY_TacticalModule_Edict_Label>
+    <MEXY_TacticalModule_Edict_Description>每次使用消耗 1 个启明晶核和 5 个生命源质，最多装填 2 次。选中一个敌对目标，迫使其陷入 24 小时昏迷。</MEXY_TacticalModule_Edict_Description>
+    <MEXY_TacticalModule_Omen_Label>末兆</MEXY_TacticalModule_Omen_Label>
+    <MEXY_TacticalModule_Omen_Description>每次使用消耗 1 个启明晶核、10 个生命源质和 10 个标准物质单元，最多装填 2 次。让范围内敌人随机陷入恐慌或敌我不分的狂暴状态。</MEXY_TacticalModule_Omen_Description>
+    <MEXY_TacticalModule_Skyfire_Label>天火</MEXY_TacticalModule_Skyfire_Label>
+    <MEXY_TacticalModule_Skyfire_Description>每次使用消耗 5 个日光燃料，最多装填 4 次。制造一片不会扩散的火焰，烧毁死去的尸体，阻止蹒跚怪转化。</MEXY_TacticalModule_Skyfire_Description>
+    <MEXY_TacticalModule_SustainedPlaceholder_Label>持续性占位模块</MEXY_TacticalModule_SustainedPlaceholder_Label>
+    <MEXY_TacticalModule_SustainedPlaceholder_Description>占位持续性战术模块。当前只保存编辑器配置，尚无实际运行效果。</MEXY_TacticalModule_SustainedPlaceholder_Description>
+    <MEXY_TacticalModule_ActivePlaceholder_Label>主动占位模块</MEXY_TacticalModule_ActivePlaceholder_Label>
+    <MEXY_TacticalModule_ActivePlaceholder_Description>占位主动释放型战术模块。当前只保存编辑器配置，尚无实际运行效果。</MEXY_TacticalModule_ActivePlaceholder_Description>
+    <MEXY_DroneEditor_DroneNotAllowedByCarrier>{0} &#19981;&#34987;&#24403;&#21069;&#36733;&#26426;&#20801;&#35768;&#12290;</MEXY_DroneEditor_DroneNotAllowedByCarrier>
+
+    <MEXY_GameStartDialog_VoidSignalVanguard>你的先遣队携带了远超常规探索任务的作战装备。原因已经出现在地表：虚空巨石已经苏醒，当地虚空浓度正在变得浓稠，机械族信号密度也远高于任务预估。&#10;&#10;虚空压力会在探索队周围持续积聚。一旦越过临界阈值，由此引发的扰动可能将一场重大异象拖入殖民地所在的现实。自然出现的异象活动可能释放一部分压力，为殖民地争取短暂喘息，但巨石不会长久沉寂。&#10;&#10;机械族信号同样正在监听。殖民地的电力痕迹越醒目，信号锁定得就越快。一旦锁定完成，机械部队将从本地地图边缘汇聚而来。</MEXY_GameStartDialog_VoidSignalVanguard>
+    <MEXY_VoidConcentrationThreat_Summary>虚空浓度会在苏醒的巨石周围持续攀升。机械族定位会被殖民地的电力痕迹推动。任一信号达到阈值时，都会引来一场重大威胁。</MEXY_VoidConcentrationThreat_Summary>
+    <MEXY_VoidConcentrationThreat_AlertLabel>虚空：{0} | 机械定位：{1}</MEXY_VoidConcentrationThreat_AlertLabel>
+    <MEXY_VoidConcentrationThreat_AlertDesc>两道敌意信号正在这支探索队周围收紧。&#10;&#10;虚空浓度：{0}&#10;虚空状态：{1}&#10;预计异象涌现时间：{2}&#10;&#10;机械族定位：{3}&#10;今日平均发电：{4} W&#10;预计每日定位增长：{5}&#10;预计机械族接触时间：{6}&#10;&#10;如果虚空浓度达到阈值，苏醒的巨石可能引发深层扰动，并使一场重大异象在本地区域涌现。如果机械族信号完成锁定，一支机械部队将沿着殖民地边缘逼近。</MEXY_VoidConcentrationThreat_AlertDesc>
+    <MEXY_VoidConcentrationThreat_VoidLetterTitle>最高威胁：虚空扰动</MEXY_VoidConcentrationThreat_VoidLetterTitle>
+    <MEXY_VoidConcentrationThreat_VoidLetterText>虚空浓度已经越过临界阈值。一阵剧烈扰动自苏醒的巨石扩散开来，{0} 随之涌现。&#10;&#10;殖民地正面临迫在眉睫的危险。</MEXY_VoidConcentrationThreat_VoidLetterText>
+    <MEXY_VoidConcentrationThreat_MechLetterTitle>最高威胁：机械族定位接触</MEXY_VoidConcentrationThreat_MechLetterTitle>
+    <MEXY_VoidConcentrationThreat_MechLetterText>机械族信号已经锁定殖民地的电力痕迹。机器信号在本地地图边缘汇聚，一支敌对部队正在逼近。&#10;&#10;殖民地正面临迫在眉睫的危险。</MEXY_VoidConcentrationThreat_MechLetterText>
+    <MEXY_VoidConcentrationThreat_StatusGrowing>增长中</MEXY_VoidConcentrationThreat_StatusGrowing>
+    <MEXY_VoidConcentrationThreat_StatusPaused>暂停中，剩余 {0}</MEXY_VoidConcentrationThreat_StatusPaused>
+
+</LanguageData>

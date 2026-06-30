@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MEXY_DroneTacticEditor_ForceDecayShield.label>Force Decay Shield</MEXY_DroneTacticEditor_ForceDecayShield.label>
+  <MEXY_DroneTacticEditor_ForceDecayShield.description>Selects hostile vanilla shields for force decay disruption.</MEXY_DroneTacticEditor_ForceDecayShield.description>
+  <MEXY_DroneTacticEditor_AoeHediff.label>Area Hediff Suppression</MEXY_DroneTacticEditor_AoeHediff.label>
+  <MEXY_DroneTacticEditor_AoeHediff.description>Selects hostile targets for area hediff application.</MEXY_DroneTacticEditor_AoeHediff.description>
+  <MEXY_DroneTacticEditor_IdleWanderNearOwner.label>Standby Orbit</MEXY_DroneTacticEditor_IdleWanderNearOwner.label>
+  <MEXY_DroneTacticEditor_IdleWanderNearOwner.description>Keeps the drone hovering near its owner while no higher priority tactic is active.</MEXY_DroneTacticEditor_IdleWanderNearOwner.description>
+  <MEXY_DroneTacticEditor_AutoPierceRun.label>Auto Pierce Run</MEXY_DroneTacticEditor_AutoPierceRun.label>
+  <MEXY_DroneTacticEditor_AutoPierceRun.description>Plans and executes a high speed piercing run through hostile targets.</MEXY_DroneTacticEditor_AutoPierceRun.description>
+  <MEXY_DroneTacticEditor_SustainedPierce.label>Sustained Pierce</MEXY_DroneTacticEditor_SustainedPierce.label>
+  <MEXY_DroneTacticEditor_SustainedPierce.description>Keeps pressure on a hostile target with repeated pierce passes and orbit repositioning.</MEXY_DroneTacticEditor_SustainedPierce.description>
+  <MEXY_DroneTacticEditor_MaintainPersonalShield.label>Maintain Personal Shield</MEXY_DroneTacticEditor_MaintainPersonalShield.label>
+  <MEXY_DroneTacticEditor_MaintainPersonalShield.description>Selects allied targets and refreshes their personal shield effect.</MEXY_DroneTacticEditor_MaintainPersonalShield.description>
+  <MEXY_DroneTacticEditor_MaintainOwnerInvisibility.label>Maintain Owner Invisibility</MEXY_DroneTacticEditor_MaintainOwnerInvisibility.label>
+  <MEXY_DroneTacticEditor_MaintainOwnerInvisibility.description>Keeps the drone near its owner and refreshes psychic invisibility on them.</MEXY_DroneTacticEditor_MaintainOwnerInvisibility.description>
+  <MEXY_DroneTacticEditor_AutoShieldNodeProjection.label>Auto Shield Node Projection</MEXY_DroneTacticEditor_AutoShieldNodeProjection.label>
+  <MEXY_DroneTacticEditor_AutoShieldNodeProjection.description>Automatically creates or joins nearby shield nodes for group protection.</MEXY_DroneTacticEditor_AutoShieldNodeProjection.description>
+  <MEXY_DroneTacticEditor_ManualShieldNodeProjection.label>Manual Shield Node Projection</MEXY_DroneTacticEditor_ManualShieldNodeProjection.label>
+  <MEXY_DroneTacticEditor_ManualShieldNodeProjection.description>Maintains manually assigned shield node projection behavior.</MEXY_DroneTacticEditor_ManualShieldNodeProjection.description>
+  <MEXY_DroneTacticEditor_ConstructionAssist.label>Construction Assist</MEXY_DroneTacticEditor_ConstructionAssist.label>
+  <MEXY_DroneTacticEditor_ConstructionAssist.description>Selects material-ready construction frames and positions the drone for construction beam work.</MEXY_DroneTacticEditor_ConstructionAssist.description>
+  <MEXY_DroneTacticEditor_AutoSeekBasic.label>Auto Seek Basic</MEXY_DroneTacticEditor_AutoSeekBasic.label>
+  <MEXY_DroneTacticEditor_AutoSeekBasic.description>Finds hostile targets and positions the drone at a configurable firing distance.</MEXY_DroneTacticEditor_AutoSeekBasic.description>
+  <MEXY_DroneTacticEditor_OwnerFollowAttack.label>Owner Follow Attack</MEXY_DroneTacticEditor_OwnerFollowAttack.label>
+  <MEXY_DroneTacticEditor_OwnerFollowAttack.description>Follows the owner and attacks threats relevant to the owner's combat state.</MEXY_DroneTacticEditor_OwnerFollowAttack.description>
+  <MEXY_DroneTacticEditor_GarrisonInner.label>Garrison Inner</MEXY_DroneTacticEditor_GarrisonInner.label>
+  <MEXY_DroneTacticEditor_GarrisonInner.description>Defends the owner's inner threat ring and reacts to close danger.</MEXY_DroneTacticEditor_GarrisonInner.description>
+  <MEXY_DroneTacticEditor_GarrisonOuter.label>Garrison Outer</MEXY_DroneTacticEditor_GarrisonOuter.label>
+  <MEXY_DroneTacticEditor_GarrisonOuter.description>Defends the owner's outer threat ring while keeping combat spacing.</MEXY_DroneTacticEditor_GarrisonOuter.description>
+  <MEXY_DroneTacticEditor_TendWoundedAlly.label>Tend Wounded Ally</MEXY_DroneTacticEditor_TendWoundedAlly.label>
+  <MEXY_DroneTacticEditor_TendWoundedAlly.description>Selects wounded allied targets and assigns medical execution behavior.</MEXY_DroneTacticEditor_TendWoundedAlly.description>
+</LanguageData>

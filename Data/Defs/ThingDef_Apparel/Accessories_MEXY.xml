@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ThingDef Name="MEXY_ApparelBaseNoQuality" ParentName="ApparelNoQualityBase" Abstract="true">
+        <recipeMaker Inherit="false">
+            <recipeUsers>
+                <li>Milira_SunBlastFurnace</li>
+            </recipeUsers>
+            <unfinishedThingDef>UnfinishedBelt</unfinishedThingDef>
+            <useIngredientsForColor>false</useIngredientsForColor>
+            <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+            <workSkill>Crafting</workSkill>
+            <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+            <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+            <skillRequirements>
+                <Crafting>15</Crafting>
+                <Intellectual>15</Intellectual>
+            </skillRequirements>
+            <displayPriority>1001</displayPriority>
+        </recipeMaker>
+        <tradeability>Sellable</tradeability>
+        <useHitPoints>False</useHitPoints>
+        <tickerType>Normal</tickerType>
+        <generateAllowChance>0</generateAllowChance>
+        <thingCategories>
+            <li>Milira_Apparel_Utility</li>
+        </thingCategories>
+        <techLevel>Archotech</techLevel>
+        <scatterableOnMapGen>false</scatterableOnMapGen>
+        <statBases>
+            <Mass>2</Mass>
+            <EquipDelay>0.5</EquipDelay>
+            <Flammability>0.0</Flammability>
+            <Beauty>10</Beauty>
+            <DeteriorationRate>0.0</DeteriorationRate>
+        </statBases>
+        <comps>
+        </comps>
+
+        <tradeTags></tradeTags>
+        <allowedArchonexusCount>1</allowedArchonexusCount>
+        <thingSetMakerTags>
+            <li>RewardStandardLowFreq</li>
+        </thingSetMakerTags>
+        <apparel>
+            <countsAsClothingForNudity>false</countsAsClothingForNudity>
+            <scoreOffset>4</scoreOffset>
+            <careIfWornByCorpse>false</careIfWornByCorpse>
+            <careIfDamaged>false</careIfDamaged>
+            <wearPerDay>0</wearPerDay>
+            <wornGraphicData>
+                <renderUtilityAsPack>true</renderUtilityAsPack>
+            </wornGraphicData>
+            <bodyPartGroups>
+                <li>Torso</li>
+            </bodyPartGroups>
+            <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+        </apparel>
+    </ThingDef>
+    <ThingDef Name="MEXY_ApparelBase" ParentName="MEXY_ApparelBaseNoQuality" Abstract="true">
+        <comps>
+            <li>
+                <compClass>CompQuality</compClass>
+            </li>
+        </comps>
+    </ThingDef>
+
+</Defs> 
+

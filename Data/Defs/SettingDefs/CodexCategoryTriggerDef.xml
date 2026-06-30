@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!-- 根分类「动物」用：thingCategories 包含 Animals 即匹配 -->
+    <MiliraExpandedXY.ThingCategoryTriggerDef>
+        <defName>CodexTrigger_ThingCategory_Animals</defName>
+        <label>动物（ThingCategory）</label>
+        <thingCategory>Animals</thingCategory>
+    </MiliraExpandedXY.ThingCategoryTriggerDef>
+
+    <!-- 可战斗：tradeTags 包含 AnimalFighter -->
+    <MiliraExpandedXY.TradeTagsTriggerDef>
+        <defName>CodexTrigger_TradeTag_AnimalFighter</defName>
+        <label>可战斗</label>
+        <matchTag>AnimalFighter</matchTag>
+        <inverse>false</inverse>
+    </MiliraExpandedXY.TradeTagsTriggerDef>
+
+    <!-- 可驮运：tradeTags 包含 AnimalFarm（或按需改为实际 tag） -->
+    <MiliraExpandedXY.TradeTagsTriggerDef>
+        <defName>CodexTrigger_TradeTag_AnimalFarm</defName>
+        <label>可驮运/农场动物</label>
+        <matchTag>AnimalFarm</matchTag>
+        <inverse>false</inverse>
+    </MiliraExpandedXY.TradeTagsTriggerDef>
+
+    <!-- 掠食者 -->
+    <MiliraExpandedXY.PredatorTriggerDef>
+        <defName>CodexTrigger_Predator</defName>
+        <label>掠食者</label>
+        <inverse>false</inverse>
+    </MiliraExpandedXY.PredatorTriggerDef>
+
+    <!-- 虫族 -->
+    <MiliraExpandedXY.TradeTagsTriggerDef>
+        <defName>CodexTrigger_TradeTag_AnimalInsect</defName>
+        <label>虫族</label>
+        <matchTag>AnimalInsect</matchTag>
+        <inverse>false</inverse>
+    </MiliraExpandedXY.TradeTagsTriggerDef>
+
+    <!-- 树精 -->
+    <MiliraExpandedXY.TradeTagsTriggerDef>
+        <defName>CodexTrigger_TradeTag_AnimalDryad</defName>
+        <label>树精</label>
+        <matchTag>AnimalDryad</matchTag>
+        <inverse>false</inverse>
+    </MiliraExpandedXY.TradeTagsTriggerDef>
+
+    <!-- 常见 -->
+    <MiliraExpandedXY.TradeTagsTriggerDef>
+        <defName>CodexTrigger_TradeTag_AnimalCommon</defName>
+        <label>常见</label>
+        <matchTag>AnimalCommon</matchTag>
+        <inverse>false</inverse>
+    </MiliraExpandedXY.TradeTagsTriggerDef>
+
+    <!-- 稀有 -->
+    <MiliraExpandedXY.TradeTagsTriggerDef>
+        <defName>CodexTrigger_TradeTag_AnimalUncommon</defName>
+        <label>稀有</label>
+        <matchTag>AnimalUncommon</matchTag>
+        <inverse>false</inverse>
+    </MiliraExpandedXY.TradeTagsTriggerDef>
+
+    <!-- ========== 植物 ========== -->
+    <MiliraExpandedXY.ThingCategoryTriggerDef>
+        <defName>CodexTrigger_ThingCategory_Plants</defName>
+        <label>植物（ThingCategory）</label>
+        <thingCategory>Plants</thingCategory>
+    </MiliraExpandedXY.ThingCategoryTriggerDef>
+
+    <MiliraExpandedXY.PlantSowTagsTriggerDef>
+        <defName>CodexTrigger_Plant_SowTags</defName>
+        <label>可种植</label>
+        <inverse>false</inverse>
+    </MiliraExpandedXY.PlantSowTagsTriggerDef>
+
+    <!-- inverse=true：匹配「不可种植」，用于野生植物分类排除可种植植物 -->
+    <MiliraExpandedXY.PlantSowTagsTriggerDef>
+        <defName>CodexTrigger_Plant_NotSowTags</defName>
+        <label>不可种植</label>
+        <inverse>true</inverse>
+    </MiliraExpandedXY.PlantSowTagsTriggerDef>
+
+    <MiliraExpandedXY.PlantHumanFoodTriggerDef>
+        <defName>CodexTrigger_Plant_HumanFood</defName>
+        <label>可食用</label>
+        <inverse>false</inverse>
+    </MiliraExpandedXY.PlantHumanFoodTriggerDef>
+
+    <MiliraExpandedXY.PlantWildTriggerDef>
+        <defName>CodexTrigger_Plant_Wild</defName>
+        <label>野生植物</label>
+        <inverse>false</inverse>
+    </MiliraExpandedXY.PlantWildTriggerDef>
+
+    <MiliraExpandedXY.PlantTreeTriggerDef>
+        <defName>CodexTrigger_Plant_Tree</defName>
+        <label>树木</label>
+        <inverse>false</inverse>
+    </MiliraExpandedXY.PlantTreeTriggerDef>
+
+    <MiliraExpandedXY.PlantPurposeTriggerDef>
+        <defName>CodexTrigger_Plant_Purpose_Beauty</defName>
+        <label>观赏</label>
+        <purpose>Beauty</purpose>
+        <inverse>false</inverse>
+    </MiliraExpandedXY.PlantPurposeTriggerDef>
+
+    <MiliraExpandedXY.PlantPurposeTriggerDef>
+        <defName>CodexTrigger_Plant_Purpose_Misc</defName>
+        <label>特殊</label>
+        <purpose>Misc</purpose>
+        <inverse>false</inverse>
+    </MiliraExpandedXY.PlantPurposeTriggerDef>
+
+    <MiliraExpandedXY.PlantCaveTriggerDef>
+        <defName>CodexTrigger_Plant_Cave</defName>
+        <label>洞穴植物</label>
+        <inverse>false</inverse>
+    </MiliraExpandedXY.PlantCaveTriggerDef>
+
+    <!-- inverse=true：匹配「非树桩」，用于植物根分类排除树桩 -->
+    <MiliraExpandedXY.PlantStumpTriggerDef>
+        <defName>CodexTrigger_Plant_NotStump</defName>
+        <label>非树桩</label>
+        <inverse>true</inverse>
+    </MiliraExpandedXY.PlantStumpTriggerDef>
+
+    <!-- ========== 基因 ========== -->
+    <MiliraExpandedXY.GeneDefTriggerDef>
+        <defName>CodexTrigger_GeneDef</defName>
+        <label>基因</label>
+        <inverse>false</inverse>
+    </MiliraExpandedXY.GeneDefTriggerDef>
+
+</Defs>

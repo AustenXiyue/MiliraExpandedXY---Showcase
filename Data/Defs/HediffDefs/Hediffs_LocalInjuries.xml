@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!-- Soft tissue damage from extreme solar heat erosion -->
+    <HediffDef ParentName="InjuryBase">
+        <defName>SolarAblation</defName>
+        <label>Solar Ablation</label>
+        <labelNoun>body tissue ablated</labelNoun>
+        <description>Body tissue ablated by extreme heat exposure.</description>
+        <comps>
+            <li Class="HediffCompProperties_TendDuration">
+                <labelTendedWell>treated</labelTendedWell>
+                <labelTendedWellInner>dressed</labelTendedWellInner>
+                <labelSolidTendedWell>stabilized</labelSolidTendedWell>
+            </li>
+            <li Class="HediffCompProperties_Infecter">
+                <infectionChance>0.5</infectionChance>
+            </li>
+            <li Class="HediffCompProperties_GetsPermanent">
+                <permanentLabel>Body tissue ablated</permanentLabel>
+            </li>
+        </comps>
+        <injuryProps>
+            <painPerSeverity>0.02</painPerSeverity>
+            <averagePainPerSeverityPermanent>0.01</averagePainPerSeverityPermanent>
+            <bleedRate>0.01</bleedRate>
+            <canMerge>true</canMerge>
+            <destroyedLabel>dissolved</destroyedLabel>
+            <destroyedOutLabel>dissolved away</destroyedOutLabel>
+        </injuryProps>
+    </HediffDef>
+
+    <!-- Hard tissue damage from thermal fracture -->
+    <HediffDef ParentName="InjuryBase">
+        <defName>MeltFracture</defName>
+        <label>melt fracture</label>
+        <labelNoun>a melt fracture wound</labelNoun>
+        <description>Solid tissue melted by overheating.</description>
+        <comps>
+            <li Class="HediffCompProperties_TendDuration">
+                <labelTendedWell>fixated</labelTendedWell>
+                <labelTendedWellInner>set</labelTendedWellInner>
+                <labelSolidTendedWell>stabilized</labelSolidTendedWell>
+            </li>
+            <li Class="HediffCompProperties_GetsPermanent">
+                <permanentLabel>permanent thermal fracture</permanentLabel>
+            </li>
+        </comps>
+        <injuryProps>
+            <painPerSeverity>0.02</painPerSeverity>
+            <averagePainPerSeverityPermanent>0.01</averagePainPerSeverityPermanent>
+            <destroyedLabel>collapsed</destroyedLabel>
+            <destroyedOutLabel>collapsed away</destroyedOutLabel>
+        </injuryProps>
+    </HediffDef>
+
+    <HediffDef ParentName="InjuryBase">
+        <defName>MEXY_DecayEnergyInjury</defName>
+        <label>decay energy trauma</label>
+        <labelNoun>decay energy trauma</labelNoun>
+        <description>Tissue destabilized by force-field decay energy.</description>
+        <comps>
+            <li Class="HediffCompProperties_TendDuration">
+                <labelTendedWell>stabilized</labelTendedWell>
+                <labelTendedWellInner>stabilized</labelTendedWellInner>
+                <labelSolidTendedWell>stabilized</labelSolidTendedWell>
+            </li>
+            <li Class="HediffCompProperties_GetsPermanent">
+                <permanentLabel>permanent decay trauma</permanentLabel>
+            </li>
+        </comps>
+        <injuryProps>
+            <painPerSeverity>0.018</painPerSeverity>
+            <averagePainPerSeverityPermanent>0.01</averagePainPerSeverityPermanent>
+            <bleedRate>0.005</bleedRate>
+            <canMerge>true</canMerge>
+            <destroyedLabel>destabilized</destroyedLabel>
+            <destroyedOutLabel>destabilized away</destroyedOutLabel>
+        </injuryProps>
+    </HediffDef>
+
+    <HediffDef ParentName="InjuryBase">
+        <defName>MEXY_RiftEdge_EdgeInjury</defName>
+        <label>rift edge wound</label>
+        <labelNoun>rift edge wound</labelNoun>
+        <description>Tissue split by a rift edge blade.</description>
+        <comps>
+            <li Class="HediffCompProperties_TendDuration">
+                <labelTendedWell>bound</labelTendedWell>
+                <labelTendedWellInner>bound</labelTendedWellInner>
+                <labelSolidTendedWell>stabilized</labelSolidTendedWell>
+            </li>
+            <li Class="HediffCompProperties_Infecter">
+                <infectionChance>0.5</infectionChance>
+            </li>
+            <li Class="HediffCompProperties_GetsPermanent">
+                <permanentLabel>permanent rift cut</permanentLabel>
+            </li>
+        </comps>
+        <injuryProps>
+            <painPerSeverity>0.02</painPerSeverity>
+            <averagePainPerSeverityPermanent>0.01</averagePainPerSeverityPermanent>
+            <bleedRate>0.02</bleedRate>
+            <canMerge>true</canMerge>
+            <destroyedLabel>severed</destroyedLabel>
+            <destroyedOutLabel>severed off</destroyedOutLabel>
+        </injuryProps>
+    </HediffDef>
+
+
+</Defs>

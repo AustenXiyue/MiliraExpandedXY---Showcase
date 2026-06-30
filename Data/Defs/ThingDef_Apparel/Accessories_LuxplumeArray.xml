@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ThingDef ParentName="MEXY_ApparelBaseNoQuality">
+        <defName>MEXY_Luxplume_Array_Prototype</defName>
+        <label>Luxplume Array Prototype</label>
+        <description>A wing-mimicking psionic apparatus crafted from psi‐conductive and dense materials, allowing the user to channel psionic energy with greater stability and precision.  
+The Luxplume Array grants four basic abilities by default; advanced skills unlock when equipped with a Milira melee weapon:  
+    • Lance  
+    • Greatsword  
+    • Blade  
+    • Spear  
+    • Scythe  
+    • Hammer</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Apparel/LuxplumeArrayProto</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <costList>
+            <MEXY_GravilatticeAlloy>25</MEXY_GravilatticeAlloy>
+        </costList>
+        <statBases>
+            <WorkToMake>12500</WorkToMake>
+        </statBases>
+        <recipeMaker>
+            <recipeUsers Inherit="false">
+                <li>Milira_UniversalBench</li>
+            </recipeUsers>
+            <researchPrerequisite>MEXY_SmartMaterials</researchPrerequisite>
+            <skillRequirements Inherit="false">
+                <Crafting>5</Crafting>
+                <Intellectual>10</Intellectual>
+            </skillRequirements>
+        </recipeMaker>
+        <comps>
+            <li Class="MiliraExpandedXY.Apparels.CompProperties_ApparelAttachAbility">
+                <defaultAbilities>
+                    <li>MEXY_BurstMove_LuxPlume_Advanced</li>
+                    <li>MEXY_RoundSlash_LuxPlume_Advanced</li>
+                </defaultAbilities>
+                <specialEntries></specialEntries>
+            </li>
+        </comps>
+        <apparel>
+            <layers>
+                <li>MEXY_Luxplume_Array</li>
+            </layers>
+        </apparel>
+    </ThingDef>
+
+
+
+    <ThingDef ParentName="MEXY_ApparelBaseNoQuality">
+        <defName>MEXY_Luxplume_Array</defName>
+        <label>Luxplume Array</label>
+        <description>A wing-mimicking psionic apparatus crafted from psi‐conductive and dense materials, allowing the user to channel psionic energy with greater stability and precision.  
+    The Luxplume Array grants four basic abilities by default; advanced skills unlock when equipped with a Milira melee weapon:  
+    • Lance  
+    • Greatsword  
+    • Blade  
+    • Spear  
+    • Scythe  
+    • Hammer</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Apparel/LuxplumeArray</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <costList>
+            <MEXY_GravilatticeAlloy>50</MEXY_GravilatticeAlloy>
+            <MEXY_Luxplume_Array_Prototype>1</MEXY_Luxplume_Array_Prototype>
+            <ComponentSpacer>5</ComponentSpacer>
+            <MEXY_PsycholuxCrystal>3</MEXY_PsycholuxCrystal>
+        </costList>
+        <recipeMaker>
+            <researchPrerequisite>MEXY_ShapedEnergyField</researchPrerequisite>
+        </recipeMaker>
+
+        <statBases>
+            <WorkToMake>25000</WorkToMake>
+        </statBases>
+        <comps>
+            <li Class="MiliraExpandedXY.Apparels.CompProperties_ApparelAttachAbility">
+
+                <defaultAbilities>
+                    <li>MEXY_BurstMove_LuxPlume_Advanced</li>
+                    <li>MEXY_RoundSlash_LuxPlume_Advanced</li>
+                    <li>MEXY_BurstEnergy_LuxPlume_Advanced</li>
+                    <li>MEXY_Base_Luxplume_Skyfaller</li>
+                </defaultAbilities>
+
+                <specialEntries>
+                    <li>
+                        <weaponDef>Milira_Spear</weaponDef>
+                        <abilityDefs>
+                            <li>MEXY_Spear_LuxPlume</li>
+                            <li>MEXY_Spear_LuxPlume_Advanced</li>
+                        </abilityDefs>
+                    </li>
+                    <li>
+                        <weaponDef>Milira_Sickle</weaponDef>
+                        <abilityDefs>
+                            <li>MEXY_ScytheSlash_LuxPlume</li>
+                            <li>MEXY_ScytheChain_LuxPlume</li>
+                        </abilityDefs>
+                    </li>
+                    <li>
+                        <weaponDef>Milira_SingleHandblade</weaponDef>
+                        <abilityDefs>
+                            <li>MEXY_BladeSlash_LuxPlume</li>
+                            <li>MEXY_BladeLuxAdv_LuxPlume</li>
+                        </abilityDefs>
+                    </li>
+                    <li>
+                        <weaponDef>Milira_Hammer</weaponDef>
+                        <abilityDefs>
+                            <li>MEXY_Hammer_LuxPlume</li>
+                            <li>MEXY_Hammer_LuxPlumeAdvanced</li>
+                        </abilityDefs>
+                    </li>
+                    <li>
+                        <weaponDef>Milira_Lance</weaponDef>
+                        <abilityDefs>
+                            <li>MEXY_LanceVolly_LuxPlume</li>
+                            <li>MEXY_LanceCharge_LuxPlume</li>
+                        </abilityDefs>
+                    </li>
+                    <li>
+                        <weaponDef>Milira_TwoHandSword</weaponDef>
+                        <abilityDefs>
+                            <li>MEXY_GreatSword_LuxPlume</li>
+                            <li>MEXY_GreatSword_LuxPlumeAdvanced</li>
+                        </abilityDefs>
+                    </li>
+                    <li>
+                        <weaponDef>MEXY_RiftEdge</weaponDef>
+                        <abilityDefs>
+                            <li>MEXY_RiftEdgeScreenSlash_LuxPlume</li>
+                        </abilityDefs>
+                    </li>
+                </specialEntries>
+            </li>
+        </comps>
+        <apparel>
+            <layers>
+                <li>MEXY_Luxplume_Array</li>
+            </layers>
+        </apparel>
+    </ThingDef>
+
+</Defs> 
+

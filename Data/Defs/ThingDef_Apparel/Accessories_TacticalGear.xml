@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="MEXY_ApparelBaseNoQuality">
+        <defName>MEXY_IntegratedTacticalGear_Apparel</defName>
+        <label>integrated tactical gear</label>
+        <description>A wearable tactical equipment interface. This placeholder stores sustained and active tactical module configuration for the tactical gear editor.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Equipment/Tactic/IntegratedTacticalGear_south</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>2</drawSize>
+            <drawOffset>(0,0,0.2)</drawOffset>
+        </graphicData>
+        <recipeMaker>
+            <recipeUsers Inherit="false">
+                <li>Milira_SunBlastFurnace</li>
+            </recipeUsers>
+            <effectWorking></effectWorking>
+            <soundWorking></soundWorking>
+            <skillRequirements Inherit="false">
+                <Crafting>8</Crafting>
+                <Intellectual>8</Intellectual>
+            </skillRequirements>
+        </recipeMaker>
+        <costList>
+            <Milira_SplendidSteel>120</Milira_SplendidSteel>
+            <Milira_SunPlateSteel>8</Milira_SunPlateSteel>
+            <MEXY_GravilatticeAlloy>10</MEXY_GravilatticeAlloy>
+            <Milira_SolarCrystal>2</Milira_SolarCrystal>
+            <ComponentIndustrial>6</ComponentIndustrial>
+            <ComponentSpacer>1</ComponentSpacer>
+        </costList>
+        <statBases>
+            <WorkToMake>8000</WorkToMake>
+        </statBases>
+        <apparel>
+            <wornGraphicPath>MiliraExpandedXY/Equipment/Tactic/IntegratedTacticalGear</wornGraphicPath>
+            <wornGraphicData>
+                <renderUtilityAsPack>true</renderUtilityAsPack>
+                <north>
+                    <offset>(0, 0)</offset>
+                    <scale>(2, 2)</scale>
+                </north>
+                <south>
+                    <offset>(0, 0)</offset>
+                    <scale>(2, 2)</scale>
+                </south>
+                <east>
+                    <offset>(0, 0)</offset>
+                    <scale>(2, 2)</scale>
+                </east>
+                <west>
+                    <offset>(0, 0)</offset>
+                    <scale>(2, 2)</scale>
+                </west>
+            </wornGraphicData>
+            <layers>
+                <li>MEXY_IntegratedTacticalGear</li>
+            </layers>
+        </apparel>
+        <comps>
+            <li>
+                <compClass>CompQuality</compClass>
+            </li>
+            <li Class="MiliraExpandedXY.Drone.Carrier.CompProperties_TacticalGearApparel">
+                <maxEnergy>500</maxEnergy>
+            </li>
+        </comps>
+    </ThingDef>
+
+</Defs>

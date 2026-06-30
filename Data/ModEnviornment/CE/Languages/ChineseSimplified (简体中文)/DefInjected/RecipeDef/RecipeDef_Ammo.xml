@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <MakeAmmo_SolarisMatterCell.label>制作恒星物质单元</MakeAmmo_SolarisMatterCell.label>
+    <MakeAmmo_SolarisMatterCell.description>制作恒星物质单元</MakeAmmo_SolarisMatterCell.description>
+    <MakeAmmo_SolarisMatterCell.jobString>正在制作恒星物质单元。</MakeAmmo_SolarisMatterCell.jobString>
+
+    <MakeAmmo_SolarisMatterCellEMP.label>制作恒星物质单元-EMP</MakeAmmo_SolarisMatterCellEMP.label>
+    <MakeAmmo_SolarisMatterCellEMP.description>制作恒星物质单元-EMP</MakeAmmo_SolarisMatterCellEMP.description>
+    <MakeAmmo_SolarisMatterCellEMP.jobString>正在制作恒星物质单元-EMP。</MakeAmmo_SolarisMatterCellEMP.jobString>
+
+    <MakeAmmo_SolarisMatterCellOverload.label>制作恒星物质单元-过载</MakeAmmo_SolarisMatterCellOverload.label>
+    <MakeAmmo_SolarisMatterCellOverload.description>制作恒星物质单元-过载</MakeAmmo_SolarisMatterCellOverload.description>
+    <MakeAmmo_SolarisMatterCellOverload.jobString>正在制作恒星物质单元-过载。</MakeAmmo_SolarisMatterCellOverload.jobString>
+
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <MEXY_PlanetaryExtractor_ModeAuto>Mode: Full auto</MEXY_PlanetaryExtractor_ModeAuto>
+  <MEXY_PlanetaryExtractor_ModeManual>Mode: Operated by {0}</MEXY_PlanetaryExtractor_ModeManual>
+  <MEXY_PlanetaryExtractor_SpeedPercent>Extraction speed: {0}%</MEXY_PlanetaryExtractor_SpeedPercent>
+  <MEXY_PlanetaryExtractor_OutputPerDay>Expected output: {0}/day</MEXY_PlanetaryExtractor_OutputPerDay>
+  <MEXY_PlanetaryExtractor_Progress>Current cycle progress: {0}%</MEXY_PlanetaryExtractor_Progress>
+</LanguageData>

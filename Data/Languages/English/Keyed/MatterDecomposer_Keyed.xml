@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <MEXY_MatterDecomposer_Stored>Stored matter units: {0}/{1}</MEXY_MatterDecomposer_Stored>
+  <MEXY_MatterDecomposer_EjectLabel>Eject whole units</MEXY_MatterDecomposer_EjectLabel>
+  <MEXY_MatterDecomposer_EjectDesc>Eject all integer standard matter units from internal storage. Fractional remainder stays inside.</MEXY_MatterDecomposer_EjectDesc>
+  <MEXY_MatterDecomposer_Ejected>Ejected {0} standard matter unit(s).</MEXY_MatterDecomposer_Ejected>
+  <MEXY_MatterDecomposer_NoWholeUnits>No whole standard matter units available to eject.</MEXY_MatterDecomposer_NoWholeUnits>
+  <MEXY_MatterDecomposer_CycleProgress>Current decomposition cycle: {0} ({1}s remaining)</MEXY_MatterDecomposer_CycleProgress>
+  <MEXY_MatterDecomposer_ContentsTab>Contents</MEXY_MatterDecomposer_ContentsTab>
+  <MEXY_MatterDecomposer_StoredIngredients>Stored ingredients</MEXY_MatterDecomposer_StoredIngredients>
+  <MEXY_MatterDecomposer_Eject>Eject</MEXY_MatterDecomposer_Eject>
+  <MEXY_MatterDecomposer_GizmoIdle>Matter decomposer idle</MEXY_MatterDecomposer_GizmoIdle>
+  <MEXY_MatterDecomposer_GizmoCurrent>Decomposing: {0}</MEXY_MatterDecomposer_GizmoCurrent>
+  <MEXY_MatterDecomposer_GizmoQueued>Next: {0} x{1}</MEXY_MatterDecomposer_GizmoQueued>
+  <MEXY_MatterDecomposer_GizmoThreshold>Threshold</MEXY_MatterDecomposer_GizmoThreshold>
+  <MEXY_MatterDecomposer_GizmoThresholdTooltip>Set the target map stock threshold. Current: {0}.</MEXY_MatterDecomposer_GizmoThresholdTooltip>
+  <MEXY_MatterDecomposer_GizmoInactive>Inactive</MEXY_MatterDecomposer_GizmoInactive>
+  <MEXY_MatterDecomposer_GizmoNoIngredient>No ingredient</MEXY_MatterDecomposer_GizmoNoIngredient>
+  <MEXY_MatterDecomposer_GizmoProgress>Decomposition {0}</MEXY_MatterDecomposer_GizmoProgress>
+  <MEXY_MatterDecomposer_GizmoStorage>Stored {0}/{1}</MEXY_MatterDecomposer_GizmoStorage>
+  <MEXY_MatterDecomposer_GizmoMapStockWithThreshold>Map stock {0}/{1}</MEXY_MatterDecomposer_GizmoMapStockWithThreshold>
+  <MEXY_MatterDecomposer_GizmoMapStockNoThreshold>Map stock {0}/--</MEXY_MatterDecomposer_GizmoMapStockNoThreshold>
+  <MEXY_MatterDecomposer_StockThresholdInspect>Standard matter stock threshold: {0}</MEXY_MatterDecomposer_StockThresholdInspect>
+  <MEXY_MatterDecomposer_StockThresholdPaused>Paused: map standard matter stock has reached threshold.</MEXY_MatterDecomposer_StockThresholdPaused>
+  <MEXY_MatterDecomposer_StockThresholdGizmoDesc>Pause decomposition when total standard matter on this map reaches the threshold. Current: {0}. Status: {1}.</MEXY_MatterDecomposer_StockThresholdGizmoDesc>
+  <MEXY_MatterDecomposer_StockThresholdDisabled>disabled</MEXY_MatterDecomposer_StockThresholdDisabled>
+  <MEXY_MatterDecomposer_StockThresholdStatusPaused>paused</MEXY_MatterDecomposer_StockThresholdStatusPaused>
+  <MEXY_MatterDecomposer_StockThresholdStatusActive>active</MEXY_MatterDecomposer_StockThresholdStatusActive>
+  <MEXY_MatterDecomposer_StockThresholdDisable>Disable stock threshold</MEXY_MatterDecomposer_StockThresholdDisable>
+  <MEXY_MatterDecomposer_StockThresholdSet>Set threshold: {0}</MEXY_MatterDecomposer_StockThresholdSet>
+  <MEXY_MatterDecomposer_StockThresholdIncrease>Increase by {0} (to {1})</MEXY_MatterDecomposer_StockThresholdIncrease>
+  <MEXY_MatterDecomposer_StockThresholdDecrease>Decrease by {0} (to {1})</MEXY_MatterDecomposer_StockThresholdDecrease>
+  <MEXY_MatterDecomposer_RecipeLabel>Decompose: {0}</MEXY_MatterDecomposer_RecipeLabel>
+  <MEXY_MatterDecomposer_RecipeDesc>Decompose {0} into internal standard matter units based on value conversion.</MEXY_MatterDecomposer_RecipeDesc>
+  <MEXY_MatterDecomposer_RecipeJob>decomposing {0}.</MEXY_MatterDecomposer_RecipeJob>
+  <MEXY_MatterRecomposer_RecipeLabel>Recompose: {0}</MEXY_MatterRecomposer_RecipeLabel>
+  <MEXY_MatterRecomposer_RecipeDesc>Recompose {0} using standard matter units (20% conversion loss applied).</MEXY_MatterRecomposer_RecipeDesc>
+  <MEXY_MatterRecomposer_RecipeJob>recomposing {0}.</MEXY_MatterRecomposer_RecipeJob>
+  <MEXY_LifeEssenceExtractor_Stored>Stored life essence: {0}/{1}</MEXY_LifeEssenceExtractor_Stored>
+  <MEXY_LifeEssenceExtractor_Pending>Queued nutrition: {0}</MEXY_LifeEssenceExtractor_Pending>
+  <MEXY_LifeEssenceExtractor_CycleProgress>Current conversion cycle: {0} ({1}s remaining)</MEXY_LifeEssenceExtractor_CycleProgress>
+  <MEXY_LifeEssenceExtractor_ContentsTab>Contents</MEXY_LifeEssenceExtractor_ContentsTab>
+  <MEXY_LifeEssenceExtractor_StoredIngredients>Stored ingredients</MEXY_LifeEssenceExtractor_StoredIngredients>
+  <MEXY_LifeEssenceExtractor_LifeEssence>Life essence</MEXY_LifeEssenceExtractor_LifeEssence>
+  <MEXY_LifeEssenceExtractor_LifeEssenceStored>Life essence: {0} (queued nutrition: {1})</MEXY_LifeEssenceExtractor_LifeEssenceStored>
+  <MEXY_LifeEssenceExtractor_Eject>Eject</MEXY_LifeEssenceExtractor_Eject>
+  <MEXY_LifeEssenceExtractor_EjectLabel>Eject life essence</MEXY_LifeEssenceExtractor_EjectLabel>
+  <MEXY_LifeEssenceExtractor_EjectDesc>Eject all whole life essence units stored inside the extractor. Fractional life essence stays inside.</MEXY_LifeEssenceExtractor_EjectDesc>
+  <MEXY_LifeEssenceExtractor_GizmoIdle>Life essence extractor idle</MEXY_LifeEssenceExtractor_GizmoIdle>
+  <MEXY_LifeEssenceExtractor_GizmoCurrent>Converting: {0}</MEXY_LifeEssenceExtractor_GizmoCurrent>
+  <MEXY_LifeEssenceExtractor_GizmoQueued>Next: {0} x{1}</MEXY_LifeEssenceExtractor_GizmoQueued>
+  <MEXY_LifeEssenceExtractor_GizmoPendingSourceUnknown>stored nutrition</MEXY_LifeEssenceExtractor_GizmoPendingSourceUnknown>
+  <MEXY_LifeEssenceExtractor_GizmoThreshold>Threshold</MEXY_LifeEssenceExtractor_GizmoThreshold>
+  <MEXY_LifeEssenceExtractor_GizmoThresholdTooltip>Set the target map stock threshold. Current: {0}.</MEXY_LifeEssenceExtractor_GizmoThresholdTooltip>
+  <MEXY_LifeEssenceExtractor_GizmoInactive>Inactive</MEXY_LifeEssenceExtractor_GizmoInactive>
+  <MEXY_LifeEssenceExtractor_GizmoNoIngredient>No ingredient</MEXY_LifeEssenceExtractor_GizmoNoIngredient>
+  <MEXY_LifeEssenceExtractor_GizmoProgress>Extraction {0}</MEXY_LifeEssenceExtractor_GizmoProgress>
+  <MEXY_LifeEssenceExtractor_GizmoStorage>Stored {0}/{1}</MEXY_LifeEssenceExtractor_GizmoStorage>
+  <MEXY_LifeEssenceExtractor_GizmoMapStockWithThreshold>Map stock {0}/{1}</MEXY_LifeEssenceExtractor_GizmoMapStockWithThreshold>
+  <MEXY_LifeEssenceExtractor_GizmoMapStockNoThreshold>Map stock {0}/--</MEXY_LifeEssenceExtractor_GizmoMapStockNoThreshold>
+  <MEXY_LifeEssenceExtractor_Ejected>Ejected {0} life essence unit(s).</MEXY_LifeEssenceExtractor_Ejected>
+  <MEXY_LifeEssenceExtractor_NoWholeUnits>No whole life essence units available to eject.</MEXY_LifeEssenceExtractor_NoWholeUnits>
+  <MEXY_LifeEssenceExtractor_StockThresholdInspect>Life essence stock threshold: {0}</MEXY_LifeEssenceExtractor_StockThresholdInspect>
+  <MEXY_LifeEssenceExtractor_StockThresholdPaused>Paused: map life essence stock has reached threshold.</MEXY_LifeEssenceExtractor_StockThresholdPaused>
+  <MEXY_LifeEssenceExtractor_StockThresholdGizmoLabel>Set stock threshold</MEXY_LifeEssenceExtractor_StockThresholdGizmoLabel>
+  <MEXY_LifeEssenceExtractor_StockThresholdGizmoDesc>Pause conversion when total life essence on this map reaches the threshold. Current: {0}. Status: {1}.</MEXY_LifeEssenceExtractor_StockThresholdGizmoDesc>
+  <MEXY_LifeEssenceExtractor_StockThresholdDisabled>disabled</MEXY_LifeEssenceExtractor_StockThresholdDisabled>
+  <MEXY_LifeEssenceExtractor_StockThresholdStatusPaused>paused</MEXY_LifeEssenceExtractor_StockThresholdStatusPaused>
+  <MEXY_LifeEssenceExtractor_StockThresholdStatusActive>active</MEXY_LifeEssenceExtractor_StockThresholdStatusActive>
+  <MEXY_LifeEssenceExtractor_StockThresholdDisable>Disable stock threshold</MEXY_LifeEssenceExtractor_StockThresholdDisable>
+  <MEXY_LifeEssenceExtractor_StockThresholdSet>Set threshold: {0}</MEXY_LifeEssenceExtractor_StockThresholdSet>
+  <MEXY_LifeEssenceExtractor_StockThresholdIncrease>Increase by {0} (to {1})</MEXY_LifeEssenceExtractor_StockThresholdIncrease>
+  <MEXY_LifeEssenceExtractor_StockThresholdDecrease>Decrease by {0} (to {1})</MEXY_LifeEssenceExtractor_StockThresholdDecrease>
+  <MEXY_LifeEssenceExtractor_MemoryTab>Memory</MEXY_LifeEssenceExtractor_MemoryTab>
+  <MEXY_LifeEssenceExtractor_MemoryExtract>Extract</MEXY_LifeEssenceExtractor_MemoryExtract>
+  <MEXY_LifeEssenceExtractor_MemoryToggleAll>All / none</MEXY_LifeEssenceExtractor_MemoryToggleAll>
+  <MEXY_LifeEssenceExtractor_NoMemorySelected>No stored skill memory selected.</MEXY_LifeEssenceExtractor_NoMemorySelected>
+  <MEXY_LifeEssenceExtractor_NoMemoryToExtract>No selected skill memory is available to extract.</MEXY_LifeEssenceExtractor_NoMemoryToExtract>
+  <MEXY_LifeEssenceExtractor_MemoryExtracted>Extracted {0}.</MEXY_LifeEssenceExtractor_MemoryExtracted>
+  <MEXY_StandardMemoryStorageUnit_StoredMemories>Stored memories</MEXY_StandardMemoryStorageUnit_StoredMemories>
+  <MEXY_StandardMemoryStorageUnit_MemoryLine>{0}: {1} XP</MEXY_StandardMemoryStorageUnit_MemoryLine>
+  <MEXY_StandardMemoryStorageUnit_NoStoredMemory>No stored skill memory.</MEXY_StandardMemoryStorageUnit_NoStoredMemory>
+  <MEXY_StandardMemoryStorageUnit_NoSkillTarget>Cannot use: target has no skills.</MEXY_StandardMemoryStorageUnit_NoSkillTarget>
+  <MEXY_StandardMemoryStorageUnit_Use>Use {0}</MEXY_StandardMemoryStorageUnit_Use>
+  <MEXY_StandardMemoryStorageUnit_Applied>Applied {0} to {1}.</MEXY_StandardMemoryStorageUnit_Applied>
+  <MEXY_StandardMemoryStorageUnit_SkippedDisabled>Skipped {0} disabled skill memory entry/entries for {1}.</MEXY_StandardMemoryStorageUnit_SkippedDisabled>
+</LanguageData>

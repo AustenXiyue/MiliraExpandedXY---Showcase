@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef Abstract="True" ParentName="MoteBase" Name="MEXY_MoteBase_HighLayer">
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/Blank</texPath>
+            <renderQueue>3200</renderQueue>
+        </graphicData>
+    </ThingDef>
+  
+    <!-- 投枪蓄力 -->
+    <ThingDef ParentName="MEXY_MoteBase_HighLayer">
+        <defName>MEXY_TEST_SPEAR_CHARGE</defName>
+        <thingClass>MiliraExpandedXY.Effects.ProjectileLauncher_Mote</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <drawOffscreen>true</drawOffscreen>
+        <mote>
+            <fadeInTime>0.32</fadeInTime>
+            <growthRate>0.08</growthRate>
+        </mote>
+        <graphicData>
+            <texPath>Milira/Effect/Spear_Effect</texPath>
+            <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+            <drawSize>8.0</drawSize>
+            <drawOffset>(0,0,0)</drawOffset>
+            <shaderType>MoteGlow</shaderType>
+        </graphicData>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_MoteBase_HighLayer">
+        <defName>MEXY_TEST_GS_CHARGE</defName>
+        <thingClass>MiliraExpandedXY.Effects.ProjectileLauncher_Mote</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <mote>
+            <fadeInTime>0.32</fadeInTime>
+            <growthRate>0.08</growthRate>
+        </mote>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/GreatSwordEffect</texPath>
+            <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+            <drawSize>(4,8)</drawSize>
+            <drawOffset>(0,0,0)</drawOffset>
+            <shaderType>MoteGlow</shaderType>
+        </graphicData>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_MoteBase_HighLayer">
+        <defName>MEXY_TEST_GSLaser_CHARGE</defName>
+        <thingClass>MiliraExpandedXY.Effects.ProjectileLauncher_Mote</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <mote>
+            <fadeInTime>0.32</fadeInTime>
+            <growthRate>0.08</growthRate>
+        </mote>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/GreatSwordEffect</texPath>
+            <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+            <drawSize>(4,8)</drawSize>
+            <drawOffset>(0,0,0)</drawOffset>
+            <shaderType>MoteGlow</shaderType>
+        </graphicData>
+    </ThingDef>
+
+  
+    <ThingDef ParentName="MEXY_MoteBase_HighLayer">
+        <defName>MEXY_TEST_Hammer_CHARGE</defName>
+        <thingClass>MiliraExpandedXY.Effects.ProjectileLauncher_Mote</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <mote>
+            <fadeInTime>0.32</fadeInTime>
+            <growthRate>0.08</growthRate>
+        </mote>
+        <graphicData>
+            <texPath>Milira/Effect/Hammer_Effect</texPath>
+            <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+            <drawSize>(4,8)</drawSize>
+            <drawOffset>(0,0,0)</drawOffset>
+            <shaderType>MoteGlow</shaderType>
+        </graphicData>
+    </ThingDef>
+
+
+  
+
+    <ThingDef ParentName="MEXY_MoteBase_HighLayer">
+        <defName>MEXY_Mote_ExplosionGenerator</defName>
+        <thingClass>MiliraExpandedXY.Effects.ExplosionGenerator_MoteAttached</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <mote>
+            <fadeInTime>0</fadeInTime>
+            <solidTime>0</solidTime>
+            <growthRate>0</growthRate>
+        </mote>
+    </ThingDef>
+  
+    <ThingDef ParentName="MEXY_MoteBase_HighLayer">
+        <defName>MEXY_Mote_DelayedDetonation</defName>
+        <thingClass>MiliraExpandedXY.Effects.DelayedDetonation_MoteAttached</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <mote>
+            <fadeInTime>0</fadeInTime>
+            <solidTime>0</solidTime>
+            <growthRate>0</growthRate>
+        </mote>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_MoteBase_HighLayer">
+        <defName>MEXY_Mote_SolarisExplosionWarmup</defName>
+        <thingClass>MiliraExpandedXY.SolarisExplosionWarmup_Mote</thingClass>
+        <altitudeLayer>MetaOverlays</altitudeLayer>
+        <drawOffscreen>false</drawOffscreen>
+        <mote>
+            <fadeInTime>0</fadeInTime>
+            <solidTime>99999</solidTime>
+            <growthRate>0</growthRate>
+        </mote>
+        <graphicData>
+            <renderQueue>8900</renderQueue>
+            <graphicClass>Graphic_Mote</graphicClass>
+            <texPath>Things/Mote/Black</texPath>
+            <shaderType>BlackHolePullTest</shaderType>
+            <shaderParameters>
+                <_Strength>-0.2</_Strength>
+                <_Radius>0.5</_Radius>
+                <_HoleSize>0.01</_HoleSize>
+                <_EdgeFade>0.1</_EdgeFade>
+            </shaderParameters>
+            <drawSize>1.0</drawSize>
+        </graphicData>
+    </ThingDef>
+    <ThingDef ParentName="MoteBase">
+        <defName>MEXY_Mote_TargetAim</defName>
+        <thingClass>MoteAttached</thingClass>
+        <altitudeLayer>Darkness</altitudeLayer>
+        <drawOffscreen>true</drawOffscreen>
+        <mote>
+            <fadeInTime>0.5</fadeInTime>
+            <fadeOutTime>0.2</fadeOutTime>
+            <solidTime>99999</solidTime>
+            <collide>true</collide>
+            <needsMaintenance>True</needsMaintenance>
+            <fadeOutUnmaintained>True</fadeOutUnmaintained>
+        </mote>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/MagicCircle/Target Circle</texPath>
+            <graphicClass>Graphic_Mote</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(2.0, 2.0)</drawSize>
+            <shaderParameters>
+                <_brightnessMultiplier>1.2</_brightnessMultiplier>
+            </shaderParameters>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef Abstract="True" ParentName="MEXY_MoteBase_HighLayer" Name="MEXY_MoteBase_AnimatedFrame">
+        <thingClass>MiliraExpandedXY.Effects.AnimatedFrame_Mote</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <drawOffscreen>true</drawOffscreen>
+        <mote>
+            <fadeInTime>0</fadeInTime>
+            <solidTime>99999</solidTime>
+            <fadeOutTime>0</fadeOutTime>
+            <growthRate>0</growthRate>
+        </mote>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/Blank</texPath>
+            <graphicClass>Graphic_Mote</graphicClass>
+            <drawSize>(4,4)</drawSize>
+            <drawOffset>(0,0,0)</drawOffset>
+            <shaderType>MoteGlow</shaderType>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_MoteBase_AnimatedFrame">
+        <defName>MEXY_Mote_WhiteSlashAnimated</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/Blank</texPath>
+            <graphicClass>Graphic_Mote</graphicClass>
+            <drawSize>(4,4)</drawSize>
+            <shaderType>MoteGlow</shaderType>
+        </graphicData>
+        <mote>
+            <fadeInTime>0</fadeInTime>
+            <solidTime>99999</solidTime>
+            <fadeOutTime>0.0</fadeOutTime>
+            <growthRate>0</growthRate>
+        </mote>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.Effects.AnimatedFrameMoteExtension">
+                <texPathPrefix>MiliraExpandedXY/Effect/Frame/WhiteSlash/WhiteSlash_</texPathPrefix>
+                <startIndex>0</startIndex>
+                <frameCount>60</frameCount>
+                <digits>5</digits>
+                <ticksPerFrame>1</ticksPerFrame>
+                <spawnScale>11</spawnScale>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_MoteBase_AnimatedFrame">
+        <defName>MEXY_Mote_GoldDistortionSlashAnimated</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/Blank</texPath>
+            <graphicClass>Graphic_Mote</graphicClass>
+            <drawSize>(4,4)</drawSize>
+            <shaderType>MoteGlow</shaderType>
+        </graphicData>
+        <mote>
+            <fadeInTime>0</fadeInTime>
+            <solidTime>99999</solidTime>
+            <fadeOutTime>0.0</fadeOutTime>
+            <growthRate>0</growthRate>
+        </mote>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.Effects.AnimatedFrameMoteExtension">
+                <texPathPrefix>MiliraExpandedXY/Effect/Frame/GoldDistortionSlash/GoldDistortionSlash_</texPathPrefix>
+                <startIndex>0</startIndex>
+                <frameCount>26</frameCount>
+                <digits>5</digits>
+                <ticksPerFrame>1</ticksPerFrame>
+                <spawnScale>11</spawnScale>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_MoteBase_AnimatedFrame">
+        <defName>MEXY_Mote_GoldDistortionSlashSmallAnimated</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/Blank</texPath>
+            <graphicClass>Graphic_Mote</graphicClass>
+            <drawSize>(4,4)</drawSize>
+            <shaderType>MoteGlow</shaderType>
+        </graphicData>
+        <mote>
+            <fadeInTime>0</fadeInTime>
+            <solidTime>99999</solidTime>
+            <fadeOutTime>0.0</fadeOutTime>
+            <growthRate>0</growthRate>
+        </mote>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.Effects.AnimatedFrameMoteExtension">
+                <texPathPrefix>MiliraExpandedXY/Effect/Frame/GoldDistortionSlash1/GoldDistortionSlash1_</texPathPrefix>
+                <startIndex>0</startIndex>
+                <frameCount>26</frameCount>
+                <digits>5</digits>
+                <ticksPerFrame>1</ticksPerFrame>
+                <spawnScale>8</spawnScale>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="MoteBase">
+        <defName>MEXY_Mote_TargetAimDeepRed</defName>
+        <thingClass>MoteAttached</thingClass>
+        <altitudeLayer>Darkness</altitudeLayer>
+        <drawOffscreen>true</drawOffscreen>
+        <mote>
+            <fadeInTime>0.5</fadeInTime>
+            <fadeOutTime>0.2</fadeOutTime>
+            <solidTime>99999</solidTime>
+            <collide>true</collide>
+            <needsMaintenance>True</needsMaintenance>
+            <fadeOutUnmaintained>True</fadeOutUnmaintained>
+        </mote>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/MagicCircle/Target Circle</texPath>
+            <graphicClass>Graphic_Mote</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(2.0, 2.0)</drawSize>
+            <color>(0.42, 0.015, 0.01, 0.95)</color>
+            <shaderParameters>
+                <_brightnessMultiplier>1.45</_brightnessMultiplier>
+            </shaderParameters>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MoteBase">
+        <defName>MEXY_Mote_LongSwordTerrorRedLine</defName>
+        <thingClass>MiliraExpandedXY.Effects.ForceDecayWave_Mote</thingClass>
+        <altitudeLayer>LightingOverlay</altitudeLayer>
+        <drawOffscreen>true</drawOffscreen>
+        <mote>
+            <fadeInTime>0.1</fadeInTime>
+            <solidTime>0.1</solidTime>
+            <fadeOutTime>0.3</fadeOutTime>
+        </mote>
+        <graphicData>
+            <texPath>Things/Mote/RedLineGlow</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteMultiplyAddCircular</shaderType>
+            <shaderParameters>
+                <_DistortionTex>/Things/Mote/RadiationDistortion_A</_DistortionTex>
+                <_texAScale>0.5</_texAScale>
+                <_texBScale>2</_texBScale>
+                <_texAScrollSpeed>0</_texAScrollSpeed>
+                <_texBScrollSpeed>-0.4</_texBScrollSpeed>
+                <_Intensity>0.5</_Intensity>
+                <_InnerFadeAmount>0</_InnerFadeAmount>
+                <_DistortionIntensity>0.5</_DistortionIntensity>
+                <_TexAScaleDivisorPerProgress>1.5</_TexAScaleDivisorPerProgress>
+            </shaderParameters>
+            <drawSize>(1, 1)</drawSize>
+            <color>(0.42, 0.015, 0.01, 0.85)</color>
+        </graphicData>
+    </ThingDef>
+
+
+    <ThingDef ParentName="MoteBase">
+        <defName>MEXY_Mote_ResurrectWarmupOracle</defName>
+        <thingClass>MoteAttached</thingClass>
+        <altitudeLayer>Darkness</altitudeLayer>
+        <drawOffscreen>true</drawOffscreen>
+        <mote>
+            <fadeInTime>0.5</fadeInTime>
+            <fadeOutTime>0.2</fadeOutTime>
+            <solidTime>99999</solidTime>
+            <collide>true</collide>
+            <needsMaintenance>True</needsMaintenance>
+            <fadeOutUnmaintained>True</fadeOutUnmaintained>
+        </mote>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/MagicCircle/InnerRuneRingWithCircle</texPath>
+            <graphicClass>Graphic_Mote</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(2.0, 2.0)</drawSize>
+            <shaderParameters>
+                <_brightnessMultiplier>1.2</_brightnessMultiplier>
+            </shaderParameters>
+        </graphicData>
+    </ThingDef>
+
+
+    <ThingDef ParentName="MoteBase">
+        <defName>Mote_ResurrectFlashOracle</defName>
+        <thingClass>MoteAttached</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <mote>
+            <fadeInTime>0.05</fadeInTime>
+            <fadeOutTime>0.25</fadeOutTime>
+            <solidTime>0.15</solidTime>
+            <growthRate>2.5</growthRate>
+        </mote>
+        <graphicData>
+            <texPath>Things/Mote/RadiationDistortion_A</texPath>
+            <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+            <color>(1, 0.843, 0.3, .7)</color>
+            <shaderType>MoteMultiplyAddCircularGrayscale</shaderType>
+            <shaderParameters>
+                <_MultiplyTex>/Things/Mote/RadiationDistortion_B</_MultiplyTex>
+                <_texAScale>0.3</_texAScale>
+                <_texBScale>0.3</_texBScale>
+                <_texAScrollSpeed>1.5</_texAScrollSpeed>
+                <_texBScrollSpeed>-0.8</_texBScrollSpeed>
+                <_Intensity>11</_Intensity>
+            </shaderParameters>
+            <drawSize>(1.4, 1.4)</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MoteBase">
+        <defName>Mote_MEXY_ResurrectSilhouetteOracle</defName>
+        <thingClass>MoteAttached</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <mote>
+            <fadeInTime>0.35</fadeInTime>
+            <fadeOutTime>0.25</fadeOutTime>
+            <solidTime>999999</solidTime>
+            <needsMaintenance>True</needsMaintenance>
+        </mote>
+        <graphicData>
+            <graphicClass>Graphic_PawnBodySilhouette</graphicClass>
+            <color>(1, 0.843, 0.3, .7)</color>
+            <shaderType>MoteMultiplyAddScroll</shaderType>
+            <texPath>Things/Mote/Transparent</texPath>
+            <shaderParameters>
+                <_MultiplyTexA>/Things/Mote/Cloudy_A</_MultiplyTexA>
+                <_MultiplyTexB>/Things/Mote/Cloudy_C</_MultiplyTexB>
+                <_DetailTex>/Things/Mote/Electicity</_DetailTex>
+                <_detailIntensity>1.3</_detailIntensity>
+                <_texAScale>0.3</_texAScale>
+                <_texBScale>0.35</_texBScale>
+                <_DetailScale>0.75</_DetailScale>
+                <_texAScrollSpeed>(0, 0.15, 0)</_texAScrollSpeed>
+                <_texBScrollSpeed>(0.1, -0.15, 0)</_texBScrollSpeed>
+                <_detailScrollSpeed>(0.2, 0.0, 0)</_detailScrollSpeed>
+                <_DetailOffset>(0.345, 0.0)</_DetailOffset>
+                <_DetailDistortion>0.1</_DetailDistortion>
+            </shaderParameters>
+        </graphicData>
+    </ThingDef>
+</Defs>

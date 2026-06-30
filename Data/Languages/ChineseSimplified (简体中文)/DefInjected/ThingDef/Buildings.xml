@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <MiliraExpandedXY_Solringen.label>太阳之轮</MiliraExpandedXY_Solringen.label>
+  <MiliraExpandedXY_Solringen.description>以致密材料和心灵亲和材料建造的装置，其具备的空间干涉能力允许在特定空间内制造焦点，容纳大量临界态能量，其内置的人工智能会模拟超级意识体的心智能力，调用焦点内的能量进行广域干涉。</MiliraExpandedXY_Solringen.description>
+  <MiliraExpandedXY_AutoMatterExtractor.label>自运行质量抽取装置</MiliraExpandedXY_AutoMatterExtractor.label>
+  <MiliraExpandedXY_AutoMatterExtractor.description>一台可自动运行的质量抽取装置，在默认速度下每日平均产出 5 份标准物质单元。殖民者可持续操作装置，并根据其深钻井操作速度提高产出。</MiliraExpandedXY_AutoMatterExtractor.description>
+  <MiliraExpandedXY_DeepVeinExtractor.label>深层矿脉提取装置</MiliraExpandedXY_DeepVeinExtractor.label>
+  <MiliraExpandedXY_DeepVeinExtractor.description>一台自动化深层矿脉提取设备。它消耗本地图的深层矿脉储量，并以受控频率定向产出所选深钻资源。</MiliraExpandedXY_DeepVeinExtractor.description>
+  <MiliraExpandedXY_LifeEssenceExtractor.label>生命源质提取器</MiliraExpandedXY_LifeEssenceExtractor.label>
+  <MiliraExpandedXY_LifeEssenceExtractor.description>固定式生物提取平台。可将存入的含营养物质转化为凝缩的生命源质单元。其输入筛选默认为空，需要配置后殖民者才会搬入材料。</MiliraExpandedXY_LifeEssenceExtractor.description>
+  <MiliraExpandedXY_MatterDecomposer.label>物质分解装置</MiliraExpandedXY_MatterDecomposer.label>
+  <MiliraExpandedXY_MatterDecomposer.description>大型固定式分解平台。可将可分解物品按价值转化为装置内部的标准物质单元。</MiliraExpandedXY_MatterDecomposer.description>
+  <MiliraExpandedXY_PortableMatterDecomposer.label>便携式物质分解装置</MiliraExpandedXY_PortableMatterDecomposer.label>
+  <MiliraExpandedXY_PortableMatterDecomposer.description>紧凑且可拆装的分解设备。可卸载并重新安装，但仅支持原始资源分解，且转化损耗更高。</MiliraExpandedXY_PortableMatterDecomposer.description>
+  <MiliraExpandedXY_MatterRecomposer.label>物质重组装置</MiliraExpandedXY_MatterRecomposer.label>
+  <MiliraExpandedXY_MatterRecomposer.description>大型固定式重组平台。可消耗标准物质单元将目标物品重构出来。</MiliraExpandedXY_MatterRecomposer.description>
+  <MiliraExpandedXY_PortableMatterRecomposer.label>便携式物质重组装置</MiliraExpandedXY_PortableMatterRecomposer.label>
+  <MiliraExpandedXY_PortableMatterRecomposer.description>紧凑且可拆装的重组设备。可卸载并重新安装，但仅支持原始资源的重组。</MiliraExpandedXY_PortableMatterRecomposer.description>
+  <MiliraExpandedXY_SmartBed.label>智能床铺</MiliraExpandedXY_SmartBed.label>
+  <MiliraExpandedXY_SmartBed.description>内置智能护理系统的高效床铺。作为普通床使用，但具备与原版医疗床同级别的医疗辅助能力，并显著提升休息恢复速度。</MiliraExpandedXY_SmartBed.description>
+  <MiliraExpandedXY_SmartHospitalBed.label>智能护理医疗床</MiliraExpandedXY_SmartHospitalBed.label>
+  <MiliraExpandedXY_SmartHospitalBed.description>先进的智能医疗床，集成手术引导与恢复强化系统，在显著提升休息效率的同时，大幅改善治疗与康复效果。病人在该床上接受手术时可绕过手术成功率的强制保底失败封顶（仍受医生、药物、环境与手术本身难度等因素影响）。</MiliraExpandedXY_SmartHospitalBed.description>
+
+  <MEXY_GeneCultivator.label>基因定向培育装置</MEXY_GeneCultivator.label>
+  <MEXY_GeneCultivator.description>一种定向培育基因的生物平台。它消耗生命源质单元，为指定基因培育可植入异种胚。</MEXY_GeneCultivator.description>
+
+  <MEXY_GeneComprehensiveAnalyzer.label>基因综合分析装置</MEXY_GeneComprehensiveAnalyzer.label>
+  <MEXY_GeneComprehensiveAnalyzer.description>一种由生命源质驱动的基因分析舱。它可从装入的尸体或 pawn 身上采样基因，并将其记录到 Codex 中。</MEXY_GeneComprehensiveAnalyzer.description>
+
+  <MEXY_EssenceCultivationPod.label>源质培育仓</MEXY_EssenceCultivationPod.label>
+  <MEXY_EssenceCultivationPod.description>以生命源质驱动的培育舱。可让活体进入三天治愈周期，效果相当于一次治愈机械液；也可培育尸体并尝试复活。</MEXY_EssenceCultivationPod.description>
+
+  <MEXY_BioCultivationModule.label>生化培育模块</MEXY_BioCultivationModule.label>
+  <MEXY_BioCultivationModule.description>一种紧凑的生命源质生化培育模块。它可在内部培育已被 Codex 收录的动物，并在成年后将其转化为肉与皮革，或持续产出常规动物副产物。</MEXY_BioCultivationModule.description>
+
+  <MiliraExpandedXY_AutoDeepVeinBreaker.label>深层矿脉破采装置</MiliraExpandedXY_AutoDeepVeinBreaker.label>
+  <MiliraExpandedXY_AutoDeepVeinBreaker.description>一台全自动深层矿脉破采设备。持续消耗 4000 W 电力运行，无需也无法由殖民者操作，并会周期性产出随机深钻井资源。</MiliraExpandedXY_AutoDeepVeinBreaker.description>
+
+</LanguageData>

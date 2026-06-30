@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MiliraExpandedXY.Drone.Decision.Xml.DroneExecuteModuleDef>
+    <defName>MEXY_DroneExecuteModule_OwnerInvisibilitySustain</defName>
+    <editorOrder>5030</editorOrder>
+    <editorSelectable>false</editorSelectable>
+    <label>MEXY_DroneExecuteModule_OwnerInvisibilitySustain_Label</label>
+    <description>MEXY_DroneExecuteModule_OwnerInvisibilitySustain_Description</description>
+    <logicId>OwnerInvisibility</logicId>
+    <rangeCells>2.2</rangeCells>
+    <cooldownTicks>30</cooldownTicks>
+    <energyCost>1</energyCost>
+    <requiresLineOfSight>false</requiresLineOfSight>
+    <targetKind>FriendlyPawn</targetKind>
+    <ownerDraftRequirement>Any</ownerDraftRequirement>
+    <boundTacticId>MaintainOwnerInvisibility</boundTacticId>
+    <allowedTacticIds>
+      <li>MaintainOwnerInvisibility</li>
+    </allowedTacticIds>
+    <editorBuildCostList>
+      <Milira_SplendidSteel>38</Milira_SplendidSteel>
+      <Milira_SunPlateSteel>5</Milira_SunPlateSteel>
+      <Milira_SolarCrystal>1</Milira_SolarCrystal>
+      <MEXY_PsycholuxCrystal>1</MEXY_PsycholuxCrystal>
+      <MEXY_StandardMatterUnit>3</MEXY_StandardMatterUnit>
+    </editorBuildCostList>
+    <editorRefundList>
+      <Milira_SplendidSteel>38</Milira_SplendidSteel>
+      <Milira_SunPlateSteel>5</Milira_SunPlateSteel>
+      <Milira_SolarCrystal>1</Milira_SolarCrystal>
+      <MEXY_PsycholuxCrystal>1</MEXY_PsycholuxCrystal>
+      <MEXY_StandardMatterUnit>3</MEXY_StandardMatterUnit>
+    </editorRefundList>
+    <editorFields />
+    <parameters />
+  </MiliraExpandedXY.Drone.Decision.Xml.DroneExecuteModuleDef>
+</Defs>

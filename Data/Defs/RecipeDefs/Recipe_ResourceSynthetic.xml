@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <RecipeDef>
+        <defName>MEXY_Synthetizing_GravilatticeAlloy</defName>
+        <label>Synthesize Gravilattice Alloy</label>
+        <description>Compress Splendid Steel to high density while etching internal control circuits.</description>
+        <jobString>synthesizing Gravilattice Alloy.</jobString>
+        <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+        <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+        <workAmount>2000</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SplendidSteel</li>
+                    </thingDefs>
+                </filter>
+                <count>200</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>ComponentIndustrial</li>
+                    </thingDefs>
+                </filter>
+                <count>20</count>
+            </li>
+        </ingredients>
+        <products>
+            <MEXY_GravilatticeAlloy>20</MEXY_GravilatticeAlloy>
+        </products>
+        <recipeUsers>
+            <li>MEXY_ParticleConstructor</li>
+        </recipeUsers>
+        <researchPrerequisite>MEXY_SpaceMaterialsScience</researchPrerequisite>
+    </RecipeDef>
+
+
+    <RecipeDef>
+        <defName>MEXY_Synthetizing_GravilatticeSilk</defName>
+        <label>Synthesize Gravilattice Silk</label>
+        <description>Compress Gravilattice Alloy and Feather Thread to create high-density fabric.</description>
+        <jobString>synthesizing Gravilattice Silk.</jobString>
+        <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+        <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+        <workAmount>2000</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>MEXY_GravilatticeAlloy</li>
+                    </thingDefs>
+                </filter>
+                <count>10</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_FeatherThread</li>
+                    </thingDefs>
+                </filter>
+                <count>20</count>
+            </li>
+        </ingredients>
+        <products>
+            <MEXY_GravilatticeSilk>20</MEXY_GravilatticeSilk>
+        </products>
+        <recipeUsers>
+            <li>MEXY_ParticleConstructor</li>
+        </recipeUsers>
+        <researchPrerequisite>MEXY_SpaceMaterialsScience</researchPrerequisite>
+    </RecipeDef>
+
+    <RecipeDef>
+        <defName>MEXY_MakeSunLightFuel</defName>
+        <label>Make solar fuel x30</label>
+        <description>Stabilize chemfuel with sunlight fruit in the particle constructor to produce solar fuel.</description>
+        <jobString>making solar fuel.</jobString>
+        <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+        <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+        <workAmount>2000</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Chemfuel</li>
+                    </thingDefs>
+                </filter>
+                <count>30</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SunLightFruit</li>
+                    </thingDefs>
+                </filter>
+                <count>5</count>
+            </li>
+        </ingredients>
+        <products>
+            <Milira_SunLightFuel>30</Milira_SunLightFuel>
+        </products>
+        <recipeUsers>
+            <li>MEXY_ParticleConstructor</li>
+        </recipeUsers>
+        <researchPrerequisite>MEXY_BasicForceManipulation</researchPrerequisite>
+    </RecipeDef>
+
+    <RecipeDef>
+        <defName>MEXY_Synthetizing_SunPlateSteelFromSteel</defName>
+        <label>Synthesize Solar-forged Steel from steel x100</label>
+        <description>Reforge steel with solar fuel in the particle constructor to produce solar-forged steel.</description>
+        <jobString>synthesizing Solar-forged Steel.</jobString>
+        <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+        <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+        <workAmount>2000</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Steel</li>
+                    </thingDefs>
+                </filter>
+                <count>250</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SunLightFuel</li>
+                    </thingDefs>
+                </filter>
+                <count>30</count>
+            </li>
+        </ingredients>
+        <products>
+            <Milira_SunPlateSteel>100</Milira_SunPlateSteel>
+        </products>
+        <recipeUsers>
+            <li>MEXY_ParticleConstructor</li>
+        </recipeUsers>
+        <researchPrerequisite>MEXY_BasicForceManipulation</researchPrerequisite>
+    </RecipeDef>
+
+    <RecipeDef>
+        <defName>MEXY_Synthetizing_SunPlateSteelFromPlasteel</defName>
+        <label>Synthesize Solar-forged Steel from plasteel x100</label>
+        <description>Reforge plasteel with solar fuel in the particle constructor to produce solar-forged steel.</description>
+        <jobString>synthesizing Solar-forged Steel.</jobString>
+        <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+        <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+        <workAmount>2000</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Plasteel</li>
+                    </thingDefs>
+                </filter>
+                <count>100</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SunLightFuel</li>
+                    </thingDefs>
+                </filter>
+                <count>30</count>
+            </li>
+        </ingredients>
+        <products>
+            <Milira_SunPlateSteel>100</Milira_SunPlateSteel>
+        </products>
+        <recipeUsers>
+            <li>MEXY_ParticleConstructor</li>
+        </recipeUsers>
+        <researchPrerequisite>MEXY_BasicForceManipulation</researchPrerequisite>
+    </RecipeDef>
+
+
+    <RecipeDef>
+        <defName>MEXY_Synthetizing_PsycholuxCrystal</defName>
+        <label>Synthesize Psycholux Crystal</label>
+        <description>Etch Solar Crystals with high-energy rays to create integrated pattern structures.</description>
+        <jobString>synthesizing Psycholux Crystal.</jobString>
+        <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+        <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+        <workAmount>4500</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <skillRequirements>
+            <Crafting>12</Crafting>
+            <Intellectual>15</Intellectual>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SolarCrystal</li>
+                    </thingDefs>
+                </filter>
+                <count>4</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SplendidSteel</li>
+                    </thingDefs>
+                </filter>
+                <count>150</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>ComponentSpacer</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <products>
+            <MEXY_PsycholuxCrystal>1</MEXY_PsycholuxCrystal>
+        </products>
+        <recipeUsers>
+            <li>MEXY_ParticleConstructor</li>
+        </recipeUsers>
+        <researchPrerequisite>MEXY_LatticedLifeEnergy</researchPrerequisite>
+    </RecipeDef>
+    <RecipeDef>
+        <defName>MEXY_Synthetizing_OverloadCrystal</defName>
+        <label>Synthesize Overload Crystal</label>
+        <description>Etch Solar Crystals with high-energy rays and infuse with energy after initial formation.</description>
+        <jobString>synthesizing Overload Crystal.</jobString>
+        <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+        <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+        <workAmount>4500</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SolarCrystal</li>
+                    </thingDefs>
+                </filter>
+                <count>2</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SplendidSteel</li>
+                    </thingDefs>
+                </filter>
+                <count>50</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>ComponentIndustrial</li>
+                    </thingDefs>
+                </filter>
+                <count>2</count>
+            </li>
+        </ingredients>
+        <products>
+            <MEXY_OverloadCrystal>1</MEXY_OverloadCrystal>
+        </products>
+        <recipeUsers>
+            <li>MEXY_ParticleConstructor</li>
+        </recipeUsers>
+        <researchPrerequisites>
+            <li>MEXY_LatticedLifeEnergy</li>
+            <li>MEXY_EnergyBodyStasis</li>
+        </researchPrerequisites>
+    </RecipeDef>
+	
+    <RecipeDef>
+        <defName>MEXY_Synthetizing_MiracleCrystal</defName>
+        <label>Synthesize Miracle Crystal</label>
+        <description>Etch Solar Crystals with high-energy rays and infuse with life energy after initial formation.</description>
+        <jobString>synthesizing Miracle Crystal.</jobString>
+        <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+        <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+        <workAmount>6000</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SolarCrystal</li>
+                    </thingDefs>
+                </filter>
+                <count>2</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SplendidSteel</li>
+                    </thingDefs>
+                </filter>
+                <count>50</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>MedicineHerbal</li>
+                    </thingDefs>
+                </filter>
+                <count>9</count>
+            </li>
+        </ingredients>
+        <products>
+            <MEXY_MiracleCrystal>1</MEXY_MiracleCrystal>
+        </products>
+        <recipeUsers>
+            <li>MEXY_ParticleConstructor</li>
+        </recipeUsers>
+        <researchPrerequisite>MEXY_LifeMiracle</researchPrerequisite>
+    </RecipeDef>
+
+    <RecipeDef>
+        <defName>MEXY_Synthetizing_MiracleCrystal_LifeEssence</defName>
+        <label>Synthesize Miracle Crystal from Life Essence</label>
+        <description>Etch Solar Crystals with high-energy rays and infuse with refined life essence after initial formation.</description>
+        <jobString>synthesizing Miracle Crystal.</jobString>
+        <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+        <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+        <workAmount>6000</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SolarCrystal</li>
+                    </thingDefs>
+                </filter>
+                <count>2</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SplendidSteel</li>
+                    </thingDefs>
+                </filter>
+                <count>50</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>MEXY_LifeEssenceUnit</li>
+                    </thingDefs>
+                </filter>
+                <count>5</count>
+            </li>
+        </ingredients>
+        <products>
+            <MEXY_MiracleCrystal>1</MEXY_MiracleCrystal>
+        </products>
+        <recipeUsers>
+            <li>MEXY_ParticleConstructor</li>
+        </recipeUsers>
+        <researchPrerequisite>MEXY_LifeMiracle</researchPrerequisite>
+    </RecipeDef>
+	
+
+
+
+    <RecipeDef>
+        <defName>MEXY_MakeResonanceImplant</defName>
+        <label>Make resonance chip</label>
+        <description>Manufacture an implantable resonance chip that converts psylink resonance into dedicated gravity drone carrier capacity.</description>
+        <jobString>making resonance chip.</jobString>
+        <workAmount>4500</workAmount>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <skillRequirements>
+            <Crafting>8</Crafting>
+            <Intellectual>8</Intellectual>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SplendidSteel</li>
+                    </thingDefs>
+                </filter>
+                <count>80</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Milira_SolarCrystal</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>ComponentIndustrial</li>
+                    </thingDefs>
+                </filter>
+                <count>4</count>
+            </li>
+        </ingredients>
+        <products>
+            <MEXY_ResonanceImplant>1</MEXY_ResonanceImplant>
+        </products>
+        <recipeUsers>
+            <li>MEXY_ParticleConstructor</li>
+        </recipeUsers>
+        <researchPrerequisite>MEXY_MindDirectedResonance</researchPrerequisite>
+    </RecipeDef>
+
+</Defs>

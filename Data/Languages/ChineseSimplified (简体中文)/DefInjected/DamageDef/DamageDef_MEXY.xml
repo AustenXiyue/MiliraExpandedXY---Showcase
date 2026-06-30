@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <MEXY_Heliolysis.label>星核殉爆</MEXY_Heliolysis.label>
+    <MEXY_Heliolysis_LongFleck.label>星核殉爆</MEXY_Heliolysis_LongFleck.label>
+    <MEXY_SolarErosion.label>日焰烧蚀</MEXY_SolarErosion.label>
+    <MEXY_StellarErosion.label>恒星熔蚀</MEXY_StellarErosion.label>
+    <MEXY_LongbowArmorPiercing.label>长弓穿甲</MEXY_LongbowArmorPiercing.label>
+    <MEXY_LongbowArmorPiercingSpecialized.label>长弓特化穿甲</MEXY_LongbowArmorPiercingSpecialized.label>
+    <MEXY_DecayEnergy.label>衰变能</MEXY_DecayEnergy.label>
+</LanguageData>

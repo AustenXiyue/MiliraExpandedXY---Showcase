@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Biotech">
+        <defName>MEXY_GeneComprehensiveAnalyzer</defName>
+        <label>gene comprehensive analyzer</label>
+        <description>A life-essence powered gene analysis chamber. It records genes from loaded corpses or pawns into the Codex.</description>
+        <thingClass>MiliraExpandedXY.Buildings.GeneComprehensiveAnalyzer_Building</thingClass>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Building/LE/GeneSampleArchive_Base</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(4,4)</drawSize>
+            <drawOffset>(0,0,0.1)</drawOffset>
+        </graphicData>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.Buildings.GeneComprehensiveAnalyzerGraphicExtension">
+                <upperGraphicData>
+                    <texPath>MiliraExpandedXY/Building/LE/GeneSampleArchive_Upper</texPath>
+                    <graphicClass>Graphic_Multi</graphicClass>
+                    <drawSize>(4,4)</drawSize>
+                    <shaderType>Transparent</shaderType>
+                </upperGraphicData>
+            </li>
+        </modExtensions>
+        <uiIconScale>0.85</uiIconScale>
+        <tickerType>Normal</tickerType>
+        <altitudeLayer>Building</altitudeLayer>
+        <rotatable>true</rotatable>
+        <fillPercent>0.5</fillPercent>
+        <pathCost>35</pathCost>
+        <statBases>
+            <WorkToBuild>30000</WorkToBuild>
+            <MaxHitPoints>1800</MaxHitPoints>
+            <Cleanliness>1</Cleanliness>
+            <Flammability>0</Flammability>
+            <Beauty>2</Beauty>
+            <DeteriorationRate>0.0</DeteriorationRate>
+        </statBases>
+        <size>(3,2)</size>
+        <costList>
+            <Milira_SplendidSteel>150</Milira_SplendidSteel>
+            <Milira_FeatherThread>60</Milira_FeatherThread>
+            <Milira_SolarCrystal>10</Milira_SolarCrystal>
+            <MEXY_LifeEssenceUnit>60</MEXY_LifeEssenceUnit>
+        </costList>
+        <building>
+            <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+            <claimable>true</claimable>
+        </building>
+        <hasInteractionCell>true</hasInteractionCell>
+        <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <designationCategory>Misc</designationCategory>
+        <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+        <researchPrerequisites>
+            <li>MEXY_EvolutionCatalysis</li>
+        </researchPrerequisites>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>900</basePowerConsumption>
+                <transmitsPower>true</transmitsPower>
+            </li>
+            <li Class="CompProperties_Flickable" />
+            <li Class="CompProperties_Refuelable">
+                <compClass>MiliraExpandedXY.Buildings.CompRefuelable_NoTime</compClass>
+                <fuelCapacity>400</fuelCapacity>
+                <fuelConsumptionRate>0</fuelConsumptionRate>
+                <fuelFilter>
+                    <thingDefs>
+                        <li>MEXY_LifeEssenceUnit</li>
+                    </thingDefs>
+                </fuelFilter>
+                <initialFuelPercent>0</initialFuelPercent>
+                <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+                <autoRefuelPercent>0.25</autoRefuelPercent>
+                <fuelLabel>life essence unit</fuelLabel>
+                <consumeFuelOnlyWhenUsed>false</consumeFuelOnlyWhenUsed>
+                <drawOutOfFuelOverlay>false</drawOutOfFuelOverlay>
+            </li>
+        </comps>
+    </ThingDef>
+
+</Defs>

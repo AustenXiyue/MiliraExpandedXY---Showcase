@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="MEXY_MoteBase_HighLayer">
+        <defName>MEXY_Mote_HellsphereCannon_Aim</defName>
+        <thingClass>MoteDualAttached</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <mote>
+            <fadeInTime>0.15</fadeInTime>
+            <fadeOutTime>2</fadeOutTime>
+            <solidTime>999999</solidTime>
+            <needsMaintenance>False</needsMaintenance>
+            <rotateTowardsTarget>True</rotateTowardsTarget>
+            <scaleToConnectTargets>True</scaleToConnectTargets>
+            <fadeOutUnmaintained>True</fadeOutUnmaintained>
+        </mote>
+        <graphicData>
+            <texPath>Things/Mote/HellsphereCannon_Aim</texPath>
+            <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+            <shaderType>MoteHellfireCannon_Aim</shaderType>
+            <shaderParameters>
+                <_DistortionTex>/Things/Mote/Cloudy_C</_DistortionTex>
+                <_NumFrames>10</_NumFrames>
+                <_FramesPerSec>1.35</_FramesPerSec>
+                <_DistortionScrollSpeed>1.35</_DistortionScrollSpeed>
+                <_Intensity>3</_Intensity>
+                <_DistortionScale>0.082</_DistortionScale>
+            </shaderParameters>
+            <drawSize>(3, 0.9)</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_MoteBase_HighLayer">
+        <defName>MEXY_Mote_HellsphereCannon_Charge</defName>
+        <thingClass>MoteAttached</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <mote>
+            <fadeInTime>0.15</fadeInTime>
+            <fadeOutTime>5</fadeOutTime>
+            <solidTime>999999</solidTime>
+            <needsMaintenance>False</needsMaintenance>
+            <fadeOutUnmaintained>True</fadeOutUnmaintained>
+        </mote>
+        <graphicData>
+            <texPath>Things/Mote/HellsphereCannon_ChargeGlow</texPath>
+            <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+            <shaderType>MoteHellfireCannon_Charge</shaderType>
+            <shaderParameters>
+                <_RandomTex>/Things/Mote/RandomFlicker</_RandomTex>
+                <_FlickerFrequency>0.25</_FlickerFrequency>
+                <_FlickerAmount>0.6</_FlickerAmount>
+                <_InnerCircleIntensity>0.1</_InnerCircleIntensity>
+                <_InnerCircleSize>0.4</_InnerCircleSize>
+                <_InnerCircleShimmerAmount>0.14</_InnerCircleShimmerAmount>
+            </shaderParameters>
+        </graphicData>
+    </ThingDef>
+  
+
+
+    <ThingDef ParentName="MoteGlowDistorted">
+        <defName>MEXY_Mote_PsyfocusPulse</defName>
+        <thingClass>MoteAttached</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <mote>
+            <fadeInTime>0.2</fadeInTime>
+            <fadeOutTime>5</fadeOutTime>
+            <solidTime>999999</solidTime>
+            <needsMaintenance>False</needsMaintenance>
+        </mote>
+        <graphicData>
+            <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+            <shaderType>PsyfocusMeditationPulse</shaderType>
+            <texPath>Things/Mote/Transparent</texPath>
+            <shaderParameters>
+                <_distortionIntensity>0.0055</_distortionIntensity>
+                <_brightnessMultiplier>1.15</_brightnessMultiplier>
+                <_pulseSpeed>0.75</_pulseSpeed>
+            </shaderParameters>
+            <drawSize>2.35</drawSize>
+        </graphicData>
+    </ThingDef>
+
+
+
+
+    <EffecterDef>
+        <defName>MEXY_Concentrate_Particles</defName>
+        <children>
+            <li>
+                <subEffecterClass>SubEffecter_SprayerContinuous</subEffecterClass>
+                <fleckDef>MEXY_Concentrate_Particle</fleckDef>
+                <initialDelayTicks>0</initialDelayTicks>
+                <ticksBetweenMotes>5</ticksBetweenMotes>
+                <burstCount>2</burstCount>
+                <scale>1</scale>
+                <angle>0~0</angle>
+                <speed>-12</speed>
+                <rotation>50~120</rotation>
+                <rotationRate>-5~5</rotationRate>
+                <positionRadius>4</positionRadius>
+                <positionRadiusMin>4</positionRadiusMin>
+                <fleckUsesAngleForVelocity>True</fleckUsesAngleForVelocity>
+                <rotateTowardsTargetCenter>true</rotateTowardsTargetCenter>
+                <spawnLocType>OnTarget</spawnLocType>
+            </li>
+            <li>
+                <subEffecterClass>SubEffecter_SprayerContinuous</subEffecterClass>
+                <fleckDef>MEXY_Concentrate_Particle_Gold</fleckDef>
+                <initialDelayTicks>0</initialDelayTicks>
+                <ticksBetweenMotes>5</ticksBetweenMotes>
+                <burstCount>2</burstCount>
+                <scale>1</scale>
+                <angle>0~0</angle>
+                <speed>-6</speed>
+                <rotation>50~120</rotation>
+                <rotationRate>-5~5</rotationRate>
+                <positionRadius>2</positionRadius>
+                <positionRadiusMin>2</positionRadiusMin>
+                <fleckUsesAngleForVelocity>True</fleckUsesAngleForVelocity>
+                <rotateTowardsTargetCenter>true</rotateTowardsTargetCenter>
+                <spawnLocType>OnTarget</spawnLocType>
+            </li>
+        </children>
+    </EffecterDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_Concentrate_Particle</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/Dots/WhiteParticle</texPath>
+            <shaderType>MoteGlow</shaderType>
+        </graphicData>
+        <altitudeLayer>Silhouettes</altitudeLayer>
+        <fadeInTime>0.1</fadeInTime>
+        <solidTime>0</solidTime>
+        <fadeOutTime>0.2</fadeOutTime>
+        <growthRate>-1.5</growthRate>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_Concentrate_Particle_Gold</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/Dots/GoldParticle</texPath>
+            <shaderType>MoteGlow</shaderType>
+        </graphicData>
+        <altitudeLayer>Silhouettes</altitudeLayer>
+        <fadeInTime>0.1</fadeInTime>
+        <solidTime>0</solidTime>
+        <fadeOutTime>0.2</fadeOutTime>
+        <growthRate>-1.5</growthRate>
+    </FleckDef>
+
+    <EffecterDef>
+        <defName>MEXY_TurboBurstLong</defName>
+        <children>
+            <li>
+                <subEffecterClass>SubEffecter_SprayerContinuous</subEffecterClass>
+                <scale>0.8~1.5</scale>
+                <spawnLocType>OnSource</spawnLocType>
+                <fleckDef>MEXY_WingEffect_Thrown_Particle</fleckDef>
+                <burstCount>5~8</burstCount>
+                <ticksBetweenMotes>1</ticksBetweenMotes>
+                <maxMoteCount>240</maxMoteCount>
+                <speed>10~18</speed>
+                <angle>150~210</angle>
+                <positionRadius>0.01</positionRadius>
+                <fleckUsesAngleForVelocity>True</fleckUsesAngleForVelocity>
+            </li>
+        </children>
+        <!-- <offsetTowardsTarget>0.9~0.9</offsetTowardsTarget> -->
+        <positionRadius>0.1</positionRadius>
+    </EffecterDef>
+    <EffecterDef>
+        <defName>MEXY_SpaceSlashButst</defName>
+        <children>
+            <li>
+                <subEffecterClass>SubEffecter_SprayerTriggered</subEffecterClass>
+                <fleckDef>MEXY_SlashFadeRight_Red_60</fleckDef>
+                <burstCount>1</burstCount>
+                <spawnLocType>OnSource</spawnLocType>
+            </li>
+            <li>
+                <subEffecterClass>SubEffecter_SprayerTriggered</subEffecterClass>
+                <fleckDef>MEXY_SlashFadeRight_Red_60</fleckDef>
+                <burstCount>1</burstCount>
+                <spawnLocType>OnSource</spawnLocType>
+            </li>
+        </children>
+        <positionRadius>0.1</positionRadius>
+    </EffecterDef>
+
+</Defs>

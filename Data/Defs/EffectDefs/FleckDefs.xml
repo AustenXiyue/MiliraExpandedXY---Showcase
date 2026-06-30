@@ -1,0 +1,799 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <FleckDef ParentName="FleckBase_Thrown" Name="MEXY_FleckBase_HighLayer" Abstract="True">
+        <graphicData>
+            <renderQueue>9000</renderQueue>
+        </graphicData>
+    </FleckDef>
+
+    <!--环状光圈，向内缩小，外部存在扭曲特效 -->
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_VoidNodeCollapseContractRingSlow</defName>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>1</fadeInTime>
+        <solidTime>10</solidTime>
+        <fadeOutTime>0</fadeOutTime>
+        <growthRate>-2.3</growthRate>
+        <useAttachLink>True</useAttachLink>
+        <graphicData>
+            <texPath>Things/Mote/RedLineGlow</texPath>
+            <graphicClass>Graphic_FleckPulse</graphicClass>
+            <shaderType>MoteMultiplyAddCircular</shaderType>
+            <color>(1, 0.843, 0.3, .3)</color>
+            <shaderParameters>
+                <_DistortionTex>/Things/Mote/RadiationDistortion_A</_DistortionTex>
+                <_texAScale>0.5</_texAScale>
+                <_Color2>(1, 1, 1, 1)</_Color2>
+                <_texBScale>2</_texBScale>
+                <_texAScrollSpeed>0</_texAScrollSpeed>
+                <_texBScrollSpeed>-.4</_texBScrollSpeed>
+                <_Intensity>0.5</_Intensity>
+                <_InnerFadeAmount>0</_InnerFadeAmount>
+                <_DistortionIntensity>0.5</_DistortionIntensity>
+                <_TexAScaleDivisorPerProgress>1.5</_TexAScaleDivisorPerProgress>
+            </shaderParameters>
+            <drawSize>(6, 6)</drawSize>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_TestGravityWell</defName>
+        <altitudeLayer>MetaOverlays</altitudeLayer>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>4.3</solidTime>
+        <fadeOutTime>0</fadeOutTime>
+        <growthRate>-0.075</growthRate>
+        <useAttachLink>True</useAttachLink>
+        <graphicData>
+            <renderQueue>9900</renderQueue>
+            <graphicClass>Graphic_Fleck</graphicClass>
+            <texPath>Things/Mote/Black</texPath>
+            <shaderType>GravityWell</shaderType>
+            <shaderParameters>
+                <_DistortTex>/MiliraExpandedXY/Effect/Tex/GravityWellText</_DistortTex>
+                <_Refraction>-0.2</_Refraction>
+            </shaderParameters>
+            <drawSize>5.0</drawSize>
+        </graphicData>
+        <rotateTowardsMoveDirection>false</rotateTowardsMoveDirection>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_TestGravityWellBulletTrail</defName>
+        <altitudeLayer>MetaOverlays</altitudeLayer>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>4.3</solidTime>
+        <fadeOutTime>0</fadeOutTime>
+        <growthRate>0</growthRate>
+        <useAttachLink>True</useAttachLink>
+        <graphicData>
+            <renderQueue>9900</renderQueue>
+            <graphicClass>Graphic_Fleck</graphicClass>
+            <texPath>Things/Mote/Black</texPath>
+            <shaderType>GravityWell</shaderType>
+            <shaderParameters>
+                <_DistortTex>/MiliraExpandedXY/Effect/Tex/SpaceWarpBulletTrailTex</_DistortTex>
+                <_Refraction>-0.5</_Refraction>
+            </shaderParameters>
+            <drawSize>(10, 1)</drawSize>
+        </graphicData>
+        <rotateTowardsMoveDirection>false</rotateTowardsMoveDirection>
+    </FleckDef>
+    
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_TestBlackHolePullTest</defName>
+        <altitudeLayer>MetaOverlays</altitudeLayer>
+        <fadeInTime>2</fadeInTime>
+        <solidTime>4.3</solidTime>
+        <fadeOutTime>2</fadeOutTime>
+        <growthRate>2</growthRate>
+        <useAttachLink>True</useAttachLink>
+        <graphicData>
+            <renderQueue>9900</renderQueue>
+            <graphicClass>Graphic_Fleck</graphicClass>
+            <texPath>Things/Mote/Black</texPath>
+            <shaderType>BlackHolePullTest</shaderType>
+            <shaderParameters>  
+                <_Strength>-1</_Strength>
+                <_Radius>0.5</_Radius>
+                <_HoleSize>0.01</_HoleSize>
+                <_EdgeFade>0.1</_EdgeFade>
+            </shaderParameters>
+            <drawSize>1.0</drawSize>
+        </graphicData>
+        <rotateTowardsMoveDirection>false</rotateTowardsMoveDirection>
+    </FleckDef>
+
+    <FleckDef ParentName="FleckBase">
+        <defName>MEXY_DisruptorFlareGlow</defName>
+        <altitudeLayer>MetaOverlays</altitudeLayer>
+        <fadeInTime>0.1</fadeInTime>
+        <solidTime>3</solidTime>
+        <useAttachLink>True</useAttachLink>
+        <fadeOutTime>2</fadeOutTime>
+        <graphicData>
+            <graphicClass>Graphic_FleckPulse</graphicClass>
+            <texPath>MiliraExpandedXY/Effect/ExplosionFlareSpread</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <color>(1, 1, 1, 1)</color>
+            <drawSize>20</drawSize>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="FleckBase">
+        <defName>BlastDry_Long</defName>
+        <graphicData>
+            <texPath>Things/Mote/BlastDry</texPath>
+            <shaderType>TransparentPostLight</shaderType>
+            <renderInstanced>true</renderInstanced>
+        </graphicData>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <solidTime>0</solidTime>
+        <fadeOutTime>0.6</fadeOutTime>
+    </FleckDef>
+    
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_Mote_PowerBeam</defName>
+        <graphicData>
+            <texPath>Things/Mote/PowerBeam</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>1</drawSize>
+        </graphicData>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0.5</fadeInTime>
+        <solidTime>4</solidTime>
+        <useAttachLink>True</useAttachLink>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_Fleck_TargetCircle</defName>
+        <altitudeLayer>Darkness</altitudeLayer> 
+        <fadeInTime>1</fadeInTime>
+        <solidTime>4</solidTime>
+        <useAttachLink>True</useAttachLink>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/MagicCircle/Target Circle</texPath>
+            <graphicClass>Graphic_Fleck</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>1</drawSize>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_Mote_InnerRuneRing</defName>
+        <altitudeLayer>Darkness</altitudeLayer> 
+        <fadeInTime>1</fadeInTime>
+        <solidTime>4</solidTime>
+        <useAttachLink>True</useAttachLink>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/MagicCircle/InnerRuneRing</texPath>
+            <graphicClass>Graphic_Fleck</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>1</drawSize>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_Mote_OuterRuneRing</defName>
+        <altitudeLayer>Darkness</altitudeLayer> 
+        <fadeInTime>1</fadeInTime>
+        <solidTime>4</solidTime>
+        <useAttachLink>True</useAttachLink>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/MagicCircle/OuterRuneRing</texPath>
+            <graphicClass>Graphic_Fleck</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>1</drawSize>
+        </graphicData>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_JetTrailWhite</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/WhiteJetTrail</texPath>
+            <shaderType>Mote</shaderType>
+            <drawSize>(2, 8)</drawSize>
+        </graphicData>
+        <altitudeLayer>MapDataOverlay</altitudeLayer>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>0</solidTime>
+        <fadeOutTime>0.25</fadeOutTime>
+        <growthRate>-3</growthRate>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_JetTrailGoldFastOut</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/GoldJetTrail</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(2.1, 5.5)</drawSize>
+            <color>(1, 1, 1, 1)</color>
+        </graphicData>
+        <altitudeLayer>MapDataOverlay</altitudeLayer>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>0</solidTime>
+        <fadeOutTime>0.25</fadeOutTime>
+        <growthRate>-3</growthRate>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_JetTrailGold</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/test_trail</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(1, 2)</drawSize>
+        </graphicData>
+        <altitudeLayer>MapDataOverlay</altitudeLayer>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>0.05</solidTime>
+        <fadeOutTime>0.25</fadeOutTime>
+        <growthRate>-0.2</growthRate>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>JetGoldTrailStandardLength</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/GoldJetTrail</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(2.1, 5.5)</drawSize>
+            <color>(1, 1, 1, 1)</color>
+        </graphicData>
+        <altitudeLayer>MapDataOverlay</altitudeLayer>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>0</solidTime>
+        <fadeOutTime>0.25</fadeOutTime>
+        <growthRate>-3</growthRate>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_JetTrailRed</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/RedJetTrail</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(1, 6)</drawSize>
+            <color>(1, 1, 1, 0.8)</color>
+        </graphicData>
+        <altitudeLayer>Silhouettes</altitudeLayer>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>0</solidTime>
+        <fadeOutTime>0.5</fadeOutTime>
+        <growthRate>-2</growthRate>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_RingShockWave</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/RingExplosionHorizontal</texPath>
+            <shaderType>Mote</shaderType>
+            <drawSize>(24, 24)</drawSize>
+            <color>(1, 1, 1, 0.6)</color>
+        </graphicData>
+        <altitudeLayer>Silhouettes</altitudeLayer>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>0</solidTime>
+        <fadeOutTime>2</fadeOutTime>
+        <growthRate>0.05</growthRate>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_WingEffect_Thrown_Particle</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/Dots/GoldBackDot</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(0.1, 0.1)</drawSize>
+        </graphicData>
+        <altitudeLayer>Projectile</altitudeLayer>
+        <fadeInTime>0.02</fadeInTime>
+        <solidTime>0.1</solidTime>
+        <fadeOutTime>0.2</fadeOutTime>
+        <rotateTowardsMoveDirection>true</rotateTowardsMoveDirection>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_HammerLux_FlareFlash</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/Dots/WhiteBackDot</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(1, 1)</drawSize>
+            <color>(1,1,1,1)</color>
+        </graphicData>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>0</solidTime>
+        <fadeOutTime>0.4</fadeOutTime>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_HammerLux_LandingCrack</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/temp/HammerCrack</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(1, 1)</drawSize>
+            <color>(1,1,1,0.4)</color>
+        </graphicData>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0.3</fadeInTime>
+        <solidTime>0.1</solidTime>
+        <fadeOutTime>0.9</fadeOutTime>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_SpearLux_LandingCrack</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/temp/SpearCrack</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(1, 1)</drawSize>
+            <color>(1,1,1,0.4)</color>
+        </graphicData>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0.3</fadeInTime>
+        <solidTime>0.1</solidTime>
+        <fadeOutTime>0.9</fadeOutTime>
+    </FleckDef>
+
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_WingEffect_Thrown_Particle_Big</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/Dots/GoldBackDot</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(1, 1)</drawSize>
+            <color>(1,1,1,1)</color>
+        </graphicData>
+        <altitudeLayer>Projectile</altitudeLayer>
+        <fadeInTime>0.02</fadeInTime>
+        <solidTime>0.1</solidTime>
+        <fadeOutTime>0.2</fadeOutTime>
+        <rotateTowardsMoveDirection>true</rotateTowardsMoveDirection>
+    </FleckDef>
+
+
+    <FleckDef ParentName="FleckGlowDistortBackground">
+        <defName>MEXY_OuterDistortion</defName>
+        <fleckSystemClass>FleckSystemThrown</fleckSystemClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <graphicData>
+            <texPath>Things/Mote/Black</texPath>
+            <shaderParameters>
+                <_distortionIntensity>0.25</_distortionIntensity>
+                <_brightnessMultiplier>10.0</_brightnessMultiplier>
+                <_DistortionTex>/Milira/Effect/Distortion</_DistortionTex>
+            </shaderParameters>
+            <color>(0.95,0.93,0.42,1.0)</color>
+            <drawSize>(0.25,0.25)</drawSize>
+        </graphicData>
+        <fadeInTime>0.05</fadeInTime>
+        <solidTime>0.2</solidTime>
+        <fadeOutTime>0.4</fadeOutTime>
+        <growthRate>25.0</growthRate>
+    </FleckDef>
+
+    <FleckDef ParentName="FleckGlowDistortBackground">
+        <defName>MEXY_InnerDistortion</defName>
+        <fleckSystemClass>FleckSystemThrown</fleckSystemClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <graphicData>
+            <texPath>Things/Mote/Black</texPath>
+            <shaderParameters>
+                <_distortionIntensity>0.25</_distortionIntensity>
+                <_brightnessMultiplier>10.0</_brightnessMultiplier>
+                <_DistortionTex>/Milira/Effect/Distortion</_DistortionTex>
+            </shaderParameters>
+            <color>(0.95,0.93,0.42,1.0)</color>
+            <drawSize>(4,4)</drawSize>
+        </graphicData>
+        <fadeInTime>0.05</fadeInTime>
+        <solidTime>0.2</solidTime>
+        <fadeOutTime>0.4</fadeOutTime>
+        <growthRate>-5</growthRate>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_SmallFeather</defName>
+        <graphicData>
+            <texPath>Milira/Effect/SingleFeather</texPath>
+            <shaderType>TransparentPostLight</shaderType>
+        </graphicData>
+        <altitudeLayer>PawnUnused</altitudeLayer>
+        <fadeInTime>0.2</fadeInTime>  
+        <solidTime>0.6</solidTime>
+        <fadeOutTime>0.2</fadeOutTime>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_SmallFeatherFast</defName>
+        <graphicData>
+            <texPath>Milira/Effect/SingleFeather</texPath>
+            <shaderType>TransparentPostLight</shaderType>
+        </graphicData>
+        <altitudeLayer>PawnUnused</altitudeLayer>
+        <fadeInTime>0.1</fadeInTime>  
+        <solidTime>0.3</solidTime>
+        <fadeOutTime>0.1</fadeOutTime>
+    </FleckDef>
+
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_TargetExpandingRedPulse</defName>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0.2</fadeInTime>
+        <fadeOutTime>0.3</fadeOutTime>
+        <solidTime>0.5</solidTime>
+        <growthRate>4</growthRate>
+        <useAttachLink>True</useAttachLink>
+        <graphicData>
+            <shaderType>MoteApocritonPulse</shaderType>
+            <texPath>Things/Mote/PsychicDistortionApocriton</texPath>
+            <shaderParameters>
+                <_PulseTex>/Things/Mote/ApocritonWaves</_PulseTex>
+                <_distortionIntensity>0.18</_distortionIntensity>
+                <_ScrollSpeed>-0.9</_ScrollSpeed>
+                <_ScrollScale>0.14</_ScrollScale>
+                <_distortionTint>(0.23, 0, 0, 0)</_distortionTint>
+                <_pulseSpeed>2</_pulseSpeed>
+            </shaderParameters>
+            <color>(1,1,1,1.0)</color>
+            <drawSize>1</drawSize>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_TargetExpandingGoldPulse</defName>
+        <altitudeLayer>MapDataOverlay</altitudeLayer>
+        <fadeInTime>0.2</fadeInTime>
+        <fadeOutTime>0.3</fadeOutTime>
+        <solidTime>0.5</solidTime>
+        <growthRate>4</growthRate>
+        <useAttachLink>True</useAttachLink>
+        <graphicData>
+            <texPath>Things/Mote/RedLineGlow</texPath>
+            <graphicClass>Graphic_FleckPulse</graphicClass>
+            <shaderType>MoteMultiplyAddCircular</shaderType>
+            <color>(1, 0.843, 0.3, .7)</color>
+            <shaderParameters>
+                <_DistortionTex>/Things/Mote/RadiationDistortion_A</_DistortionTex>
+                <_texAScale>0.5</_texAScale>
+                <_texBScale>2</_texBScale>
+                <_Color2>(1, 1, 1, 1)</_Color2>
+                <_texAScrollSpeed>0</_texAScrollSpeed>
+                <_texBScrollSpeed>-.4</_texBScrollSpeed>
+                <_Intensity>0.5</_Intensity>
+                <_InnerFadeAmount>0</_InnerFadeAmount>
+                <_DistortionIntensity>0.5</_DistortionIntensity>
+                <_TexAScaleDivisorPerProgress>1.5</_TexAScaleDivisorPerProgress>
+            </shaderParameters>
+            <drawSize>(1, 1)</drawSize>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_TargetExpandingBluePulse</defName>
+        <altitudeLayer>MapDataOverlay</altitudeLayer>
+        <fadeInTime>0.2</fadeInTime>
+        <fadeOutTime>0.3</fadeOutTime>
+        <solidTime>0.5</solidTime>
+        <growthRate>4</growthRate>
+        <useAttachLink>True</useAttachLink>
+        <graphicData>
+            <texPath>Things/Mote/RedLineGlow</texPath>
+            <graphicClass>Graphic_FleckPulse</graphicClass>
+            <shaderType>MoteMultiplyAddCircular</shaderType>
+            <color>(0, 0, 1, 1)</color>
+            <shaderParameters>
+                <_DistortionTex>/Things/Mote/RadiationDistortion_A</_DistortionTex>
+                <_texAScale>0.5</_texAScale>
+                <_texBScale>2</_texBScale>
+                <_texAScrollSpeed>0</_texAScrollSpeed>
+                <_texBScrollSpeed>-.4</_texBScrollSpeed>
+                <_Intensity>0.5</_Intensity>
+                <_InnerFadeAmount>0</_InnerFadeAmount>
+                <_DistortionIntensity>0.5</_DistortionIntensity>
+                <_TexAScaleDivisorPerProgress>1.5</_TexAScaleDivisorPerProgress>
+            </shaderParameters>
+            <drawSize>(1, 1)</drawSize>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_SolringenRingFleck</defName>
+        <altitudeLayer>MapDataOverlay</altitudeLayer>
+        <fadeInTime>0.2</fadeInTime>
+        <fadeOutTime>0.3</fadeOutTime>
+        <solidTime>0.5</solidTime>
+        <growthRate>5</growthRate>
+        <useAttachLink>True</useAttachLink>
+        <graphicData>
+            <texPath>Things/Mote/RedLineGlow</texPath>
+            <graphicClass>Graphic_FleckPulse</graphicClass>
+            <shaderType>MoteMultiplyAddCircular</shaderType>
+            <color>(1, 0.843, 0.3, .7)</color>
+            <shaderParameters>
+                <_DistortionTex>/Things/Mote/RadiationDistortion_A</_DistortionTex>
+                <_texAScale>0.5</_texAScale>
+                <_texBScale>2</_texBScale>
+                <_texAScrollSpeed>0</_texAScrollSpeed>
+                <_texBScrollSpeed>-.4</_texBScrollSpeed>
+                <_Intensity>0.5</_Intensity>
+                <_InnerFadeAmount>0</_InnerFadeAmount>
+                <_DistortionIntensity>0.5</_DistortionIntensity>
+                <_TexAScaleDivisorPerProgress>1.5</_TexAScaleDivisorPerProgress>
+            </shaderParameters>
+            <drawSize>(3, 3)</drawSize>
+        </graphicData>
+    </FleckDef>
+
+    
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>BrightFlashTrail</defName>
+        <graphicData>
+            <texPath>Things/Mote/BrightFlash</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <color>(1, 1, 1)</color>
+        </graphicData>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>0</solidTime>
+        <fadeOutTime>0.25</fadeOutTime>
+        <growthRate>-1</growthRate>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>FeatherBrightFlashTrail</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/test_trail</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(2, 4)</drawSize>
+        </graphicData>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>0</solidTime>
+        <fadeOutTime>0.15</fadeOutTime>
+        <growthRate>-1</growthRate>
+    </FleckDef>
+
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_FlashSpreadStrong</defName>
+        <fadeInTime>0.1</fadeInTime>
+        <fadeOutTime>0.13</fadeOutTime>
+        <solidTime>0.1</solidTime>
+        <graphicData>
+            <texPath>Things/Mote/BrightFlash</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <color>(1, 0.843, 0.3, .7)</color>
+        </graphicData>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_InstantFlash</defName>
+        <growthRate>-3</growthRate>
+        <graphicData>
+            <texPath>Things/Mote/RedGlowBrightCore</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(16, 16)</drawSize>
+            <color>(1, 0.843, 0.3, .7)</color>
+        </graphicData>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0.01</fadeInTime>
+        <solidTime>0.25</solidTime>
+        <fadeOutTime>0.15</fadeOutTime>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_FlashMechBandGold</defName>
+        <growthRate>-3</growthRate>
+        <graphicData>
+            <texPath>Things/Mote/RedGlowBrightCore</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(16, 16)</drawSize>
+            <color>(1, 0.843, 0.3, .7)</color>
+        </graphicData>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0.01</fadeInTime>
+        <solidTime>0.25</solidTime>
+        <fadeOutTime>0.15</fadeOutTime>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_Mote_GoldFlashStrong</defName>
+        <graphicData>
+            <texPath>Things/Mote/BrightFlash</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <color>(1, 0.843, 0.3, 0.75)</color>
+        </graphicData>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0.1</fadeInTime>
+        <solidTime>0.25</solidTime>
+        <fadeOutTime>0.25</fadeOutTime>
+    </FleckDef>
+
+
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_BlastMechBandRedLine</defName>
+        <altitudeLayer>LightingOverlay</altitudeLayer>
+        <fadeInTime>0.1</fadeInTime>
+        <fadeOutTime>0.28</fadeOutTime>
+        <solidTime>0.1</solidTime>
+        <growthRate>64</growthRate>
+        <drawOffscreen>true</drawOffscreen>
+        <graphicData>
+            <texPath>Things/Mote/RedLineGlow</texPath>
+            <graphicClass>Graphic_FleckPulse</graphicClass>
+            <shaderType>MoteMultiplyAddCircular</shaderType>
+            <shaderParameters>
+                <_DistortionTex>/Things/Mote/RadiationDistortion_A</_DistortionTex>
+                <_texAScale>0.5</_texAScale>
+                <_texBScale>2</_texBScale>
+                <_texAScrollSpeed>0</_texAScrollSpeed>
+                <_texBScrollSpeed>-0.4</_texBScrollSpeed>
+                <_Intensity>0.5</_Intensity>
+                <_InnerFadeAmount>0</_InnerFadeAmount>
+                <_DistortionIntensity>0.5</_DistortionIntensity>
+                <_TexAScaleDivisorPerProgress>1.5</_TexAScaleDivisorPerProgress>
+            </shaderParameters>
+            <drawSize>(1, 1)</drawSize>
+            <color>(1, 0.843, 0.3, .7)</color>
+        </graphicData>
+    </FleckDef>
+
+    <FleckDef ParentName="FleckBase_Thrown">
+        <defName>MEXY_BlastMechBandGoldLine</defName>
+        <altitudeLayer>LightingOverlay</altitudeLayer>
+        <fadeInTime>0.1</fadeInTime>
+        <fadeOutTime>0.28</fadeOutTime>
+        <solidTime>1.12</solidTime>
+        <growthRate>11</growthRate>
+        <drawOffscreen>true</drawOffscreen>
+        <graphicData>
+            <texPath>Things/Mote/RedLineGlow</texPath>
+            <graphicClass>Graphic_FleckPulse</graphicClass>
+            <shaderType>MoteMultiplyAddCircular</shaderType>
+            <shaderParameters>
+                <_DistortionTex>/Things/Mote/RadiationDistortion_A</_DistortionTex>
+                <_texAScale>0.5</_texAScale>
+                <_texBScale>2</_texBScale>
+                <_texAScrollSpeed>0</_texAScrollSpeed>
+                <_texBScrollSpeed>-0.4</_texBScrollSpeed>
+                <_Intensity>0.5</_Intensity>
+                <_InnerFadeAmount>0</_InnerFadeAmount>
+                <_DistortionIntensity>0.5</_DistortionIntensity>
+                <_TexAScaleDivisorPerProgress>1.5</_TexAScaleDivisorPerProgress>
+            </shaderParameters>
+            <drawSize>(6, 6)</drawSize>
+            <color>(1, 0.843, 0.3, .7)</color>
+        </graphicData>
+    </FleckDef>
+
+    <FleckDef ParentName="FleckGlowDistortBackground">
+        <defName>MEXY_Building_TrapRepulsiveDistortion_Long</defName>
+        <fleckSystemClass>FleckSystemThrown</fleckSystemClass>
+        <altitudeLayer>MoteOverheadLow</altitudeLayer>
+        <graphicData>
+            <texPath>Things/Mote/Black</texPath>
+            <shaderParameters>
+                <_distortionIntensity>0.25</_distortionIntensity>
+                <_brightnessMultiplier>10.0</_brightnessMultiplier>
+                <_DistortionTex>/Milira/Effect/Distortion</_DistortionTex>
+            </shaderParameters>
+            <color>(0.95,0.93,0.42,1.0)</color>
+            <drawSize>(2, 2)</drawSize>
+        </graphicData>
+        <fadeInTime>0.05</fadeInTime>
+        <solidTime>0.45</solidTime>
+        <fadeOutTime>0.7</fadeOutTime>
+        <growthRate>25.0</growthRate>
+    </FleckDef>
+
+    <FleckDef ParentName="FleckGlowDistortBackground">
+        <defName>MEXY_TacticalGear_RepulsiveDistortion</defName>
+        <fleckSystemClass>FleckSystemThrown</fleckSystemClass>
+        <altitudeLayer>MoteOverheadLow</altitudeLayer>
+        <graphicData>
+            <texPath>Things/Mote/Black</texPath>
+            <shaderParameters>
+                <_distortionIntensity>0.25</_distortionIntensity>
+                <_brightnessMultiplier>10.0</_brightnessMultiplier>
+                <_DistortionTex>/Milira/Effect/Distortion</_DistortionTex>
+            </shaderParameters>
+            <color>(0.95,0.93,0.42,1.0)</color>
+            <drawSize>(2, 2)</drawSize>
+        </graphicData>
+        <fadeInTime>0.025</fadeInTime>
+        <solidTime>0.225</solidTime>
+        <fadeOutTime>0.35</fadeOutTime>
+        <growthRate>25.0</growthRate>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_DroneSpawnIntroRedLine</defName>
+        <altitudeLayer>MetaOverlays</altitudeLayer>
+        <fadeInTime>0.2</fadeInTime>
+        <fadeOutTime>0.6</fadeOutTime>
+        <solidTime>0.2</solidTime>
+        <growthRate>1.5</growthRate>
+        <drawOffscreen>true</drawOffscreen>
+        <graphicData>
+            <texPath>Things/Mote/RedLineGlow</texPath>
+            <graphicClass>Graphic_FleckPulse</graphicClass>
+            <shaderType>MoteMultiplyAddCircular</shaderType>
+            <shaderParameters>
+                <_DistortionTex>/Things/Mote/RadiationDistortion_A</_DistortionTex>
+                <_texAScale>0.5</_texAScale>
+                <_texBScale>2</_texBScale>
+                <_texAScrollSpeed>0</_texAScrollSpeed>
+                <_texBScrollSpeed>-0.4</_texBScrollSpeed>
+                <_Intensity>0.5</_Intensity>
+                <_InnerFadeAmount>0</_InnerFadeAmount>
+                <_DistortionIntensity>0.5</_DistortionIntensity>
+                <_TexAScaleDivisorPerProgress>1.5</_TexAScaleDivisorPerProgress>
+            </shaderParameters>
+            <drawSize>(0.75, 0.75)</drawSize>
+            <color>(1, 0.843, 0.3, .7)</color>
+        </graphicData>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_DroneFireMuzzle_Gold</defName>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>0.04</solidTime>
+        <fadeOutTime>0.12</fadeOutTime>
+        <growthRate>-1.2</growthRate>
+        <drawOffscreen>true</drawOffscreen>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/drone/jetflamebasegold_muzzle</texPath>
+            <graphicClass>Graphic_Fleck</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(1.4, 1.4)</drawSize>
+            <color>(1, 1, 1, 1)</color>
+        </graphicData>
+        <rotateTowardsMoveDirection>false</rotateTowardsMoveDirection>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_DroneFireMuzzle_Red</defName>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>0.04</solidTime>
+        <fadeOutTime>0.12</fadeOutTime>
+        <growthRate>-1.2</growthRate>
+        <drawOffscreen>true</drawOffscreen>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/drone/jetflamebasered_muzzle</texPath>
+            <graphicClass>Graphic_Fleck</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(1.4, 1.4)</drawSize>
+            <color>(1, 1, 1, 1)</color>
+        </graphicData>
+        <rotateTowardsMoveDirection>false</rotateTowardsMoveDirection>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_DroneFireMuzzle_Blue</defName>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>0.04</solidTime>
+        <fadeOutTime>0.12</fadeOutTime>
+        <growthRate>-1.2</growthRate>
+        <drawOffscreen>true</drawOffscreen>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/drone/jetflamebaseblue_muzzle</texPath>
+            <graphicClass>Graphic_Fleck</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>(1.4, 1.4)</drawSize>
+            <color>(1, 1, 1, 1)</color>
+        </graphicData>
+        <rotateTowardsMoveDirection>false</rotateTowardsMoveDirection>
+    </FleckDef>
+
+    
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer">
+        <defName>MEXY_BlastMechBandShockwave</defName>
+        <altitudeLayer>MoteOverheadLow</altitudeLayer>
+        <fadeInTime>0.04</fadeInTime>
+        <fadeOutTime>0.1</fadeOutTime>
+        <solidTime>0.8</solidTime>
+        <growthRate>5</growthRate>
+        <drawOffscreen>true</drawOffscreen>
+        <graphicData>
+            <graphicClass>Graphic_FleckPulse</graphicClass>
+            <texPath>Things/Mote/Black</texPath>
+            <shaderType>MoteLargeDistortionWave</shaderType>
+            <shaderParameters>
+                <_DistortionTex>/Things/Mote/PsychicDistortionCurrents</_DistortionTex>
+                <_NoiseTex>/Things/Mote/PsycastNoise</_NoiseTex>
+                <_distortionIntensity>0.066</_distortionIntensity>
+                <_brightnessMultiplier>1.15</_brightnessMultiplier>
+            </shaderParameters>
+            <drawSize>4</drawSize>
+            <color>(1, 0.843, 0.3, .7)</color>
+        </graphicData>
+    </FleckDef>
+</Defs>

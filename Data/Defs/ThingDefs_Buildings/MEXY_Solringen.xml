@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="BuildingBase">
+        <defName>MiliraExpandedXY_Solringen</defName>
+        <label>Solringen</label>
+        <description>A device constructed from dense and psionic-affinity materials, whose spatial-interference capabilities enable the creation of a focal point within a defined area to contain vast amounts of critical-state energy. Its built-in AI simulates the mental faculties of a superconscious entity, harnessing the focal energy to perform wide-area interference.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Building/Solringen_White</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(5,5)</drawSize>
+            <drawOffset>(0,0,0)</drawOffset>
+        </graphicData>
+        <uiIconScale>0.85</uiIconScale>
+        <tickerType>Normal</tickerType>
+        <altitudeLayer>Building</altitudeLayer>
+        <passability>PassThroughOnly</passability>
+        <castEdgeShadows>false</castEdgeShadows>
+        <rotatable>false</rotatable>
+        <fillPercent>0.5</fillPercent>
+        <canOverlapZones>false</canOverlapZones>
+        <pathCost>42</pathCost>
+        <statBases>
+            <WorkToBuild>80000</WorkToBuild>
+            <MaxHitPoints>5000</MaxHitPoints>
+            <Cleanliness>10</Cleanliness>
+            <Flammability>0</Flammability>
+            <Beauty>20</Beauty>
+            <DeteriorationRate>0.0</DeteriorationRate>
+        </statBases>
+        <size>(5,5)</size>
+        <costList>
+            <ComponentSpacer>10</ComponentSpacer>
+            <MEXY_GravilatticeAlloy>200</MEXY_GravilatticeAlloy>
+            <MEXY_PsycholuxCrystal>8</MEXY_PsycholuxCrystal>
+        </costList>
+        <building>
+            <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+            <claimable>true</claimable>
+        </building>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <constructionSkillPrerequisite>15</constructionSkillPrerequisite>
+        <specialDisplayRadius>0</specialDisplayRadius>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="MiliraExpandedXY.Buildings.CompProperties_Solringen_ApplyAoeHediff">
+                <nonCombatBuff>MiliraExpandedXY_Solringen_Buff</nonCombatBuff>
+                <combatBuff>MiliraExpandedXY_Solringen_BuffCombat</combatBuff>
+                <combatDebuff>MiliraExpandedXY_Solringen_DeBuffCombat</combatDebuff>
+            </li>
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>4500</basePowerConsumption>
+            </li>
+            <li Class="CompProperties_Flickable" />
+        </comps>
+        <placeWorkers></placeWorkers>
+    </ThingDef>
+
+
+
+</Defs>

@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ThingDef ParentName="MEXY_MoteBase_HighLayer">
+        <defName>MEXY_FoldedSpaceAccelerator_TrailMote</defName>
+        <thingClass>MiliraExpandedXY.Effects.GravityWellTrail_Mote</thingClass>
+        <altitudeLayer>MetaOverlays</altitudeLayer>
+        <drawOffscreen>true</drawOffscreen>
+        <mote>
+            <fadeInTime>0</fadeInTime>
+            <solidTime>99999</solidTime>
+            <fadeOutTime>0</fadeOutTime>
+            <growthRate>0</growthRate>
+        </mote>
+        <graphicData>
+            <renderQueue>9900</renderQueue>
+            <graphicClass>Graphic_Mote</graphicClass>
+            <texPath>Things/Mote/Black</texPath>
+            <shaderType>GravityWell</shaderType>
+            <shaderParameters>
+                <_DistortTex>/MiliraExpandedXY/Effect/Tex/SpaceWarpBulletTrailTex</_DistortTex>
+                <_Refraction>0</_Refraction>
+            </shaderParameters>
+            <drawSize>(1, 0.25)</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_CustomBullet" Name="MEXY_Bullet_FoldedSpace_Base" Abstract="True">
+        <thingClass>MiliraExpandedXY.GravityWellTrailProjectile</thingClass>
+        <graphicData>
+            <texPath>Things/Mote/Black</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>Mote</shaderType>
+            <drawSize>0</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_Bullet_FoldedSpace_Base">
+        <defName>MEXY_Bullet_FoldedSpace_Normal</defName>
+        <label>folded space accelerator round</label>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <explosionRadius>2.5</explosionRadius>
+            <damageAmountBase>100</damageAmountBase>
+            <armorPenetrationBase>2</armorPenetrationBase>
+            <stoppingPower>0</stoppingPower>
+            <speed>800</speed>
+            <soundExplode>Explosion_Bomb</soundExplode>
+            <flyOverhead>false</flyOverhead>
+        </projectile>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <useSpeed>true</useSpeed>
+                <useRandomTimeOffset>false</useRandomTimeOffset>
+                <useRandomTargetOffset>false</useRandomTargetOffset>
+                <trackFleckInfos />
+                <gravityTrailMoteDef>MEXY_FoldedSpaceAccelerator_TrailMote</gravityTrailMoteDef>
+                <gravityTrailWidth>0.3</gravityTrailWidth>
+                <gravityTrailHoldTicks>0</gravityTrailHoldTicks>
+                <gravityTrailFadeTicks>60</gravityTrailFadeTicks>
+                <gravityTrailMinRefraction>-0.25</gravityTrailMinRefraction>
+                <gravityTrailPenetrationBudget>155</gravityTrailPenetrationBudget>
+                <gravityTrailCellCost>1</gravityTrailCellCost>
+                <gravityTrailPawnCost>10</gravityTrailPawnCost>
+                <gravityTrailBuildingCost>40</gravityTrailBuildingCost>
+                <gravityTrailMiniExplosionRadius>0.5</gravityTrailMiniExplosionRadius>
+                <gravityTrailMiniExplosionDamage>3</gravityTrailMiniExplosionDamage>
+                <gravityTrailMiniExplosionArmorPenetration>0</gravityTrailMiniExplosionArmorPenetration>
+                <gravityTrailMaxDistance>150</gravityTrailMaxDistance>
+                <gravityTrailInterceptProjectiles>true</gravityTrailInterceptProjectiles>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_Bullet_FoldedSpace_Base">
+        <defName>MEXY_Bullet_FoldedSpace_Normal_Charged</defName>
+        <label>folded space accelerator charged round</label>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <explosionRadius>2.5</explosionRadius>
+            <damageAmountBase>150</damageAmountBase>
+            <armorPenetrationBase>3</armorPenetrationBase>
+            <stoppingPower>0</stoppingPower>
+            <speed>800</speed>
+            <soundExplode>Explosion_Bomb</soundExplode>
+            <flyOverhead>false</flyOverhead>
+        </projectile>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <useSpeed>true</useSpeed>
+                <useRandomTimeOffset>false</useRandomTimeOffset>
+                <useRandomTargetOffset>false</useRandomTargetOffset>
+                <trackFleckInfos />
+                <gravityTrailMoteDef>MEXY_FoldedSpaceAccelerator_TrailMote</gravityTrailMoteDef>
+                <gravityTrailWidth>0.3</gravityTrailWidth>
+                <gravityTrailHoldTicks>0</gravityTrailHoldTicks>
+                <gravityTrailFadeTicks>60</gravityTrailFadeTicks>
+                <gravityTrailMinRefraction>-0.25</gravityTrailMinRefraction>
+                <gravityTrailPenetrationBudget>232.5</gravityTrailPenetrationBudget>
+                <gravityTrailCellCost>1</gravityTrailCellCost>
+                <gravityTrailPawnCost>10</gravityTrailPawnCost>
+                <gravityTrailBuildingCost>40</gravityTrailBuildingCost>
+                <gravityTrailMiniExplosionRadius>0.5</gravityTrailMiniExplosionRadius>
+                <gravityTrailMiniExplosionDamage>3</gravityTrailMiniExplosionDamage>
+                <gravityTrailMiniExplosionArmorPenetration>0</gravityTrailMiniExplosionArmorPenetration>
+                <gravityTrailMaxDistance>150</gravityTrailMaxDistance>
+                <gravityTrailInterceptProjectiles>true</gravityTrailInterceptProjectiles>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_Bullet_FoldedSpace_Base">
+        <defName>MEXY_Bullet_FoldedSpace_Focused</defName>
+        <label>focused folded space accelerator round</label>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <explosionRadius>2.5</explosionRadius>
+            <damageAmountBase>70</damageAmountBase>
+            <armorPenetrationBase>2</armorPenetrationBase>
+            <stoppingPower>0</stoppingPower>
+            <speed>800</speed>
+            <soundExplode>Explosion_Bomb</soundExplode>
+            <flyOverhead>false</flyOverhead>
+        </projectile>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <useSpeed>true</useSpeed>
+                <useRandomTimeOffset>false</useRandomTimeOffset>
+                <useRandomTargetOffset>false</useRandomTargetOffset>
+                <trackFleckInfos />
+                <gravityTrailMoteDef>MEXY_FoldedSpaceAccelerator_TrailMote</gravityTrailMoteDef>
+                <gravityTrailWidth>0.3</gravityTrailWidth>
+                <gravityTrailHoldTicks>0</gravityTrailHoldTicks>
+                <gravityTrailFadeTicks>60</gravityTrailFadeTicks>
+                <gravityTrailMinRefraction>-0.25</gravityTrailMinRefraction>
+                <gravityTrailPenetrationBudget>155</gravityTrailPenetrationBudget>
+                <gravityTrailCellCost>1</gravityTrailCellCost>
+                <gravityTrailPawnCost>0</gravityTrailPawnCost>
+                <gravityTrailBuildingCost>0</gravityTrailBuildingCost>
+                <gravityTrailMiniExplosionRadius>0.5</gravityTrailMiniExplosionRadius>
+                <gravityTrailMiniExplosionDamage>3</gravityTrailMiniExplosionDamage>
+                <gravityTrailMiniExplosionArmorPenetration>0</gravityTrailMiniExplosionArmorPenetration>
+                <gravityTrailMaxDistance>150</gravityTrailMaxDistance>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_Bullet_FoldedSpace_Base">
+        <defName>MEXY_Bullet_FoldedSpace_Focused_Charged</defName>
+        <label>focused folded space accelerator charged round</label>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <explosionRadius>2.5</explosionRadius>
+            <damageAmountBase>105</damageAmountBase>
+            <armorPenetrationBase>3</armorPenetrationBase>
+            <stoppingPower>0</stoppingPower>
+            <speed>800</speed>
+            <soundExplode>Explosion_Bomb</soundExplode>
+            <flyOverhead>false</flyOverhead>
+        </projectile>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <useSpeed>true</useSpeed>
+                <useRandomTimeOffset>false</useRandomTimeOffset>
+                <useRandomTargetOffset>false</useRandomTargetOffset>
+                <trackFleckInfos />
+                <gravityTrailMoteDef>MEXY_FoldedSpaceAccelerator_TrailMote</gravityTrailMoteDef>
+                <gravityTrailWidth>0.3</gravityTrailWidth>
+                <gravityTrailHoldTicks>0</gravityTrailHoldTicks>
+                <gravityTrailFadeTicks>60</gravityTrailFadeTicks>
+                <gravityTrailMinRefraction>-0.25</gravityTrailMinRefraction>
+                <gravityTrailPenetrationBudget>232.5</gravityTrailPenetrationBudget>
+                <gravityTrailCellCost>1</gravityTrailCellCost>
+                <gravityTrailPawnCost>0</gravityTrailPawnCost>
+                <gravityTrailBuildingCost>0</gravityTrailBuildingCost>
+                <gravityTrailMiniExplosionRadius>0.5</gravityTrailMiniExplosionRadius>
+                <gravityTrailMiniExplosionDamage>3</gravityTrailMiniExplosionDamage>
+                <gravityTrailMiniExplosionArmorPenetration>0</gravityTrailMiniExplosionArmorPenetration>
+                <gravityTrailMaxDistance>150</gravityTrailMaxDistance>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_Bullet_FoldedSpace_Base">
+        <defName>MEXY_Bullet_FoldedSpace_Programmed</defName>
+        <label>programmed folded space accelerator round</label>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <explosionRadius>2.5</explosionRadius>
+            <damageAmountBase>100</damageAmountBase>
+            <armorPenetrationBase>2</armorPenetrationBase>
+            <stoppingPower>0</stoppingPower>
+            <speed>800</speed>
+            <soundExplode>Explosion_Bomb</soundExplode>
+            <flyOverhead>false</flyOverhead>
+        </projectile>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <useSpeed>true</useSpeed>
+                <useRandomTimeOffset>false</useRandomTimeOffset>
+                <useRandomTargetOffset>false</useRandomTargetOffset>
+                <trackFleckInfos />
+                <gravityTrailMoteDef>MEXY_FoldedSpaceAccelerator_TrailMote</gravityTrailMoteDef>
+                <gravityTrailWidth>0.3</gravityTrailWidth>
+                <gravityTrailHoldTicks>0</gravityTrailHoldTicks>
+                <gravityTrailFadeTicks>60</gravityTrailFadeTicks>
+                <gravityTrailMinRefraction>-0.25</gravityTrailMinRefraction>
+                <gravityTrailPenetrationBudget>155</gravityTrailPenetrationBudget>
+                <gravityTrailCellCost>1</gravityTrailCellCost>
+                <gravityTrailPawnCost>0</gravityTrailPawnCost>
+                <gravityTrailBuildingCost>0</gravityTrailBuildingCost>
+                <gravityTrailMiniExplosionRadius>0.5</gravityTrailMiniExplosionRadius>
+                <gravityTrailMiniExplosionDamage>3</gravityTrailMiniExplosionDamage>
+                <gravityTrailMiniExplosionArmorPenetration>0</gravityTrailMiniExplosionArmorPenetration>
+                <gravityTrailMaxDistance>150</gravityTrailMaxDistance>
+                <gravityTrailInterceptProjectiles>true</gravityTrailInterceptProjectiles>
+                <gravityTrailProgrammedSingleHit>true</gravityTrailProgrammedSingleHit>
+                <gravityTrailProgrammedDamagePoolMultiplier>2</gravityTrailProgrammedDamagePoolMultiplier>
+                <gravityTrailProgrammedDamageDef>MEXY_FoldedSpaceKineticMapping</gravityTrailProgrammedDamageDef>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_Bullet_FoldedSpace_Base">
+        <defName>MEXY_Bullet_FoldedSpace_Programmed_Charged</defName>
+        <label>programmed folded space accelerator charged round</label>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <explosionRadius>2.5</explosionRadius>
+            <damageAmountBase>100</damageAmountBase>
+            <armorPenetrationBase>3</armorPenetrationBase>
+            <stoppingPower>0</stoppingPower>
+            <speed>800</speed>
+            <soundExplode>Explosion_Bomb</soundExplode>
+            <flyOverhead>false</flyOverhead>
+        </projectile>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <useSpeed>true</useSpeed>
+                <useRandomTimeOffset>false</useRandomTimeOffset>
+                <useRandomTargetOffset>false</useRandomTargetOffset>
+                <trackFleckInfos />
+                <gravityTrailMoteDef>MEXY_FoldedSpaceAccelerator_TrailMote</gravityTrailMoteDef>
+                <gravityTrailWidth>0.3</gravityTrailWidth>
+                <gravityTrailHoldTicks>0</gravityTrailHoldTicks>
+                <gravityTrailFadeTicks>60</gravityTrailFadeTicks>
+                <gravityTrailMinRefraction>-0.25</gravityTrailMinRefraction>
+                <gravityTrailPenetrationBudget>232.5</gravityTrailPenetrationBudget>
+                <gravityTrailCellCost>1</gravityTrailCellCost>
+                <gravityTrailPawnCost>0</gravityTrailPawnCost>
+                <gravityTrailBuildingCost>0</gravityTrailBuildingCost>
+                <gravityTrailMiniExplosionRadius>0.5</gravityTrailMiniExplosionRadius>
+                <gravityTrailMiniExplosionDamage>3</gravityTrailMiniExplosionDamage>
+                <gravityTrailMiniExplosionArmorPenetration>0</gravityTrailMiniExplosionArmorPenetration>
+                <gravityTrailMaxDistance>150</gravityTrailMaxDistance>
+                <gravityTrailInterceptProjectiles>true</gravityTrailInterceptProjectiles>
+                <gravityTrailProgrammedSingleHit>true</gravityTrailProgrammedSingleHit>
+                <gravityTrailProgrammedDamagePoolMultiplier>2</gravityTrailProgrammedDamagePoolMultiplier>
+                <gravityTrailProgrammedDamageDef>MEXY_FoldedSpaceKineticMapping</gravityTrailProgrammedDamageDef>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseHumanMakeableGun" Class="MiliraExpandedXY.Weapons.MEXY_MultiModeWeaponDef">
+        <thingClass>MiliraExpandedXY.Weapons.MEXY_MultiModeWeapon</thingClass>
+        <tickerType>Normal</tickerType>
+        <defName>MEXY_FoldedSpaceAccelerator</defName>
+        <label>Folded Space Accelerator</label>
+        <description>A gravilattice accelerator that folds the space between muzzle and target into a compressed firing path. Its gravity-well trail tears through matter along the mapped line, while programmed rounds can unfold dense payload material into a brief unstable spatial field inside a target.</description>
+        <soundInteract>Interact_Rifle</soundInteract>
+        <equippedAngleOffset>0</equippedAngleOffset>
+        <uiIconScale>1.0</uiIconScale>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/FoldedSpaceAccelerator</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>2</drawSize>
+        </graphicData>
+        <statBases>
+            <DeteriorationRate>0.0</DeteriorationRate>
+            <Beauty>10</Beauty>
+            <WorkToMake>50000</WorkToMake>
+            <Mass>6</Mass>
+            <Flammability>0.0</Flammability>
+            <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+            <AccuracyTouch>1</AccuracyTouch>
+            <AccuracyShort>1</AccuracyShort>
+            <AccuracyMedium>1</AccuracyMedium>
+            <AccuracyLong>1</AccuracyLong>
+            <Ancot_WeaponMaxCharge>15</Ancot_WeaponMaxCharge>
+            <Ancot_WeaponChargeTick>9000</Ancot_WeaponChargeTick>
+            <Ancot_EnergyWeaponCorrectionFactor>1</Ancot_EnergyWeaponCorrectionFactor>
+            <Ancot_EnergyWeaponResetTime>36000</Ancot_EnergyWeaponResetTime>
+            <MEXY_EnergyRefillCost>12.5</MEXY_EnergyRefillCost>
+        </statBases>
+        <costList>
+            <MEXY_GravilatticeAlloy>50</MEXY_GravilatticeAlloy>
+            <ComponentSpacer>15</ComponentSpacer>
+            <MEXY_PsycholuxCrystal>4</MEXY_PsycholuxCrystal>
+            <Milira_SunPlateSteel>100</Milira_SunPlateSteel>
+        </costList>
+        <weaponTags inherit="false"></weaponTags>
+        <generateAllowChance>0</generateAllowChance>
+        <verbs>
+            <li>
+                <verbClass>MiliraExpandedXY.Weapons.MultiModeWeapon_Verb</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>MEXY_Bullet_FoldedSpace_Normal</defaultProjectile>
+                <burstShotCount>1</burstShotCount>
+                <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+                <requireLineOfSight>false</requireLineOfSight>
+                <warmupTime>2</warmupTime>
+                <range>150.1</range>
+                <soundCast>MEXY_AetheriumJudicateShoot</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>6</muzzleFlashScale>
+                <canGoWild>false</canGoWild>
+                <targetParams>
+                    <canTargetLocations>true</canTargetLocations>
+                </targetParams>
+                <aimingTargetMote>MEXY_Mote_TargetAim</aimingTargetMote>
+                <aimingTargetEffecter>MEXY_TargetExpandingPulse</aimingTargetEffecter>
+            </li>
+        </verbs>
+        <thingSetMakerTags>
+            <li>RewardStandardQualitySuper</li>
+        </thingSetMakerTags>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_MultiModeWeaponCharge">
+                <projectileCharged>MEXY_Bullet_FoldedSpace_Normal_Charged</projectileCharged>
+            </li>
+        </comps>
+        <recipeMaker>
+            <recipeUsers Inherit="false">
+                <li>MEXY_ParticleConstructor</li>
+            </recipeUsers>
+            <researchPrerequisite>MEXY_MappingReconstruction</researchPrerequisite>
+            <useIngredientsForColor>false</useIngredientsForColor>
+            <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+            <workSkill>Crafting</workSkill>
+            <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+            <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+            <skillRequirements>
+                <Crafting>15</Crafting>
+                <Intellectual>15</Intellectual>
+            </skillRequirements>
+            <displayPriority>1004</displayPriority>
+        </recipeMaker>
+        <tools>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>0.9</cooldownTime>
+            </li>
+        </tools>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.Weapons.RangeWeaponModesExtension">
+                <modes>
+                    <li>
+                        <Tag>MEXY_FoldedSpace_Normal_Tag</Tag>
+                        <Label>MEXY_FoldedSpace_Normal_Label</Label>
+                        <Description>Normal gravity trail shot.</Description>
+                        <PsyFocusCost>0</PsyFocusCost>
+                        <chargeCostPerShot>1</chargeCostPerShot>
+                        <projectileDef>MEXY_Bullet_FoldedSpace_Normal</projectileDef>
+                        <projectileDefCharge>MEXY_Bullet_FoldedSpace_Normal_Charged</projectileDefCharge>
+                        <fireEffecter>Milira_PlasmaChargeFire_Forward</fireEffecter>
+                        <fireEffecterCharge>Milira_PlasmaChargeFire_Forward</fireEffecterCharge>
+                        <VerbProps>
+                            <hasStandardCommand>true</hasStandardCommand>
+                            <burstShotCount>1</burstShotCount>
+                            <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+                            <requireLineOfSight>false</requireLineOfSight>
+                            <warmupTime>2</warmupTime>
+                            <range>150.1</range>
+                            <soundCast>MEXY_AetheriumJudicateShoot</soundCast>
+                            <soundCastTail>GunTail_Heavy</soundCastTail>
+                            <muzzleFlashScale>6</muzzleFlashScale>
+                            <canGoWild>false</canGoWild>
+                            <targetParams>
+                                <canTargetLocations>true</canTargetLocations>
+                            </targetParams>
+                            <aimingTargetMote>MEXY_Mote_TargetAim</aimingTargetMote>
+                            <aimingTargetEffecter>MEXY_TargetExpandingPulse</aimingTargetEffecter>
+                        </VerbProps>
+                    </li>
+                    <li>
+                        <Tag>MEXY_FoldedSpace_Focused_Tag</Tag>
+                        <Label>MEXY_FoldedSpace_Focused_Label</Label>
+                        <Description>Lower direct damage, no target penetration cost.</Description>
+                        <PsyFocusCost>0.01</PsyFocusCost>
+                        <chargeCostPerShot>3</chargeCostPerShot>
+                        <projectileDef>MEXY_Bullet_FoldedSpace_Focused</projectileDef>
+                        <projectileDefCharge>MEXY_Bullet_FoldedSpace_Focused_Charged</projectileDefCharge>
+                        <fireEffecter>Milira_PlasmaChargeFire_Forward</fireEffecter>
+                        <fireEffecterCharge>Milira_PlasmaChargeFire_Forward</fireEffecterCharge>
+                        <VerbProps>
+                            <hasStandardCommand>true</hasStandardCommand>
+                            <burstShotCount>1</burstShotCount>
+                            <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+                            <requireLineOfSight>false</requireLineOfSight>
+                            <warmupTime>2</warmupTime>
+                            <range>150.1</range>
+                            <soundCast>MEXY_AetheriumJudicateShoot</soundCast>
+                            <soundCastTail>GunTail_Heavy</soundCastTail>
+                            <muzzleFlashScale>8</muzzleFlashScale>
+                            <canGoWild>false</canGoWild>
+                            <targetParams>
+                                <canTargetLocations>true</canTargetLocations>
+                            </targetParams>
+                            <aimingTargetMote>MEXY_Mote_TargetAim</aimingTargetMote>
+                            <aimingTargetEffecter>MEXY_TargetExpandingPulse</aimingTargetEffecter>
+                        </VerbProps>
+                    </li>
+                    <li>
+                        <Tag>MEXY_FoldedSpace_Programmed_Tag</Tag>
+                        <Label>MEXY_FoldedSpace_Programmed_Label</Label>
+                        <Description>Single-hit programmed kinetic mapping round.</Description>
+                        <PsyFocusCost>0.02</PsyFocusCost>
+                        <chargeCostPerShot>5</chargeCostPerShot>
+                        <projectileDef>MEXY_Bullet_FoldedSpace_Programmed</projectileDef>
+                        <projectileDefCharge>MEXY_Bullet_FoldedSpace_Programmed_Charged</projectileDefCharge>
+                        <fireEffecter>Milira_PlasmaChargeFire_Forward</fireEffecter>
+                        <fireEffecterCharge>Milira_PlasmaChargeFire_Forward</fireEffecterCharge>
+                        <VerbProps>
+                            <hasStandardCommand>true</hasStandardCommand>
+                            <burstShotCount>1</burstShotCount>
+                            <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+                            <requireLineOfSight>false</requireLineOfSight>
+                            <warmupTime>4</warmupTime>
+                            <range>150.1</range>
+                            <soundCast>MEXY_AetheriumJudicateShootHeavy</soundCast>
+                            <soundCastTail>GunTail_Heavy</soundCastTail>
+                            <muzzleFlashScale>12</muzzleFlashScale>
+                            <canGoWild>false</canGoWild>
+                            <targetParams>
+                                <canTargetLocations>true</canTargetLocations>
+                            </targetParams>
+                            <aimingTargetMote>MEXY_Mote_TargetAim</aimingTargetMote>
+                            <aimingTargetEffecter>MEXY_TargetExpandingPulse</aimingTargetEffecter>
+                        </VerbProps>
+                    </li>
+                </modes>
+            </li>
+        </modExtensions>
+    </ThingDef>
+</Defs>

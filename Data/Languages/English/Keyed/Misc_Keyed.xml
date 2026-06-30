@@ -1,0 +1,627 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+    <LetterLabelPawnHypnotizedPreventedByShield>{PAWN_nameDef} immune to hypnosis</LetterLabelPawnHypnotizedPreventedByShield>
+
+    <LetterPawnHypnotizedPreventByShield>A revenant tried to hypnotize {PAWN_nameDef}, but was blocked by the smart shield's psionic resonance system.</LetterPawnHypnotizedPreventByShield>
+    <MEXY_Charged>Charged-</MEXY_Charged>
+    <TunerChargeLetter>Tuning</TunerChargeLetter>
+    <SharedChargeCost>Charge Cost</SharedChargeCost>
+    <MEXY_TuningLevel>Resonance Sync Rate</MEXY_TuningLevel>
+    <MEXY_MindTunerLevel>Tuner-Resonance Sync Rate</MEXY_MindTunerLevel>
+    <MEXY_ShieldBoost_Normal>Basic Overload</MEXY_ShieldBoost_Normal>
+    <MEXY_ShieldBoost_Overcharge>Psionic Resonance</MEXY_ShieldBoost_Overcharge>
+
+
+
+
+    <MEXY_MultiShootMode>Variable Fire Mode</MEXY_MultiShootMode>
+    <MEXY_Projectile>Projectile</MEXY_Projectile>
+    <MEXY_ProjectileCharged>Charged Projectile</MEXY_ProjectileCharged>
+    <MEXY_BurstCount>Burst Count: {0}</MEXY_BurstCount>
+    <MEXY_TickPerBurst>Burst Interval: {0}</MEXY_TickPerBurst>
+    <MEXY_Warmup>Aim Time: {0}</MEXY_Warmup>
+    <MEXY_Range>Range: {0}</MEXY_Range>
+    <MEXY_PsyfocusCostPerShot>Psyfocus Cost Per Shot: {0}</MEXY_PsyfocusCostPerShot>
+    <MEXY_ChargeCostPerShot>Weapon Charge Cost Per Shot: {0}</MEXY_ChargeCostPerShot>
+    <MEXY_DamageAmount>Damage: {0}</MEXY_DamageAmount>
+    <MEXY_Penetration>Armor Penetration: {0}</MEXY_Penetration>
+    <MEXY_ProjectileSpeed>Speed: {0}</MEXY_ProjectileSpeed>
+    <MEXY_ProjectInstantHit>Instant Hit</MEXY_ProjectInstantHit>
+    <MEXY_Second>seconds</MEXY_Second>
+    <MEXY_AmmoCostPerShot>Ammo Cost Per Shot: {0}</MEXY_AmmoCostPerShot>
+    <MEXY_UseAlteredProjectile>Special Projectile</MEXY_UseAlteredProjectile>
+    <MEXY_Recoil>Recoil: {0}</MEXY_Recoil>
+    <MEXY_Solringen_Mode>Toggle Combat Mode</MEXY_Solringen_Mode>
+    <MEXY_Solringen_ModeDesc>Switch between combat mode and non-combat mode.</MEXY_Solringen_ModeDesc>
+
+    <MEXY_CannotUseHediffSeverityTooHigh>Mind overload has reached its limit, cannot continue absorption</MEXY_CannotUseHediffSeverityTooHigh>
+    <MEXY_CannotUsePsyonicTunerNotFound>Psionic tuner not found</MEXY_CannotUsePsyonicTunerNotFound>
+    <MEXY_WillExceedHediffMaxSeverity>Will exceed maximum limit</MEXY_WillExceedHediffMaxSeverity>
+    <CommandTunerNotEnoughCharge>Tuner charge insufficient to support this activation</CommandTunerNotEnoughCharge>
+    <ScytheLux_CompLabel_TunerCharge>Tuner Charge</ScytheLux_CompLabel_TunerCharge>
+    <ScytheLux_CompLabel_Psyfocus>Current Psyfocus</ScytheLux_CompLabel_Psyfocus>
+    <ScytheLux_CompLabel_FocusCostPerTarget>Cost Per Target</ScytheLux_CompLabel_FocusCostPerTarget>
+    <ScytheLux_CompLabel_MaxTarget>Max Target Count</ScytheLux_CompLabel_MaxTarget>
+    <ScytheLux_CompLabel_TargetCount>Current Target Count</ScytheLux_CompLabel_TargetCount>
+    <MEXY_DeathOmen_Arrived>Death Omen Arrived</MEXY_DeathOmen_Arrived>
+
+    <MEXY_ResetDefaults>Reset</MEXY_ResetDefaults>
+
+    <MEXY_SkillSettings>Skills</MEXY_SkillSettings>
+    <MEXY_Katana>Katana</MEXY_Katana>
+    <MEXY_GreatSword>Great Sword</MEXY_GreatSword>
+    <MEXY_Hammer>War Hammer</MEXY_Hammer>
+    <MEXY_Lance>Lance</MEXY_Lance>
+    <MEXY_Scythe>Scythe</MEXY_Scythe>
+    <MEXY_Spear>Spear</MEXY_Spear>
+    <MEXY_LuxPlume>Luxplume Array</MEXY_LuxPlume>
+
+    <MEXY_PsyFocusConsumption>Psyfocus-Consumption: {0}</MEXY_PsyFocusConsumption>
+    <MEXY_EntropyGain>Psychic Entropy-Gain: {0}</MEXY_EntropyGain>
+    <MEXY_ProjectileCount>Projectile-Count:</MEXY_ProjectileCount>
+
+    <MEXY_ProjDirDamage>Projectile-Damage: {0}</MEXY_ProjDirDamage>
+    <MEXY_ProjDirPenetration>Projectile-Penetration: {0}</MEXY_ProjDirPenetration>
+    <MEXY_ProjDirStunRatio>Projectile-Damage to Stun Conversion Ratio: {0}</MEXY_ProjDirStunRatio>
+    <MEXY_ProjDirBuildingScale>Projectile-Extra Building Damage Multiplier: {0}</MEXY_ProjDirBuildingScale>
+    <MEXY_ProjDirRange>Projectile-Damage Detection Range: {0}</MEXY_ProjDirRange>
+    <MEXY_ProjDirCEPenetration>Projectile-Damage Penetration(CE): {0}</MEXY_ProjDirCEPenetration>
+
+
+    <MEXY_ProjExpDamage>Projectile-Explosion Damage: {0}</MEXY_ProjExpDamage>
+    <MEXY_ProjExpPenetration>Projectile-Explosion Penetration: {0}</MEXY_ProjExpPenetration>
+    <MEXY_ProjExpStunRatio>Projectile-Explosion Damage to Stun Conversion Ratio: {0}</MEXY_ProjExpStunRatio>
+    <MEXY_ProjExpBuildingScale>Projectile-Explosion Extra Building Damage Multiplier: {0}</MEXY_ProjExpBuildingScale>
+    <MEXY_ProjExpRange>Projectile-Explosion Range: {0}</MEXY_ProjExpRange>
+    <MEXY_ProjExpCEPenetration>Projectile-Explosion Damage Penetration(CE): {0}</MEXY_ProjExpCEPenetration>
+
+    <MEXY_FlyDirDamage>Damage: {0}</MEXY_FlyDirDamage>
+    <MEXY_FlyDirPenetration>Penetration: {0}</MEXY_FlyDirPenetration>
+    <MEXY_FlyDirStunRatio>Damage to Stun Conversion Ratio: {0}</MEXY_FlyDirStunRatio>
+    <MEXY_FlyDirBuildingScale>Extra Building Damage Multiplier: {0}</MEXY_FlyDirBuildingScale>
+    <MEXY_FlyDirRange>Damage Detection Range: {0}</MEXY_FlyDirRange>
+    <MEXY_FlyDirCEPenetration>Damage Penetration(CE): {0}</MEXY_FlyDirCEPenetration>
+
+    <MEXY_FlyExpDamage>Explosion Damage: {0}</MEXY_FlyExpDamage>
+    <MEXY_FlyExpPenetration>Explosion Penetration: {0}</MEXY_FlyExpPenetration>
+    <MEXY_FlyExpStunRatio>Explosion Damage to Stun Conversion Ratio: {0}</MEXY_FlyExpStunRatio>
+    <MEXY_FlyExpBuildingScale>Explosion Extra Building Damage Multiplier: {0}</MEXY_FlyExpBuildingScale>
+    <MEXY_FlyExpRange>Explosion Range: {0}</MEXY_FlyExpRange>
+    <MEXY_FlyExpCEPenetration>Explosion Damage Penetration(CE): {0}</MEXY_FlyExpCEPenetration>
+
+
+
+    <MEXY_GreatSword_LuxPlume>Sigar's Formation Breaker</MEXY_GreatSword_LuxPlume>
+    <MEXY_GreatSword_LuxPlumeAdvanced>Sigar's Annihilation Ray</MEXY_GreatSword_LuxPlumeAdvanced>
+    <MEXY_Hammer_LuxPlume>Sluud's Earth Splitter</MEXY_Hammer_LuxPlume>
+    <MEXY_Hammer_LuxPlumeAdvanced>Sluud's Falling Star Strike</MEXY_Hammer_LuxPlumeAdvanced>
+    <MEXY_LanceCharge_LuxPlume>Jerol's Charge Formation</MEXY_LanceCharge_LuxPlume>
+    <MEXY_LanceVolly_LuxPlume>Jerol's Circling Assault</MEXY_LanceVolly_LuxPlume>
+    <MEXY_ScytheSlash_LuxPlume>Guna's Soul Strike</MEXY_ScytheSlash_LuxPlume>
+    <MEXY_ScytheChain_LuxPlume>Guna's Omen Chain Slash</MEXY_ScytheChain_LuxPlume>
+    <MEXY_RiftEdgeScreenSlash_LuxPlume>Rift Edge Screen Severance</MEXY_RiftEdgeScreenSlash_LuxPlume>
+    <MEXY_Spear_LuxPlume>Rota's Light Spear</MEXY_Spear_LuxPlume>
+    <MEXY_Spear_LuxPlume_Advanced>Rota's Falling Star Impact</MEXY_Spear_LuxPlume_Advanced>
+    <MEXY_BladeSlash_LuxPlume>Marlena's Slash</MEXY_BladeSlash_LuxPlume>
+    <MEXY_BladeLuxAdv_LuxPlume>Marlena's Eclipse Blade Dance</MEXY_BladeLuxAdv_LuxPlume>
+    <MEXY_BladeLuxAdv_LuxPlume1>Eclipse Blade Dance-Stage 1</MEXY_BladeLuxAdv_LuxPlume1>
+    <MEXY_BladeLuxAdv_LuxPlume2>Eclipse Blade Dance-Stage 2</MEXY_BladeLuxAdv_LuxPlume2>
+    <MEXY_BladeLuxAdv_LuxPlume3>Eclipse Blade Dance-Stage 3</MEXY_BladeLuxAdv_LuxPlume3>
+
+    <MEXY_BurstMove_LuxPlume_Advanced>Phase Sprint</MEXY_BurstMove_LuxPlume_Advanced>
+    <MEXY_BurstEnergy_LuxPlume_Advanced>Overload Channeling</MEXY_BurstEnergy_LuxPlume_Advanced>
+    <MEXY_RoundSlash_LuxPlume_Advanced>Heavenly Wing Spin Slash</MEXY_RoundSlash_LuxPlume_Advanced>
+    <MEXY_Base_Luxplume_Skyfaller>Heavenly Feather Bombardment</MEXY_Base_Luxplume_Skyfaller>
+
+    <!-- Weapon Settings -->
+    <MEXY_WeaponSettings>Weapon Settings</MEXY_WeaponSettings>
+    <MEXY_Aetherim_Judicator>Aetherim Judicator</MEXY_Aetherim_Judicator>
+    <MEXY_Annihilation_Storm>Annihilation Storm</MEXY_Annihilation_Storm>
+    
+    <!-- Weapon Mode Labels -->
+    <MEXY_NormalMode_Label>Standard Mode</MEXY_NormalMode_Label>
+    <MEXY_ExplosionBullet_Label>Explosion Mode</MEXY_ExplosionBullet_Label>
+    <MEXY_RailStrike_Label>Railgun Strike</MEXY_RailStrike_Label>
+    <MEXY_ConcentratePower_Label>Concentrated Power</MEXY_ConcentratePower_Label>
+    <MEXY_StromShot_Label>Storm Shot</MEXY_StromShot_Label>
+    
+    <!-- Weapon Settings Labels -->
+    <MEXY_WeaponMode>Weapon Mode: {0}</MEXY_WeaponMode>
+    <MEXY_RequireLineOfSight>Require Line of Sight</MEXY_RequireLineOfSight>
+    <MEXY_CanGoWild>Can Go Wild</MEXY_CanGoWild>
+    <MEXY_StoppingPower>Stopping Power: {0}</MEXY_StoppingPower>
+    
+    <!-- Projectile Settings Labels -->
+    <MEXY_ProjectileSettings>Projectile: {0}</MEXY_ProjectileSettings>
+    
+    <!-- Weapon Page Labels -->
+    <MEXY_BasicData>Basic Data</MEXY_BasicData>
+    <MEXY_ShootingModes>Shooting Modes</MEXY_ShootingModes>
+    <MEXY_ProjectileData>Projectile Data</MEXY_ProjectileData>
+    <MEXY_WeaponBasicDataPlaceholder>Basic weapon data settings (to be implemented)</MEXY_WeaponBasicDataPlaceholder>
+
+    <!-- Drone Behavior Editor -->
+    <MEXY_DroneEditor_Title>Drone Platform Behavior Editor</MEXY_DroneEditor_Title>
+    <MEXY_DroneEditor_Drone>Drone</MEXY_DroneEditor_Drone>
+    <MEXY_DroneEditor_DroneSlots>Drone {0}/{1}</MEXY_DroneEditor_DroneSlots>
+    <MEXY_DroneEditor_StatusEnergy>Energy reserve</MEXY_DroneEditor_StatusEnergy>
+    <MEXY_DroneEditor_StatusDroneSlots>Drone slots</MEXY_DroneEditor_StatusDroneSlots>
+    <MEXY_DroneEditor_DroneInfo>Drone Info</MEXY_DroneEditor_DroneInfo>
+    <MEXY_DroneEditor_NoDroneOnPlatform>No drone on this platform.</MEXY_DroneEditor_NoDroneOnPlatform>
+    <MEXY_DroneEditor_NoDroneSelected>No drone selected.</MEXY_DroneEditor_NoDroneSelected>
+    <MEXY_DroneEditor_Selected>Selected: {0}</MEXY_DroneEditor_Selected>
+    <MEXY_DroneEditor_PowerEfficiency>Combat x{0} | Upgrade energy x{1} | Energy x{2}</MEXY_DroneEditor_PowerEfficiency>
+    <MEXY_DroneEditor_AutoReleaseWhenDrafted>Auto release when drafted</MEXY_DroneEditor_AutoReleaseWhenDrafted>
+    <MEXY_DroneEditor_AutoReturnWhileDrafted>Auto return while drafted</MEXY_DroneEditor_AutoReturnWhileDrafted>
+    <MEXY_DroneEditor_DraftedIdleReturnDelay>Drafted idle return delay</MEXY_DroneEditor_DraftedIdleReturnDelay>
+    <MEXY_DroneEditor_AutoReturnWhileUndrafted>Auto return while undrafted</MEXY_DroneEditor_AutoReturnWhileUndrafted>
+    <MEXY_DroneEditor_UndraftedIdleReturnDelay>Undrafted idle return delay</MEXY_DroneEditor_UndraftedIdleReturnDelay>
+    <MEXY_DroneEditor_CurrentSeconds>Current: {0}s</MEXY_DroneEditor_CurrentSeconds>
+    <MEXY_DroneCarrier_DefaultLabel>Drone carrier</MEXY_DroneCarrier_DefaultLabel>
+    <MEXY_DroneCarrier_MissingDrone>&lt;missing drone&gt;</MEXY_DroneCarrier_MissingDrone>
+    <MEXY_DroneCarrier_StatusStored>Stored</MEXY_DroneCarrier_StatusStored>
+    <MEXY_DroneCarrier_StatusDeployed>Deployed</MEXY_DroneCarrier_StatusDeployed>
+    <MEXY_DroneCarrier_MenuDroneLabel>{0} ({1})</MEXY_DroneCarrier_MenuDroneLabel>
+    <MEXY_DroneCarrier_MenuAllStored>All stored drones ({0})</MEXY_DroneCarrier_MenuAllStored>
+    <MEXY_DroneCarrier_MenuAllDeployed>All deployed drones ({0})</MEXY_DroneCarrier_MenuAllDeployed>
+    <MEXY_DroneCarrier_NoStoredDrones>No stored drones</MEXY_DroneCarrier_NoStoredDrones>
+    <MEXY_DroneCarrier_NoDeployedDrones>No deployed drones</MEXY_DroneCarrier_NoDeployedDrones>
+    <MEXY_DroneCarrier_NoDrones>No drones</MEXY_DroneCarrier_NoDrones>
+    <MEXY_DroneCarrier_NoCarrier>No drone carrier</MEXY_DroneCarrier_NoCarrier>
+    <MEXY_DroneCarrier_MenuCarrierLabel>{0} ({1}/{2}, {3}/{4})</MEXY_DroneCarrier_MenuCarrierLabel>
+    <MEXY_DroneCarrier_AutoTargetMenuLabel>{0} / {1}</MEXY_DroneCarrier_AutoTargetMenuLabel>
+    <MEXY_DroneCarrier_AutoTargetModeAuto>Auto</MEXY_DroneCarrier_AutoTargetModeAuto>
+    <MEXY_DroneCarrier_AutoTargetModeManual>Manual</MEXY_DroneCarrier_AutoTargetModeManual>
+    <MEXY_DroneCarrier_AutoTargetAllAuto>All auto</MEXY_DroneCarrier_AutoTargetAllAuto>
+    <MEXY_DroneCarrier_AutoTargetAllManual>All manual</MEXY_DroneCarrier_AutoTargetAllManual>
+    <MEXY_DroneCarrier_On>On</MEXY_DroneCarrier_On>
+    <MEXY_DroneCarrier_Off>Off</MEXY_DroneCarrier_Off>
+    <MEXY_DroneCarrier_InvalidTarget>Invalid target.</MEXY_DroneCarrier_InvalidTarget>
+    <MEXY_DroneCarrier_UnableToStartModuleCommand>Unable to start drone module command.</MEXY_DroneCarrier_UnableToStartModuleCommand>
+    <MEXY_DroneCarrier_MessageReleased>[MEXY Drone] Released {0} drone(s).</MEXY_DroneCarrier_MessageReleased>
+    <MEXY_DroneCarrier_MessageStoredDroneNotAllowed>[MEXY Drone] Stored drone is not allowed by this carrier.</MEXY_DroneCarrier_MessageStoredDroneNotAllowed>
+    <MEXY_DroneCarrier_MessageNoStoredToRelease>[MEXY Drone] No stored drones to release.</MEXY_DroneCarrier_MessageNoStoredToRelease>
+    <MEXY_DroneCarrier_MessageRecalling>[MEXY Drone] Recalling {0} drone(s).</MEXY_DroneCarrier_MessageRecalling>
+    <MEXY_DroneCarrier_MessageNoDeployedToRecall>[MEXY Drone] No deployed drones to recall.</MEXY_DroneCarrier_MessageNoDeployedToRecall>
+    <MEXY_DroneCarrier_CannotReachEditor>[MEXY Drone] Cannot reach editor station.</MEXY_DroneCarrier_CannotReachEditor>
+    <MEXY_DroneCarrier_MessageNoLongerAvailable>[MEXY Drone] Drone carrier is no longer available.</MEXY_DroneCarrier_MessageNoLongerAvailable>
+    <MEXY_DroneCarrier_CommandReleaseLabel>Release</MEXY_DroneCarrier_CommandReleaseLabel>
+    <MEXY_DroneCarrier_CommandReleaseTooltip>Release stored drones from this pawn's drone carriers.</MEXY_DroneCarrier_CommandReleaseTooltip>
+    <MEXY_DroneCarrier_CommandRecallLabel>Recall</MEXY_DroneCarrier_CommandRecallLabel>
+    <MEXY_DroneCarrier_CommandRecallTooltip>Recall deployed drones back into this pawn's drone carriers.</MEXY_DroneCarrier_CommandRecallTooltip>
+    <MEXY_DroneCarrier_EnergyFuelLabel>Fuel {0}/{1}</MEXY_DroneCarrier_EnergyFuelLabel>
+    <MEXY_DroneCarrier_EnergyTooltipFuel>Harness fuel energy&#10;Energy {0} / {1}&#10;Source: drone carrier harness fuel reserve.</MEXY_DroneCarrier_EnergyTooltipFuel>
+    <MEXY_DroneCarrier_EnergyTooltipPsyfocus>Psyfocus energy&#10;Energy {0} / {1}&#10;Psyfocus: {2}&#10;Source: owner's psyfocus.</MEXY_DroneCarrier_EnergyTooltipPsyfocus>
+    <MEXY_DroneCarrier_AutoFuelLabel>Fuel: {0}</MEXY_DroneCarrier_AutoFuelLabel>
+    <MEXY_DroneCarrier_AutoFuelTooltip>Automatic fuel refill is {0}. Click to toggle.</MEXY_DroneCarrier_AutoFuelTooltip>
+    <MEXY_DroneCarrier_SupportManualTooltip>Left-click: assign a manual target for deployed drones with this module.</MEXY_DroneCarrier_SupportManualTooltip>
+    <MEXY_DroneCarrier_SupportAutoTooltip>Right-click: toggle automatic target searching for stored or deployed drones with this module.</MEXY_DroneCarrier_SupportAutoTooltip>
+    <MEXY_DroneCarrier_AutoSeekLabel>Auto Seek</MEXY_DroneCarrier_AutoSeekLabel>
+    <MEXY_DroneCarrier_AutoSeekManualTooltip>Left-click: assign a manual hostile target for a deployed auto-seek drone.</MEXY_DroneCarrier_AutoSeekManualTooltip>
+    <MEXY_DroneCarrier_AutoSeekAutoTooltip>Right-click: toggle automatic target searching for stored or deployed auto-seek drones.</MEXY_DroneCarrier_AutoSeekAutoTooltip>
+    <MEXY_DroneCarrier_ShieldNodeLabel>Shield Node</MEXY_DroneCarrier_ShieldNodeLabel>
+    <MEXY_DroneCarrier_ShieldNodeTooltip>Left-click: order shield node hub drones to create a shield node.</MEXY_DroneCarrier_ShieldNodeTooltip>
+    <MEXY_DroneCarrier_ShieldNodeDismissTooltip>Right-click: order shield node hub drones to dismiss their shield node.</MEXY_DroneCarrier_ShieldNodeDismissTooltip>
+    <MEXY_DroneCarrier_ShieldSupportLabel>Shield Support</MEXY_DroneCarrier_ShieldSupportLabel>
+    <MEXY_DroneCarrier_ShieldSupportTooltip>Left-click: order shield node support drones to join an existing shield node.</MEXY_DroneCarrier_ShieldSupportTooltip>
+    <MEXY_DroneCarrier_ShieldSupportLeaveTooltip>Right-click: order shield node support drones to leave their shield node.</MEXY_DroneCarrier_ShieldSupportLeaveTooltip>
+    <MEXY_DroneCarrier_AutoJoinLabel>Auto Join</MEXY_DroneCarrier_AutoJoinLabel>
+    <MEXY_DroneCarrier_AutoJoinTooltip>Open shield support auto-join controls.</MEXY_DroneCarrier_AutoJoinTooltip>
+    <MEXY_DroneCarrier_EditFloatMenu>Edit drone carrier...</MEXY_DroneCarrier_EditFloatMenu>
+    <MEXY_DroneEditor_CopiedDroneSettings>Copied Drone settings.</MEXY_DroneEditor_CopiedDroneSettings>
+    <MEXY_DroneEditor_PastedDroneSettings>Pasted Drone settings.</MEXY_DroneEditor_PastedDroneSettings>
+    <MEXY_DroneEditor_CopiedExemodSettings>Copied Exemod settings.</MEXY_DroneEditor_CopiedExemodSettings>
+    <MEXY_DroneEditor_PastedExemodSettings>Pasted Exemod settings.</MEXY_DroneEditor_PastedExemodSettings>
+    <MEXY_DroneEditor_CopiedDecisionUnitSettings>Copied DecisionUnit settings.</MEXY_DroneEditor_CopiedDecisionUnitSettings>
+    <MEXY_DroneEditor_PastedDecisionUnitSettings>Pasted DecisionUnit settings.</MEXY_DroneEditor_PastedDecisionUnitSettings>
+    <MEXY_DroneEditor_CopiedDroneInfoSettings>Copied Drone Info settings.</MEXY_DroneEditor_CopiedDroneInfoSettings>
+    <MEXY_DroneEditor_PastedDroneInfoSettings>Pasted Drone Info settings.</MEXY_DroneEditor_PastedDroneInfoSettings>
+    <MEXY_DroneEditor_ExemodCapacityInsufficient>Exemod capacity insufficient: copied {0}, target capacity {1}.</MEXY_DroneEditor_ExemodCapacityInsufficient>
+    <MEXY_DroneEditor_DecisionUnitCapacityInsufficient>DecisionUnit capacity insufficient: copied {0}, target capacity {1}.</MEXY_DroneEditor_DecisionUnitCapacityInsufficient>
+    <MEXY_DroneEditor_SkippedDecisionUnitWhilePastingDroneSettings>Skipped DecisionUnit while pasting Drone settings</MEXY_DroneEditor_SkippedDecisionUnitWhilePastingDroneSettings>
+    <MEXY_DroneEditor_RemovedDecisionUnitAfterExemodPaste>Removed DecisionUnit after Exemod paste</MEXY_DroneEditor_RemovedDecisionUnitAfterExemodPaste>
+    <MEXY_DroneEditor_SkippedDecisionUnitWhilePasting>Skipped DecisionUnit while pasting</MEXY_DroneEditor_SkippedDecisionUnitWhilePasting>
+    <MEXY_DroneEditor_Exemod>Exemod</MEXY_DroneEditor_Exemod>
+    <MEXY_DroneEditor_ExemodSlots>Exemod {0}/{1}</MEXY_DroneEditor_ExemodSlots>
+    <MEXY_DroneEditor_ExemodInfo>Exemod Info</MEXY_DroneEditor_ExemodInfo>
+    <MEXY_DroneEditor_NoExecuteModuleSelectedDetails>No execute module selected.&#10;Details: &lt;placeholder&gt;</MEXY_DroneEditor_NoExecuteModuleSelectedDetails>
+    <MEXY_DroneEditor_NoExecuteModuleInstalled>No execute module installed.</MEXY_DroneEditor_NoExecuteModuleInstalled>
+    <MEXY_DroneEditor_SelectedDetails>Selected: {0}&#10;ID: {1}&#10;{2}</MEXY_DroneEditor_SelectedDetails>
+    <MEXY_DroneEditor_Tactic>Tactic</MEXY_DroneEditor_Tactic>
+    <MEXY_DroneEditor_SelectExemodFirst>Select an Exemod first.</MEXY_DroneEditor_SelectExemodFirst>
+    <MEXY_DroneEditor_SelectExemodFirstDetails>Select an Exemod first.&#10;Details: &lt;placeholder&gt;</MEXY_DroneEditor_SelectExemodFirstDetails>
+    <MEXY_DroneEditor_SessionTacticInfo>Session/Tactic Info</MEXY_DroneEditor_SessionTacticInfo>
+    <MEXY_DroneEditor_NoValidTacticForExemod>No valid tactic for this Exemod.</MEXY_DroneEditor_NoValidTacticForExemod>
+    <MEXY_DroneEditor_NoSessionTacticSelectedDetails>No session/tactic selected.&#10;Details: &lt;placeholder&gt;</MEXY_DroneEditor_NoSessionTacticSelectedDetails>
+    <MEXY_DroneEditor_SelectedTacticDetails>Selected: {0}&#10;ID: {1}&#10;{2}</MEXY_DroneEditor_SelectedTacticDetails>
+    <MEXY_DroneEditor_DecisionUnit>DecisionUnit</MEXY_DroneEditor_DecisionUnit>
+    <MEXY_DroneEditor_DecisionUnitSlots>DecisionUnit {0}/{1}</MEXY_DroneEditor_DecisionUnitSlots>
+    <MEXY_DroneEditor_DecisionUnitStats>tier={0}</MEXY_DroneEditor_DecisionUnitStats>
+    <MEXY_DroneEditor_ComputeUse>execute power x{0}</MEXY_DroneEditor_ComputeUse>
+    <MEXY_DroneEditor_NoDecisionUnitConfigured>No decision unit configured.</MEXY_DroneEditor_NoDecisionUnitConfigured>
+    <MEXY_DroneEditor_NoDroneCapacityAvailable>No drone capacity available</MEXY_DroneEditor_NoDroneCapacityAvailable>
+    <MEXY_DroneEditor_NoEditorAddableDronePreset>No editor-addable drone preset available</MEXY_DroneEditor_NoEditorAddableDronePreset>
+    <MEXY_DroneEditor_DroneNotAllowedByCarrier>{0} is not allowed by this carrier.</MEXY_DroneEditor_DroneNotAllowedByCarrier>
+    <MEXY_DroneEditor_NoExemodSlotAvailable>No Exemod slot available</MEXY_DroneEditor_NoExemodSlotAvailable>
+    <MEXY_DroneEditor_NoMoreExemodAvailable>No more Exemod available</MEXY_DroneEditor_NoMoreExemodAvailable>
+    <MEXY_DroneEditor_Changes>Changes</MEXY_DroneEditor_Changes>
+    <MEXY_DroneEditor_Reset>Reset</MEXY_DroneEditor_Reset>
+    <MEXY_DroneEditor_Confirm>Confirm</MEXY_DroneEditor_Confirm>
+    <MEXY_DroneEditor_Cancel>Cancel</MEXY_DroneEditor_Cancel>
+    <MEXY_DroneEditor_StagedChanges>Staged Changes</MEXY_DroneEditor_StagedChanges>
+    <MEXY_DroneEditor_NoStagedChanges>No staged changes.</MEXY_DroneEditor_NoStagedChanges>
+    <MEXY_DroneEditor_MaterialChanges>Material Changes</MEXY_DroneEditor_MaterialChanges>
+    <MEXY_DroneEditor_RequiredMaterials>Required Materials</MEXY_DroneEditor_RequiredMaterials>
+    <MEXY_DroneEditor_NoStagedMaterialCost>No staged material cost.</MEXY_DroneEditor_NoStagedMaterialCost>
+    <MEXY_DroneEditor_MissingDef>&lt;missing def&gt;</MEXY_DroneEditor_MissingDef>
+    <MEXY_DroneEditor_MaterialCount>{0} x{1}</MEXY_DroneEditor_MaterialCount>
+    <MEXY_DroneEditor_MaterialAvailability>{0} {1}/{2}</MEXY_DroneEditor_MaterialAvailability>
+    <MEXY_DroneEditor_NotEnoughMaterials>Not enough materials: {0}</MEXY_DroneEditor_NotEnoughMaterials>
+    <MEXY_DroneEditor_DebugBypassMaterials>Debug mode: resource limits ignored and changes applied.</MEXY_DroneEditor_DebugBypassMaterials>
+    <MEXY_DroneEditor_RefundedMaterials>Refunded Materials</MEXY_DroneEditor_RefundedMaterials>
+    <MEXY_DroneEditor_NoStagedMaterialRefund>No staged material refund.</MEXY_DroneEditor_NoStagedMaterialRefund>
+    <MEXY_DroneEditor_ChangeAddDrone>Add drone: {0}</MEXY_DroneEditor_ChangeAddDrone>
+    <MEXY_DroneEditor_ChangeDestroyDrone>Destroy drone: {0}</MEXY_DroneEditor_ChangeDestroyDrone>
+    <MEXY_DroneEditor_ChangeUpdateAutoReturnSettings>Update auto-return settings: {0}</MEXY_DroneEditor_ChangeUpdateAutoReturnSettings>
+    <MEXY_DroneEditor_ChangeInstallExemod>Install Exemod: {0} -&gt; {1}</MEXY_DroneEditor_ChangeInstallExemod>
+    <MEXY_DroneEditor_ChangeUpdateExemod>Update Exemod: {0} -&gt; {1}</MEXY_DroneEditor_ChangeUpdateExemod>
+    <MEXY_DroneEditor_ChangeUninstallExemod>Uninstall Exemod: {0} &lt;- {1}</MEXY_DroneEditor_ChangeUninstallExemod>
+    <MEXY_DroneEditor_ChangeAddDecision>Add decision: {0} + {1} -&gt; {2}</MEXY_DroneEditor_ChangeAddDecision>
+    <MEXY_DroneEditor_ChangeUpdateDecision>Update decision: {0} + {1} -&gt; {2}</MEXY_DroneEditor_ChangeUpdateDecision>
+    <MEXY_DroneEditor_ChangeRemoveDecision>Remove decision: {0} + {1} &lt;- {2}</MEXY_DroneEditor_ChangeRemoveDecision>
+    <MEXY_DroneEditor_PlatformUnknownPawn>Platform: &lt;unknown pawn&gt;</MEXY_DroneEditor_PlatformUnknownPawn>
+    <MEXY_DroneEditor_PlatformPawn>Platform: {0} #{1}</MEXY_DroneEditor_PlatformPawn>
+    <MEXY_DroneEditor_HeaderCarrier>{0} | Carrier: {1} {2}/{3}</MEXY_DroneEditor_HeaderCarrier>
+    <MEXY_DroneEditor_DecisionUnitMissingExemod>{0}: missing Exemod {1}</MEXY_DroneEditor_DecisionUnitMissingExemod>
+    <MEXY_DroneEditor_None>None</MEXY_DroneEditor_None>
+    <MEXY_DroneEditor_MissingTactic>&lt;missing tactic&gt;</MEXY_DroneEditor_MissingTactic>
+    <MEXY_DroneEditor_NoDescription>No description.</MEXY_DroneEditor_NoDescription>
+    <MEXY_DroneEditor_DetailMessage>{0}: {1}</MEXY_DroneEditor_DetailMessage>
+    <MEXY_DroneEditor_MessagePrefix>[MEXY Drone] {0}</MEXY_DroneEditor_MessagePrefix>
+    <MEXY_DroneEditor_NewDroneLabel>{0} (new)</MEXY_DroneEditor_NewDroneLabel>
+    <MEXY_DroneEditor_NotSpawnedDroneLabel>{0} (not spawned)</MEXY_DroneEditor_NotSpawnedDroneLabel>
+    <MEXY_DroneEditor_MissingDroneDef>&lt;missing drone def&gt;</MEXY_DroneEditor_MissingDroneDef>
+    <MEXY_DroneEditor_MissingDrone>&lt;missing drone&gt;</MEXY_DroneEditor_MissingDrone>
+    <MEXY_DroneEditor_Base>Base</MEXY_DroneEditor_Base>
+    <MEXY_DroneEditor_Parameters>Parameters</MEXY_DroneEditor_Parameters>
+    <MEXY_DroneEditor_NoDecisionUnitSlotAvailable>No DecisionUnit slot available.</MEXY_DroneEditor_NoDecisionUnitSlotAvailable>
+    <MEXY_DroneEditor_NoField>No field.</MEXY_DroneEditor_NoField>
+    <MEXY_DroneEditor_NoneValue>&lt;none&gt;</MEXY_DroneEditor_NoneValue>
+    <MEXY_DroneEditor_EnumTypeMissing>Enum type missing for {0}.</MEXY_DroneEditor_EnumTypeMissing>
+    <MEXY_DroneEditor_InvalidDecisionField>Invalid decision field {0}.</MEXY_DroneEditor_InvalidDecisionField>
+    <MEXY_DroneEditor_RequiresInteger>{0} requires an integer.</MEXY_DroneEditor_RequiresInteger>
+    <MEXY_DroneEditor_RequiresNumber>{0} requires a number.</MEXY_DroneEditor_RequiresNumber>
+    <MEXY_DroneEditor_Field_Tier>Tier</MEXY_DroneEditor_Field_Tier>
+    <MEXY_DroneEditor_FieldDesc_Tier>Decision unit priority. When multiple tactics can run, higher-tier units are considered before lower-tier units.</MEXY_DroneEditor_FieldDesc_Tier>
+    <MEXY_DroneEditor_Field_AutonomousTargeting>Autonomous Targeting</MEXY_DroneEditor_Field_AutonomousTargeting>
+    <MEXY_DroneEditor_FieldDesc_AutonomousTargeting>When enabled, the drone independently moves to a suitable attack position and engages targets. When disabled, it stays near the wearer and follows their formation behavior instead.</MEXY_DroneEditor_FieldDesc_AutonomousTargeting>
+    <MEXY_DroneEditor_Field_OwnerFollowTargetPriority>Owner Follow Target Priority</MEXY_DroneEditor_Field_OwnerFollowTargetPriority>
+    <MEXY_DroneEditor_FieldDesc_OwnerFollowTargetPriority>Coordinated combat mode. When enabled, the drone prioritizes the wearer's current attack or aim target when that target is valid. When disabled, it uses normal autonomous target selection.</MEXY_DroneEditor_FieldDesc_OwnerFollowTargetPriority>
+    <MEXY_DroneEditor_Field_OwnerThreatPriority>Owner Threat Priority</MEXY_DroneEditor_Field_OwnerThreatPriority>
+    <MEXY_DroneEditor_FieldDesc_OwnerThreatPriority>Guard targeting mode. When enabled, the drone prioritizes hostile pawns threatening the wearer within the guard search rings before falling back to normal target selection.</MEXY_DroneEditor_FieldDesc_OwnerThreatPriority>
+    <MEXY_DroneEditor_Info_ExecutePower_Label>Execute Power</MEXY_DroneEditor_Info_ExecutePower_Label>
+    <MEXY_DroneEditor_Info_ExecutePower_Description>Execute module energy multiplier. Parameter changes that make the module stronger usually raise this multiplier and increase the final energy cost.</MEXY_DroneEditor_Info_ExecutePower_Description>
+    <MEXY_DroneEditor_Info_DroneEnergy_Label>Drone Energy</MEXY_DroneEditor_Info_DroneEnergy_Label>
+    <MEXY_DroneEditor_Info_DroneEnergy_Description>Drone energy multiplier. This comes from the drone platform itself and multiplies the module's final operating energy cost.</MEXY_DroneEditor_Info_DroneEnergy_Description>
+    <MEXY_DroneEditor_Info_OperationEnergy_Label>Operation Energy</MEXY_DroneEditor_Info_OperationEnergy_Label>
+    <MEXY_DroneEditor_Info_OperationEnergy_Description>Energy consumed by one module operation, such as one firing sequence. The value in parentheses is the module's base energy before multipliers.</MEXY_DroneEditor_Info_OperationEnergy_Description>
+    <MEXY_DroneEditor_Info_OperationEnergyPerSec_Label>Operation Energy / Sec</MEXY_DroneEditor_Info_OperationEnergyPerSec_Label>
+    <MEXY_DroneEditor_Info_OperationEnergyPerSec_Description>Energy consumed per second while this module is operating. The value in parentheses is the module's base energy before multipliers.</MEXY_DroneEditor_Info_OperationEnergyPerSec_Description>
+    <MEXY_DroneEditor_Info_DamageEnergyRatio_Label>Damage / Energy Ratio</MEXY_DroneEditor_Info_DamageEnergyRatio_Label>
+    <MEXY_DroneEditor_Info_DamageEnergyRatio_Description>Damage absorbed per 1 carrier energy by this personal shield, after combat efficiency and final energy multipliers. Shield hardening can cap the billable damage from each absorbed hit.</MEXY_DroneEditor_Info_DamageEnergyRatio_Description>
+    <MEXY_DroneEditor_Info_StrengthEnergyRatio_Label>Strength / Energy Ratio</MEXY_DroneEditor_Info_StrengthEnergyRatio_Label>
+    <MEXY_DroneEditor_Info_StrengthEnergyRatio_Description>Shield node strength restored or created per 1 carrier energy, after combat efficiency and final energy multipliers.</MEXY_DroneEditor_Info_StrengthEnergyRatio_Description>
+
+    <!-- Tactical Gear Editor -->
+    <MEXY_TacticalGear_EditFloatMenu>Edit tactical gear...</MEXY_TacticalGear_EditFloatMenu>
+    <MEXY_TacticalGear_NoGear>No tactical gear</MEXY_TacticalGear_NoGear>
+    <MEXY_TacticalGear_MenuGearLabel>{0} ({1} module(s), energy {2}/{3})</MEXY_TacticalGear_MenuGearLabel>
+    <MEXY_TacticalGear_CannotReachEditor>[MEXY Tactical] Cannot reach particle constructor.</MEXY_TacticalGear_CannotReachEditor>
+    <MEXY_TacticalGear_GearUnavailable>[MEXY Tactical] Tactical gear is no longer available.</MEXY_TacticalGear_GearUnavailable>
+    <MEXY_TacticalGear_EditorTitle>Tactical Gear Editor</MEXY_TacticalGear_EditorTitle>
+    <MEXY_TacticalGear_HeaderGear>{0} | Tactical Gear: {1} {2}/{3}</MEXY_TacticalGear_HeaderGear>
+    <MEXY_TacticalGear_MissingGear>&lt;missing tactical gear&gt;</MEXY_TacticalGear_MissingGear>
+    <MEXY_TacticalGear_MissingModule>&lt;missing tactical module&gt;</MEXY_TacticalGear_MissingModule>
+    <MEXY_TacticalGear_ModuleSummary>Tactical Module Summary</MEXY_TacticalGear_ModuleSummary>
+    <MEXY_TacticalGear_SustainedModules>Sustained Tactical Modules</MEXY_TacticalGear_SustainedModules>
+    <MEXY_TacticalGear_ActiveModules>Active Tactical Modules</MEXY_TacticalGear_ActiveModules>
+    <MEXY_TacticalGear_NoModulesInstalled>No tactical module installed.</MEXY_TacticalGear_NoModulesInstalled>
+    <MEXY_TacticalGear_SummaryRow>Energy {0} | Materials: {1}</MEXY_TacticalGear_SummaryRow>
+    <MEXY_TacticalGear_ModuleInfo>Tactical Module Info</MEXY_TacticalGear_ModuleInfo>
+    <MEXY_TacticalGear_NoModuleSelectedDetails>No tactical module selected.&#10;Details: &lt;placeholder&gt;</MEXY_TacticalGear_NoModuleSelectedDetails>
+    <MEXY_TacticalGear_NoMoreModulesAvailable>No more tactical module available.</MEXY_TacticalGear_NoMoreModulesAvailable>
+    <MEXY_TacticalGear_ModuleLimitReached>{0} slot limit reached ({1}/{2}).</MEXY_TacticalGear_ModuleLimitReached>
+    <MEXY_TacticalGear_StatusTitle>Tactical Carry System</MEXY_TacticalGear_StatusTitle>
+    <MEXY_TacticalGear_StatusEnergy>Energy reserve</MEXY_TacticalGear_StatusEnergy>
+    <MEXY_TacticalGear_DashboardTitle>Loadout Dashboard</MEXY_TacticalGear_DashboardTitle>
+    <MEXY_TacticalGear_MaxSustainedDuration>Max sustained duration: {0}</MEXY_TacticalGear_MaxSustainedDuration>
+    <MEXY_TacticalGear_MaxSustainedDurationNone>N/A</MEXY_TacticalGear_MaxSustainedDurationNone>
+    <MEXY_TacticalGear_ActiveDashboardDetails>Max loads: {0}&#10;Reload materials: {1}&#10;Build materials: {2}</MEXY_TacticalGear_ActiveDashboardDetails>
+    <MEXY_TacticalGear_DashboardSustainedRow>Energy {0} / {1} | Build: {2}</MEXY_TacticalGear_DashboardSustainedRow>
+    <MEXY_TacticalGear_ModuleNarrativeDetails>{0}&#10;Type: {1}&#10;&#10;{2}&#10;&#10;{3}</MEXY_TacticalGear_ModuleNarrativeDetails>
+    <MEXY_TacticalGear_ModuleActiveNumericDetails>Release range: {0}&#10;Effect radius: {1}&#10;Warmup: {2}</MEXY_TacticalGear_ModuleActiveNumericDetails>
+    <MEXY_TacticalGear_ActiveEffectFallback>Prepared active tactical effect. Select the module to review its release parameters.</MEXY_TacticalGear_ActiveEffectFallback>
+    <MEXY_TacticalGear_ModuleSustainedNarrativeProfile>Sustained behavior: {0}</MEXY_TacticalGear_ModuleSustainedNarrativeProfile>
+    <MEXY_TacticalGear_SustainedNarrativeDetector>periodically sweeps the surroundings and exposes hidden hostile presences</MEXY_TacticalGear_SustainedNarrativeDetector>
+    <MEXY_TacticalGear_SustainedNarrativeRefractive>bends perception around the wearer and sustains concealment</MEXY_TacticalGear_SustainedNarrativeRefractive>
+    <MEXY_TacticalGear_SustainedNarrativeHediff>maintains {0} on the wearer</MEXY_TacticalGear_SustainedNarrativeHediff>
+    <MEXY_TacticalGear_SustainedNarrativeGeneric>maintains a continuous tactical posture through the gear</MEXY_TacticalGear_SustainedNarrativeGeneric>
+    <MEXY_TacticalGear_Detail_RefractiveField>Refreshes Psychic Invisibility on the wearer every cycle. The wearer remains concealed while the module stays powered; losing energy shuts the sustained field down.</MEXY_TacticalGear_Detail_RefractiveField>
+    <MEXY_TacticalGear_Detail_Exoskeleton>Applies shaped-energy exoskeleton while active: Move Speed x1.5, Melee Damage Factor x1.5, and Stagger Duration Factor x0. The hediff is refreshed every cycle while powered.</MEXY_TacticalGear_Detail_Exoskeleton>
+    <MEXY_TacticalGear_Detail_MindStabilizer>Applies mind stabilizer while active: Shooting Accuracy +10, Aiming Delay x0.5, and mood is held at 75% of maximum. The hediff is refreshed every cycle while powered.</MEXY_TacticalGear_Detail_MindStabilizer>
+    <MEXY_TacticalGear_Detail_Detector>Scans around the wearer every 0.5 seconds in a 9-cell radius. Hostile invisible pawns are forced visible, their invisibility hediffs are removed, and they are stunned for 2500 ticks.</MEXY_TacticalGear_Detail_Detector>
+    <MEXY_TacticalGear_Detail_Healing>Consumes one loaded charge after the contact warmup and grants the target 50 HP of rapid-regeneration reserve. Existing regeneration reserves are extended by another 50 HP and refreshed to 7500 ticks.</MEXY_TacticalGear_Detail_Healing>
+    <MEXY_TacticalGear_Detail_Requiem>Affects hostile non-mechanoid pawns in the release radius. Targets receive Requiem Sleep for 2500 ticks, capping Consciousness at 5%; direct injury removes the sleep.</MEXY_TacticalGear_Detail_Requiem>
+    <MEXY_TacticalGear_Detail_Veil>Select two cells up to 20 cells apart. The module creates blind smoke along the line between them; release flash and distortion visuals are disabled for this module.</MEXY_TacticalGear_Detail_Veil>
+    <MEXY_TacticalGear_Detail_Dawn>Creates a tactical light source for 15000 ticks. Every 120 ticks it checks an 18-cell radius, removes Psychic Invisibility or Invisibility hediffs, and forces affected pawns visible.</MEXY_TacticalGear_Detail_Dawn>
+    <MEXY_TacticalGear_Detail_Edict>Targets one hostile pawn and applies Edict Coma for 60000 ticks. The coma caps Consciousness at 1% for the duration.</MEXY_TacticalGear_Detail_Edict>
+    <MEXY_TacticalGear_Detail_Omen>Affects hostile non-mechanoid pawns in the release radius. Each valid target is forced awake and randomly driven into panic fleeing or berserk confusion.</MEXY_TacticalGear_Detail_Omen>
+    <MEXY_TacticalGear_Detail_Skyfire>Fills standable cells in the release radius with tactical flame for 2500 ticks. Every 60 ticks, flame destroys corpses on its cell and deals 6 burn damage to living pawns standing there.</MEXY_TacticalGear_Detail_Skyfire>
+    <MEXY_TacticalGear_NoMaterialCost>No material cost</MEXY_TacticalGear_NoMaterialCost>
+    <MEXY_TacticalGear_ChangeInstallModule>Install {0}: {1}</MEXY_TacticalGear_ChangeInstallModule>
+    <MEXY_TacticalGear_ChangeUninstallModule>Uninstall {0}: {1}</MEXY_TacticalGear_ChangeUninstallModule>
+    <MEXY_TacticalGear_EnergyGizmo>Energy {0} / {1}</MEXY_TacticalGear_EnergyGizmo>
+    <MEXY_TacticalGear_ToggleModuleLabel>Toggle {0}</MEXY_TacticalGear_ToggleModuleLabel>
+    <MEXY_TacticalGear_ToggleModuleDesc>Toggle {0}. Consumes {1} energy every {2} while active.</MEXY_TacticalGear_ToggleModuleDesc>
+    <MEXY_TacticalGear_ModuleDisabledNoEnergy>{0} shut down: tactical gear energy depleted.</MEXY_TacticalGear_ModuleDisabledNoEnergy>
+    <MEXY_TacticalGear_ReloadModuleLabel>Reload {0}</MEXY_TacticalGear_ReloadModuleLabel>
+    <MEXY_TacticalGear_ReloadModuleDesc>Reload {0}. Current charges: {1}/{2}. Cost: {3}</MEXY_TacticalGear_ReloadModuleDesc>
+    <MEXY_TacticalGear_ScanReloadLabel>Scan tactical reloads</MEXY_TacticalGear_ScanReloadLabel>
+    <MEXY_TacticalGear_ScanReloadDesc>Scan installed tactical modules for available reload materials and assign the wearer to load one module.</MEXY_TacticalGear_ScanReloadDesc>
+    <MEXY_TacticalGear_GizmoSustainedSlot>Runtime</MEXY_TacticalGear_GizmoSustainedSlot>
+    <MEXY_TacticalGear_GizmoActiveSlot>Active {0}</MEXY_TacticalGear_GizmoActiveSlot>
+    <MEXY_TacticalGear_GizmoEmptySlot>Empty</MEXY_TacticalGear_GizmoEmptySlot>
+    <MEXY_TacticalGear_GizmoOn>ON</MEXY_TacticalGear_GizmoOn>
+    <MEXY_TacticalGear_GizmoOff>OFF</MEXY_TacticalGear_GizmoOff>
+    <MEXY_TacticalGear_GizmoUse>Use</MEXY_TacticalGear_GizmoUse>
+    <MEXY_TacticalGear_GizmoUseSlot>Use {0}</MEXY_TacticalGear_GizmoUseSlot>
+    <MEXY_TacticalGear_GizmoReload>Reload</MEXY_TacticalGear_GizmoReload>
+    <MEXY_TacticalGear_GizmoAutoReload>Auto reload</MEXY_TacticalGear_GizmoAutoReload>
+    <MEXY_TacticalGear_GizmoAutoReloadDesc>Toggle automatic reload scans while the wearer is available and not drafted.</MEXY_TacticalGear_GizmoAutoReloadDesc>
+    <MEXY_TacticalGear_GizmoReloadCost>Reload: {0}</MEXY_TacticalGear_GizmoReloadCost>
+    <MEXY_TacticalGear_GizmoReloadSlotTooltip>{0}: {1}
+Charges: {2} / {3}
+Click to scan reload materials for this module only.
+Reload: {4}</MEXY_TacticalGear_GizmoReloadSlotTooltip>
+    <MEXY_TacticalGear_GizmoSustainedButtonTooltip>{0}
+Energy: {1} / {2}
+Auto-activate when drafted: {3}
+Left-click to toggle the module. Right-click to toggle drafted auto-activation.</MEXY_TacticalGear_GizmoSustainedButtonTooltip>
+    <MEXY_TacticalGear_GizmoActiveButtonTooltip>{0}: {1}
+Charges: {2} / {3}
+Left-click to use. Right-click to scan reload materials for this module only.
+Reload: {4}</MEXY_TacticalGear_GizmoActiveButtonTooltip>
+    <MEXY_TacticalGear_GizmoSustainedActive>Running: {0} / {1}</MEXY_TacticalGear_GizmoSustainedActive>
+    <MEXY_TacticalGear_GizmoSustainedInactive>Standby: {0} / {1}</MEXY_TacticalGear_GizmoSustainedInactive>
+    <MEXY_TacticalGear_UseModuleLabel>Use {0}</MEXY_TacticalGear_UseModuleLabel>
+    <MEXY_TacticalGear_UseModuleDesc>Use {0}. Charges: {1}/{2}</MEXY_TacticalGear_UseModuleDesc>
+    <MEXY_TacticalGear_NoCharges>No loaded charges.</MEXY_TacticalGear_NoCharges>
+    <MEXY_TacticalGear_AlreadyFull>Already fully loaded.</MEXY_TacticalGear_AlreadyFull>
+    <MEXY_TacticalGear_NotEnoughReloadMaterials>Not enough reload materials: {0}</MEXY_TacticalGear_NotEnoughReloadMaterials>
+    <MEXY_TacticalGear_Reloaded>{0} reloaded: {1} charge(s).</MEXY_TacticalGear_Reloaded>
+    <MEXY_TacticalGear_ReloadAlreadyPending>A tactical reload task is already pending.</MEXY_TacticalGear_ReloadAlreadyPending>
+    <MEXY_TacticalGear_ReloadJobStarted>Loading {1} charge(s) for {0}.</MEXY_TacticalGear_ReloadJobStarted>
+    <MEXY_TacticalGear_AllReloadsFull>All installed tactical modules are fully loaded.</MEXY_TacticalGear_AllReloadsFull>
+    <MEXY_TacticalGear_NoReloadMaterialsForAnyModule>No installed tactical module has enough reload materials available.</MEXY_TacticalGear_NoReloadMaterialsForAnyModule>
+    <MEXY_TacticalGear_NoReloadCandidate>No tactical module can be reloaded right now.</MEXY_TacticalGear_NoReloadCandidate>
+    <MEXY_TacticalGear_ReloadFailed>Tactical reload failed.</MEXY_TacticalGear_ReloadFailed>
+    <MEXY_TacticalGear_TargetOutOfRange>Target is out of tactical module range.</MEXY_TacticalGear_TargetOutOfRange>
+    <MEXY_TacticalGear_DebugFillChargesLabel>Debug: fill tactical loads</MEXY_TacticalGear_DebugFillChargesLabel>
+    <MEXY_TacticalGear_DebugFillChargesDesc>Immediately fills all installed active tactical modules to their maximum charges.</MEXY_TacticalGear_DebugFillChargesDesc>
+    <MEXY_TacticalGear_DebugFilledCharges>Filled {0} active tactical module load(s).</MEXY_TacticalGear_DebugFilledCharges>
+    <MEXY_TacticalModule_RefractiveField_Label>Refractive Field</MEXY_TacticalModule_RefractiveField_Label>
+    <MEXY_TacticalModule_RefractiveField_Description>Continuously consumes energy after activation and applies invisibility to the wearer.</MEXY_TacticalModule_RefractiveField_Description>
+    <MEXY_TacticalModule_Exoskeleton_Label>Shaped-Energy Exoskeleton</MEXY_TacticalModule_Exoskeleton_Label>
+    <MEXY_TacticalModule_Exoskeleton_Description>Reinforces the wearer's body. While active, the wearer is not slowed by incoming attacks, cannot be blocked, gains +50% move speed, and gains +50% melee damage.</MEXY_TacticalModule_Exoskeleton_Description>
+    <MEXY_TacticalModule_MindStabilizer_Label>Mind Stabilizer</MEXY_TacticalModule_MindStabilizer_Label>
+    <MEXY_TacticalModule_MindStabilizer_Description>Stabilizes the wearer's thoughts, suppresses emotion, and accelerates cognition. While active, shooting accuracy is +10, aiming time is reduced by 50%, and mood is locked at 75%.</MEXY_TacticalModule_MindStabilizer_Description>
+    <MEXY_TacticalModule_Detector_Label>Detection Module</MEXY_TacticalModule_Detector_Label>
+    <MEXY_TacticalModule_Detector_Description>Every 0.5 seconds, scans a 9-cell radius, reveals invisible units, and stuns them for about 1 hour.</MEXY_TacticalModule_Detector_Description>
+    <MEXY_TacticalModule_Healing_Label>Healing</MEXY_TacticalModule_Healing_Label>
+    <MEXY_TacticalModule_Healing_Description>Each use consumes 3 life essence units and can be loaded up to 3 times. Select a target, move next to it or use it on self, then after 60 ticks applies a regeneration effect that can restore 50 total part HP.</MEXY_TacticalModule_Healing_Description>
+    <MEXY_TacticalModule_Requiem_Label>Requiem</MEXY_TacticalModule_Requiem_Label>
+    <MEXY_TacticalModule_Requiem_Description>Each use consumes 1 enlightenment core and 2 life essence units, and can be loaded up to 2 times. Hostile non-mechanoid units near the target are forced into sleep and only wake when directly attacked.</MEXY_TacticalModule_Requiem_Description>
+    <MEXY_TacticalModule_Veil_Label>Veil</MEXY_TacticalModule_Veil_Label>
+    <MEXY_TacticalModule_Veil_Description>Each use consumes 5 chemfuel and 2 standard matter units, and can be loaded up to 3 times. Select two points to create smoke along the line between them, up to 20 cells apart.</MEXY_TacticalModule_Veil_Description>
+    <MEXY_TacticalModule_Dawn_Label>Dawn</MEXY_TacticalModule_Dawn_Label>
+    <MEXY_TacticalModule_Dawn_Description>Each use consumes 5 sunlight fuel, 1 high-energy matter unit, and 3 standard matter units, and can be loaded up to 2 times. Creates a large light source for about 6 hours, overriding anomaly darkness and revealing anomaly night-owls.</MEXY_TacticalModule_Dawn_Description>
+    <MEXY_TacticalModule_Edict_Label>Edict</MEXY_TacticalModule_Edict_Label>
+    <MEXY_TacticalModule_Edict_Description>Each use consumes 1 enlightenment core and 5 life essence units, and can be loaded up to 2 times. Select one hostile target and force it into a 24-hour coma.</MEXY_TacticalModule_Edict_Description>
+    <MEXY_TacticalModule_Omen_Label>Omen</MEXY_TacticalModule_Omen_Label>
+    <MEXY_TacticalModule_Omen_Description>Each use consumes 1 enlightenment core, 10 life essence units, and 10 standard matter units, and can be loaded up to 2 times. Enemies in the area randomly enter panic or indiscriminate berserk rage.</MEXY_TacticalModule_Omen_Description>
+    <MEXY_TacticalModule_Skyfire_Label>Skyfire</MEXY_TacticalModule_Skyfire_Label>
+    <MEXY_TacticalModule_Skyfire_Description>Each use consumes 5 sunlight fuel and can be loaded up to 4 times. Creates non-spreading flame that burns dead bodies and prevents shambler conversion.</MEXY_TacticalModule_Skyfire_Description>
+    <MEXY_TacticalModule_SustainedPlaceholder_Label>Sustained Placeholder Module</MEXY_TacticalModule_SustainedPlaceholder_Label>
+    <MEXY_TacticalModule_SustainedPlaceholder_Description>Placeholder sustained tactical module. It stores editor configuration only and has no runtime effect yet.</MEXY_TacticalModule_SustainedPlaceholder_Description>
+    <MEXY_TacticalModule_ActivePlaceholder_Label>Active Placeholder Module</MEXY_TacticalModule_ActivePlaceholder_Label>
+    <MEXY_TacticalModule_ActivePlaceholder_Description>Placeholder active tactical module. It stores editor configuration only and has no runtime effect yet.</MEXY_TacticalModule_ActivePlaceholder_Description>
+
+    <MEXY_DroneEditor_Info_BasicInfo_Label>Basic Info</MEXY_DroneEditor_Info_BasicInfo_Label>
+    <MEXY_DroneEditor_Info_BaseWorkPerTick_Label>Base Work / Tick</MEXY_DroneEditor_Info_BaseWorkPerTick_Label>
+    <MEXY_DroneEditor_Info_BaseWorkPerTick_Description>Base work applied each active tick before drone combat efficiency.</MEXY_DroneEditor_Info_BaseWorkPerTick_Description>
+    <MEXY_DroneEditor_Info_ActualWorkPerTick_Label>Actual Work / Tick</MEXY_DroneEditor_Info_ActualWorkPerTick_Label>
+    <MEXY_DroneEditor_Info_ActualWorkPerTick_Description>Work applied each active tick after drone combat efficiency.</MEXY_DroneEditor_Info_ActualWorkPerTick_Description>
+    <MEXY_DroneEditor_Info_EnergyPerWork_Label>Energy / Work</MEXY_DroneEditor_Info_EnergyPerWork_Label>
+    <MEXY_DroneEditor_Info_EnergyPerWork_Description>Carrier energy consumed per base work point.</MEXY_DroneEditor_Info_EnergyPerWork_Description>
+    <MEXY_DroneEditor_Info_WorkBonusPerSecond_Label>Work Bonus / Sec</MEXY_DroneEditor_Info_WorkBonusPerSecond_Label>
+    <MEXY_DroneEditor_Info_WorkBonusPerSecond_Description>Actual work applied per second after drone combat efficiency. The value in parentheses is the base work before combat efficiency.</MEXY_DroneEditor_Info_WorkBonusPerSecond_Description>
+    <MEXY_DroneEditor_Info_WorkBonusPerSecond_Value>{0} (base {1})</MEXY_DroneEditor_Info_WorkBonusPerSecond_Value>
+    <MEXY_DroneEditor_Info_Warmup_Label>Warmup</MEXY_DroneEditor_Info_Warmup_Label>
+    <MEXY_DroneEditor_Info_Warmup_Description>Delay before the module begins applying its effect.</MEXY_DroneEditor_Info_Warmup_Description>
+    <MEXY_DroneEditor_Info_Duration_Label>Duration</MEXY_DroneEditor_Info_Duration_Label>
+    <MEXY_DroneEditor_Info_Duration_Description>Condition that keeps this module active.</MEXY_DroneEditor_Info_Duration_Description>
+    <MEXY_DroneEditor_Info_Duration_UntilComplete>Until complete</MEXY_DroneEditor_Info_Duration_UntilComplete>
+    <MEXY_DroneEditor_Info_Duration_OwnerCrafting>Owner crafting</MEXY_DroneEditor_Info_Duration_OwnerCrafting>
+    <MEXY_DroneEditor_Info_Mode_Label>Mode</MEXY_DroneEditor_Info_Mode_Label>
+    <MEXY_DroneEditor_Info_CraftingMode_Description>Current behavior mode for the crafting beam.</MEXY_DroneEditor_Info_CraftingMode_Description>
+    <MEXY_DroneEditor_Info_CraftingMode_SpeedWork>Speed work</MEXY_DroneEditor_Info_CraftingMode_SpeedWork>
+    <MEXY_DroneEditor_Info_CraftingMode_QualityWork>Quality work</MEXY_DroneEditor_Info_CraftingMode_QualityWork>
+    <MEXY_DroneEditor_Info_TreatmentTime_Label>Treatment Time</MEXY_DroneEditor_Info_TreatmentTime_Label>
+    <MEXY_DroneEditor_Info_TreatmentTime_Description>Time required before the treatment module applies its effect.</MEXY_DroneEditor_Info_TreatmentTime_Description>
+    <MEXY_DroneEditor_Info_WoundsPerUse_Label>Wounds / Use</MEXY_DroneEditor_Info_WoundsPerUse_Label>
+    <MEXY_DroneEditor_Info_WoundsPerUse_Description>Maximum number of wounds or conditions processed per execution.</MEXY_DroneEditor_Info_WoundsPerUse_Description>
+    <MEXY_DroneEditor_Info_TargetQuality_Label>Target Quality</MEXY_DroneEditor_Info_TargetQuality_Label>
+    <MEXY_DroneEditor_Info_TargetQuality_Description>Tended conditions below this quality may be improved by therapeutic revival.</MEXY_DroneEditor_Info_TargetQuality_Description>
+    <MEXY_DroneEditor_Info_InitialQuality_Label>Initial Quality</MEXY_DroneEditor_Info_InitialQuality_Label>
+    <MEXY_DroneEditor_Info_InitialQuality_Description>Quality range for newly tended wounds after combat efficiency.</MEXY_DroneEditor_Info_InitialQuality_Description>
+    <MEXY_DroneEditor_Info_RetendBaseGain_Label>Retend Base Gain</MEXY_DroneEditor_Info_RetendBaseGain_Label>
+    <MEXY_DroneEditor_Info_RetendBaseGain_Description>Base quality increase range before combat and editor boost.</MEXY_DroneEditor_Info_RetendBaseGain_Description>
+    <MEXY_DroneEditor_Info_RetendBoost_Label>Retend Boost</MEXY_DroneEditor_Info_RetendBoost_Label>
+    <MEXY_DroneEditor_Info_RetendBoost_Description>Combined retend gain multiplier from drone combat efficiency and module tuning.</MEXY_DroneEditor_Info_RetendBoost_Description>
+    <MEXY_DroneEditor_Info_RetendGain_Label>Retend Gain</MEXY_DroneEditor_Info_RetendGain_Label>
+    <MEXY_DroneEditor_Info_RetendGain_Description>Final quality increase range for already tended wounds.</MEXY_DroneEditor_Info_RetendGain_Description>
+    <MEXY_DroneEditor_Info_EnergyPerWound_Label>Energy / Wound</MEXY_DroneEditor_Info_EnergyPerWound_Label>
+    <MEXY_DroneEditor_Info_EnergyPerWound_Description>Base carrier energy consumed for each wound or condition processed.</MEXY_DroneEditor_Info_EnergyPerWound_Description>
+    <MEXY_DroneEditor_Info_TreatmentSpeed_Label>Treatment Speed</MEXY_DroneEditor_Info_TreatmentSpeed_Label>
+    <MEXY_DroneEditor_Info_TreatmentSpeed_Description>Multiplier applied to the emergency bandage treatment time.</MEXY_DroneEditor_Info_TreatmentSpeed_Description>
+    <MEXY_DroneEditor_Info_QualityBoost_Label>Quality Boost</MEXY_DroneEditor_Info_QualityBoost_Label>
+    <MEXY_DroneEditor_Info_QualityBoost_Description>Editor boost applied to emergency bandage quality with drone combat efficiency.</MEXY_DroneEditor_Info_QualityBoost_Description>
+    <MEXY_DroneEditor_Info_BaseQuality_Label>Base Quality</MEXY_DroneEditor_Info_BaseQuality_Label>
+    <MEXY_DroneEditor_Info_BaseQuality_Description>Configured emergency bandage quality range before efficiency bonuses.</MEXY_DroneEditor_Info_BaseQuality_Description>
+    <MEXY_DroneEditor_Info_EffectiveQuality_Label>Effective Quality</MEXY_DroneEditor_Info_EffectiveQuality_Label>
+    <MEXY_DroneEditor_Info_EffectiveQuality_Description>Final emergency bandage quality range after combat efficiency and quality boost.</MEXY_DroneEditor_Info_EffectiveQuality_Description>
+    <MEXY_DroneEditor_Info_QualityAtCombat_Value>{0} - {1} @ combat {2}</MEXY_DroneEditor_Info_QualityAtCombat_Value>
+    <MEXY_DroneEditor_Info_RetendBoost_Value>{0} (combat {1}, boost {2})</MEXY_DroneEditor_Info_RetendBoost_Value>
+    <MEXY_DroneEditor_Info_BaseQuality_Value>{0} - {1} (baseline {2})</MEXY_DroneEditor_Info_BaseQuality_Value>
+    <MEXY_DroneEditor_Info_EffectiveQuality_Value>{0} - {1} @ combat {2}, boost {3}</MEXY_DroneEditor_Info_EffectiveQuality_Value>
+    <MEXY_DroneEditor_Info_ShieldDamage_Label>Shield Damage</MEXY_DroneEditor_Info_ShieldDamage_Label>
+    <MEXY_DroneEditor_Info_ShieldDamage_Description>Shield energy drained by the force decay shot before chain spread effects.</MEXY_DroneEditor_Info_ShieldDamage_Description>
+    <MEXY_DroneEditor_Info_ForceDecayShieldDamage_Value>max(34%, 150) x {0}</MEXY_DroneEditor_Info_ForceDecayShieldDamage_Value>
+    <MEXY_DroneEditor_Info_AoeHediff_Hediff_Label>Hediff</MEXY_DroneEditor_Info_AoeHediff_Hediff_Label>
+    <MEXY_DroneEditor_Info_AoeHediff_Hediff_Description>Hediff applied by this area suppression module.</MEXY_DroneEditor_Info_AoeHediff_Hediff_Description>
+    <MEXY_DroneEditor_Info_AoeHediff_HediffMax_Value>Hediff max</MEXY_DroneEditor_Info_AoeHediff_HediffMax_Value>
+    <MEXY_DroneEditor_Info_AoeHediff_TargetRule_Label>Target Rule</MEXY_DroneEditor_Info_AoeHediff_TargetRule_Label>
+    <MEXY_DroneEditor_Info_AoeHediff_TargetRule_Description>Which hostile pawns are eligible for this module's area effect.</MEXY_DroneEditor_Info_AoeHediff_TargetRule_Description>
+    <MEXY_DroneEditor_Info_AoeHediff_TargetRule_Value>Missing or below severity</MEXY_DroneEditor_Info_AoeHediff_TargetRule_Value>
+    <MEXY_DroneEditor_Info_Range_Label>Range</MEXY_DroneEditor_Info_Range_Label>
+    <MEXY_DroneEditor_Info_Range_Description>Maximum module engagement range in cells.</MEXY_DroneEditor_Info_Range_Description>
+    <MEXY_DroneEditor_Info_Projectile_Label>Projectile</MEXY_DroneEditor_Info_Projectile_Label>
+    <MEXY_DroneEditor_Info_Projectile_Description>Projectile ThingDef launched by this module.</MEXY_DroneEditor_Info_Projectile_Description>
+    <MEXY_DroneEditor_Info_DamageType_Label>Damage Type</MEXY_DroneEditor_Info_DamageType_Label>
+    <MEXY_DroneEditor_Info_DamageType_Description>Damage type used by this projectile or module effect.</MEXY_DroneEditor_Info_DamageType_Description>
+    <MEXY_DroneEditor_Info_ArmorType_Label>Armor Type</MEXY_DroneEditor_Info_ArmorType_Label>
+    <MEXY_DroneEditor_Info_Damage_Label>Damage</MEXY_DroneEditor_Info_Damage_Label>
+    <MEXY_DroneEditor_Info_Damage_Description>Final projectile damage after module tuning and drone combat efficiency. The value in parentheses is the module base value for comparison.</MEXY_DroneEditor_Info_Damage_Description>
+    <MEXY_DroneEditor_Info_Penetration_Label>Penetration</MEXY_DroneEditor_Info_Penetration_Label>
+    <MEXY_DroneEditor_Info_Penetration_Description>Final armor penetration after module tuning. Higher values are better against armored targets.</MEXY_DroneEditor_Info_Penetration_Description>
+    <MEXY_DroneEditor_Info_ImplosionDamagePool_Label>Implosion Damage Pool</MEXY_DroneEditor_Info_ImplosionDamagePool_Label>
+    <MEXY_DroneEditor_Info_GravityTrailPool_Label>Gravity Trail Pool</MEXY_DroneEditor_Info_GravityTrailPool_Label>
+    <MEXY_DroneEditor_Info_NoPierceThreshold_Label>No Pierce Threshold</MEXY_DroneEditor_Info_NoPierceThreshold_Label>
+    <MEXY_DroneEditor_Info_OverpenetrationThreshold_Label>Overpenetration Threshold</MEXY_DroneEditor_Info_OverpenetrationThreshold_Label>
+    <MEXY_DroneEditor_Info_ShotsPerRound_Label>Shots Per Round</MEXY_DroneEditor_Info_ShotsPerRound_Label>
+    <MEXY_DroneEditor_Info_ShotsPerRound_Description>Number of shots fired in one firing sequence.</MEXY_DroneEditor_Info_ShotsPerRound_Description>
+    <MEXY_DroneEditor_Info_ShotInterval_Label>Shot Interval</MEXY_DroneEditor_Info_ShotInterval_Label>
+    <MEXY_DroneEditor_Info_ShotInterval_Description>Time between shots within the same firing sequence.</MEXY_DroneEditor_Info_ShotInterval_Description>
+    <MEXY_DroneEditor_Info_Cooldown_Label>Cooldown</MEXY_DroneEditor_Info_Cooldown_Label>
+    <MEXY_DroneEditor_Info_Cooldown_Description>Delay after a firing sequence before this module can execute again.</MEXY_DroneEditor_Info_Cooldown_Description>
+    <MEXY_DroneEditor_Info_HitChance_Label>Hit Chance</MEXY_DroneEditor_Info_HitChance_Label>
+    <MEXY_DroneEditor_Info_HitChance_Description>Final projectile hit chance after module tuning. It affects expected damage output.</MEXY_DroneEditor_Info_HitChance_Description>
+    <MEXY_DroneEditor_Info_NeverMisses>Never misses</MEXY_DroneEditor_Info_NeverMisses>
+    <MEXY_DroneEditor_Info_EstimatedDps_Label>Estimated DPS</MEXY_DroneEditor_Info_EstimatedDps_Label>
+    <MEXY_DroneEditor_Info_EstimatedDps_Description>Estimated damage per second based on damage, shots per round, shot interval, cooldown, and hit chance.</MEXY_DroneEditor_Info_EstimatedDps_Description>
+    <MEXY_DroneEditor_Info_BeamDamage_Label>Beam Damage</MEXY_DroneEditor_Info_BeamDamage_Label>
+    <MEXY_DroneEditor_Info_BeamPenetration_Label>Beam Penetration</MEXY_DroneEditor_Info_BeamPenetration_Label>
+    <MEXY_DroneEditor_Info_BeamDps_Label>Beam DPS</MEXY_DroneEditor_Info_BeamDps_Label>
+    <MEXY_DroneEditor_Info_Diffraction_Label>Diffraction</MEXY_DroneEditor_Info_Diffraction_Label>
+    <MEXY_DroneEditor_Info_DiffractionRadius_Label>Diffraction Radius</MEXY_DroneEditor_Info_DiffractionRadius_Label>
+    <MEXY_DroneEditor_Info_DiffractionDamage_Label>Diffraction Damage</MEXY_DroneEditor_Info_DiffractionDamage_Label>
+    <MEXY_DroneEditor_Info_DiffractionPenetration_Label>Diffraction Penetration</MEXY_DroneEditor_Info_DiffractionPenetration_Label>
+    <MEXY_DroneEditor_Info_Projectile1Damage_Label>Projectile 1 Damage</MEXY_DroneEditor_Info_Projectile1Damage_Label>
+    <MEXY_DroneEditor_Info_Projectile1Penetration_Label>Projectile 1 Penetration</MEXY_DroneEditor_Info_Projectile1Penetration_Label>
+    <MEXY_DroneEditor_Info_Projectile2Damage_Label>Projectile 2 Damage</MEXY_DroneEditor_Info_Projectile2Damage_Label>
+    <MEXY_DroneEditor_Info_Projectile2Penetration_Label>Projectile 2 Penetration</MEXY_DroneEditor_Info_Projectile2Penetration_Label>
+    <MEXY_DroneEditor_Info_SmartCharge_Label>Smart Mode</MEXY_DroneEditor_Info_SmartCharge_Label>
+    <MEXY_DroneEditor_Info_SonicSuppression_HediffSeverity_Label>Hediff Application</MEXY_DroneEditor_Info_SonicSuppression_HediffSeverity_Label>
+    <MEXY_DroneEditor_Info_SonicSuppression_HediffSeverity_Description>Applies Hediff to enemies hit directly or brushed near the projectile trajectory.</MEXY_DroneEditor_Info_SonicSuppression_HediffSeverity_Description>
+    <MEXY_DroneEditor_Info_SonicSuppression_Direct>direct hit</MEXY_DroneEditor_Info_SonicSuppression_Direct>
+    <MEXY_DroneEditor_Info_SonicSuppression_Trail>nearby trail</MEXY_DroneEditor_Info_SonicSuppression_Trail>
+    <MEXY_DroneEditor_Info_SonicSuppression_PsyfocusReduction_Label>Psionic Disruption - Psyfocus Reduction</MEXY_DroneEditor_Info_SonicSuppression_PsyfocusReduction_Label>
+    <MEXY_DroneEditor_Info_SonicSuppression_PsyfocusReduction_Description>Additionally reduces psyfocus on enemies with a psylink.</MEXY_DroneEditor_Info_SonicSuppression_PsyfocusReduction_Description>
+    <MEXY_DroneEditor_Info_SonicSuppression_EntropyGain_Label>Psionic Disruption - Psychic Entropy Application</MEXY_DroneEditor_Info_SonicSuppression_EntropyGain_Label>
+    <MEXY_DroneEditor_Info_SonicSuppression_EntropyGain_Description>Additionally applies psychic entropy to enemies with a psylink.</MEXY_DroneEditor_Info_SonicSuppression_EntropyGain_Description>
+    <MEXY_DroneEditor_Info_Disabled>Disabled</MEXY_DroneEditor_Info_Disabled>
+    <MEXY_DroneEditor_Info_SwitchOn>On</MEXY_DroneEditor_Info_SwitchOn>
+    <MEXY_DroneEditor_Info_SwitchOff>Off</MEXY_DroneEditor_Info_SwitchOff>
+    <MEXY_DroneEditor_Info_TargetScope_Label>Target Scope</MEXY_DroneEditor_Info_TargetScope_Label>
+    <MEXY_DroneEditor_Info_TargetScope_Description>Controls whether the personal shield target scan is limited to the owner's faction or can include any non-hostile friendly pawn.</MEXY_DroneEditor_Info_TargetScope_Description>
+    <MEXY_DroneEditor_Info_TargetScope_SameFaction>Same faction</MEXY_DroneEditor_Info_TargetScope_SameFaction>
+    <MEXY_DroneEditor_Info_TargetScope_Friendly>Friendly</MEXY_DroneEditor_Info_TargetScope_Friendly>
+    <MEXY_DroneEditor_Info_DownedPriority_Label>Downed Priority</MEXY_DroneEditor_Info_DownedPriority_Label>
+    <MEXY_DroneEditor_Info_DownedPriority_Description>Shows whether downed allied pawns are preferred when selecting a personal shield target.</MEXY_DroneEditor_Info_DownedPriority_Description>
+    <MEXY_DroneEditor_Info_DownedRetarget_Label>Downed Retarget</MEXY_DroneEditor_Info_DownedRetarget_Label>
+    <MEXY_DroneEditor_Info_DownedRetarget_Description>Shows whether an active shield session may switch to a newly found downed ally.</MEXY_DroneEditor_Info_DownedRetarget_Description>
+    <MEXY_DroneEditor_Info_PsychicShroud_Label>Psychic Shroud</MEXY_DroneEditor_Info_PsychicShroud_Label>
+    <MEXY_DroneEditor_Info_PsychicShroud_Description>Shows whether the personal shield also maintains a psychic sensitivity suppression hediff.</MEXY_DroneEditor_Info_PsychicShroud_Description>
+    <MEXY_DroneEditor_Info_PsylinkTargets_Label>Psylink Targets</MEXY_DroneEditor_Info_PsylinkTargets_Label>
+    <MEXY_DroneEditor_Info_PsylinkTargets_Description>Shows whether pawns with psylinks can be selected while psychic shroud is enabled.</MEXY_DroneEditor_Info_PsylinkTargets_Description>
+    <MEXY_DroneEditor_Info_PsylinkTargets_Allowed>Allowed</MEXY_DroneEditor_Info_PsylinkTargets_Allowed>
+    <MEXY_DroneEditor_Info_PsylinkTargets_Excluded>Excluded</MEXY_DroneEditor_Info_PsylinkTargets_Excluded>
+    <MEXY_DroneEditor_Info_ShieldHardening_Label>Shield Hardening</MEXY_DroneEditor_Info_ShieldHardening_Label>
+    <MEXY_DroneEditor_Info_ShieldHardening_Description>Shows whether absorbed hit damage is capped before the shield bills that hit to its upkeep cost.</MEXY_DroneEditor_Info_ShieldHardening_Description>
+    <MEXY_DroneEditor_Info_HardeningBillableDamageCap_Label>Hardening Billable Damage Cap</MEXY_DroneEditor_Info_HardeningBillableDamageCap_Label>
+    <MEXY_DroneEditor_Info_HardeningBillableDamageCap_Description>Maximum damage from one absorbed hit that can be billed while shield hardening is enabled.</MEXY_DroneEditor_Info_HardeningBillableDamageCap_Description>
+    <MEXY_DroneExecuteModule_None_Label>No Execute Module</MEXY_DroneExecuteModule_None_Label>
+    <MEXY_DroneExecuteModule_None_Description>Provides no active execution behavior.</MEXY_DroneExecuteModule_None_Description>
+    <MEXY_DroneExecuteModule_PersonalShield_Label>Personal Shield Projector</MEXY_DroneExecuteModule_PersonalShield_Label>
+    <MEXY_DroneExecuteModule_PersonalShield_Description>Maintains a personal shield on a selected allied target, with optional psychic shrouding and hardened shield loss limits.</MEXY_DroneExecuteModule_PersonalShield_Description>
+    <MEXY_DroneExecuteModule_RingDamage_Label>Ring Strike</MEXY_DroneExecuteModule_RingDamage_Label>
+    <MEXY_DroneExecuteModule_RingDamage_Description>Applies ring-shaped damage around the selected target area.</MEXY_DroneExecuteModule_RingDamage_Description>
+    <MEXY_DroneExecuteModule_RingDamageExplosion_Label>Explosive Ring Strike</MEXY_DroneExecuteModule_RingDamageExplosion_Label>
+    <MEXY_DroneExecuteModule_RingDamageExplosion_Description>Creates ring-shaped explosive damage around the selected target area.</MEXY_DroneExecuteModule_RingDamageExplosion_Description>
+    <MEXY_DroneExecuteModule_RingDamage_Info_Damage_Label>Damage</MEXY_DroneExecuteModule_RingDamage_Info_Damage_Label>
+    <MEXY_DroneExecuteModule_RingDamage_Info_Penetration_Label>Penetration</MEXY_DroneExecuteModule_RingDamage_Info_Penetration_Label>
+    <MEXY_DroneExecuteModule_RingDamage_Info_EnergyPerHit_Label>Energy / Hit</MEXY_DroneExecuteModule_RingDamage_Info_EnergyPerHit_Label>
+    <MEXY_DroneExecuteModule_RingDamage_Info_EnergyCapPerPierce_Label>Energy Cap / Pierce</MEXY_DroneExecuteModule_RingDamage_Info_EnergyCapPerPierce_Label>
+    <MEXY_DroneExecuteModule_RingDamage_Info_EnergyCapPerPierce_Value>{0} ({1} hits)</MEXY_DroneExecuteModule_RingDamage_Info_EnergyCapPerPierce_Value>
+    <MEXY_DroneExecuteModule_ShieldNodeProjection_Label>Shield Node Projector</MEXY_DroneExecuteModule_ShieldNodeProjection_Label>
+    <MEXY_DroneExecuteModule_ShieldNodeProjection_Description>Projects and maintains a joint shield node for nearby allied drones.</MEXY_DroneExecuteModule_ShieldNodeProjection_Description>
+    <MEXY_DroneExecuteModule_SustainedPierceDamage_Label>Sustained Pierce Driver</MEXY_DroneExecuteModule_SustainedPierceDamage_Label>
+    <MEXY_DroneExecuteModule_SustainedPierceDamage_Description>Executes sustained pierce damage while the tactic keeps the drone aligned with the target.</MEXY_DroneExecuteModule_SustainedPierceDamage_Description>
+    <MEXY_DroneExecuteModule_LongSwordControl_Label>Guard - Longsword</MEXY_DroneExecuteModule_LongSwordControl_Label>
+    <MEXY_DroneExecuteModule_LongSwordControl_Description>Hovers near the owner, orders their locked enemy closer, and periodically pushes nearby hostiles. Optional terror pulse adds fear and mech stun at increased execute power.</MEXY_DroneExecuteModule_LongSwordControl_Description>
+    <MEXY_DroneExecuteModule_ForceDecay_Label>Skyfall - Entropic Decay</MEXY_DroneExecuteModule_ForceDecay_Label>
+    <MEXY_DroneExecuteModule_ForceDecay_Description>Fires force decay rounds at hostile vanilla shields, draining shield energy and chaining to nearby shields.</MEXY_DroneExecuteModule_ForceDecay_Description>
+    <MEXY_DroneExecuteModule_AoeHediff_VisualDisruptionSustain_Label>Sustained Visual Disruption Projector</MEXY_DroneExecuteModule_AoeHediff_VisualDisruptionSustain_Label>
+    <MEXY_DroneExecuteModule_AoeHediff_VisualDisruptionSustain_Description>Maintains visual disruption on hostile targets that are missing the effect or below the configured severity.</MEXY_DroneExecuteModule_AoeHediff_VisualDisruptionSustain_Description>
+    <MEXY_DroneExecuteModule_OwnerInvisibilitySustain_Label>Refraction Sunring</MEXY_DroneExecuteModule_OwnerInvisibilitySustain_Label>
+    <MEXY_DroneExecuteModule_OwnerInvisibilitySustain_Description>Orbits the owner and continuously refreshes psychic invisibility on them.</MEXY_DroneExecuteModule_OwnerInvisibilitySustain_Description>
+    <MEXY_DroneExecuteModule_ConstructionBeam_Label>Construction Beam</MEXY_DroneExecuteModule_ConstructionBeam_Label>
+    <MEXY_DroneExecuteModule_ConstructionBeam_Description>Channels a support beam into material-ready frames, deconstruct-designated buildings, repairable buildings, or mine-designated mineables to perform engineering work.</MEXY_DroneExecuteModule_ConstructionBeam_Description>
+    <MEXY_DroneExecuteModule_LaserBeam_Label>Laser Beam</MEXY_DroneExecuteModule_LaserBeam_Label>
+    <MEXY_DroneExecuteModule_LaserBeam_Description>Channels a direct beam attack into a hostile target.</MEXY_DroneExecuteModule_LaserBeam_Description>
+    <MEXY_DroneEditorParameter_LaserBeamEnableDiffraction_Label>Enable Diffraction</MEXY_DroneEditorParameter_LaserBeamEnableDiffraction_Label>
+    <MEXY_DroneEditorParameter_LaserBeamEnableDiffraction_Description>Enables diffraction damage around the beam target.</MEXY_DroneEditorParameter_LaserBeamEnableDiffraction_Description>
+    <MEXY_DroneExecuteModule_MedicalBandageSingle_Label>Emergency Bandage</MEXY_DroneExecuteModule_MedicalBandageSingle_Label>
+    <MEXY_DroneExecuteModule_MedicalBandageSingle_Description>Applies a quick single-wound bandage to an allied target.</MEXY_DroneExecuteModule_MedicalBandageSingle_Description>
+    <MEXY_DroneExecuteModule_MedicalTend_Label>Therapeutic Revival</MEXY_DroneExecuteModule_MedicalTend_Label>
+    <MEXY_DroneExecuteModule_MedicalTend_Description>Tends untreated wounds or diseases on allied targets, and improves already-tended conditions below the configured treatment quality.</MEXY_DroneExecuteModule_MedicalTend_Description>
+    <MEXY_DroneExecuteModule_ShootBase_Label>Shoot Base</MEXY_DroneExecuteModule_ShootBase_Label>
+    <MEXY_DroneExecuteModule_ShootBase_Description>Fires the base drone projectile profile at hostile targets.</MEXY_DroneExecuteModule_ShootBase_Description>
+    <MEXY_DroneExecuteModule_ShootBase_Rapid_Label>Rapid Shooter</MEXY_DroneExecuteModule_ShootBase_Rapid_Label>
+    <MEXY_DroneExecuteModule_ShootBase_Rapid_Description>Uses a shorter range and faster cooldown projectile profile.</MEXY_DroneExecuteModule_ShootBase_Rapid_Description>
+    <MEXY_DroneExecuteModule_ShootBase_Precision_Label>Precision Shooter XI</MEXY_DroneExecuteModule_ShootBase_Precision_Label>
+    <MEXY_DroneExecuteModule_ShootBase_Precision_Description>Fires two projectiles. The first has low damage and penetration with normal accuracy; the second has very high damage and penetration and fires only after the first impact resolves. If enabled, smart charge delays the first shot until the second shot can better match the target's armor.</MEXY_DroneExecuteModule_ShootBase_Precision_Description>
+    <MEXY_DroneExecuteModule_ShootBase_LongbowAP_Label>Longbow AP III</MEXY_DroneExecuteModule_ShootBase_LongbowAP_Label>
+    <MEXY_DroneExecuteModule_ShootBase_LongbowAP_Description>Uses a longbow armor-piercing projectile profile for distant targets.</MEXY_DroneExecuteModule_ShootBase_LongbowAP_Description>
+    <MEXY_DroneExecuteModule_ShootBase_LongbowHE_Label>Longbow High Explosive</MEXY_DroneExecuteModule_ShootBase_LongbowHE_Label>
+    <MEXY_DroneExecuteModule_ShootBase_LongbowHE_Description>Fires a longbow explosive projectile at a target location, with optional friendly identification and smart coverage targeting.</MEXY_DroneExecuteModule_ShootBase_LongbowHE_Description>
+    <MEXY_DroneExecuteModule_ShootBase_LongbowCluster_Label>Longbow Cluster</MEXY_DroneExecuteModule_ShootBase_LongbowCluster_Label>
+    <MEXY_DroneExecuteModule_ShootBase_LongbowCluster_Description>Fires a longbow cluster projectile that spreads delayed sub-explosions across the target area, with optional friendly identification and smart coverage targeting.</MEXY_DroneExecuteModule_ShootBase_LongbowCluster_Description>
+    <MEXY_DroneExecuteModule_ShootBase_SkyfallLongSkyArrow_Label>Skyfall - Longsky Arrow</MEXY_DroneExecuteModule_ShootBase_SkyfallLongSkyArrow_Label>
+    <MEXY_DroneExecuteModule_ShootBase_SkyfallLongSkyArrow_Description>Fires a folded-space programmed gravity trail round at hostile targets, using a reduced kinetic mapping pool that can be tuned upward.</MEXY_DroneExecuteModule_ShootBase_SkyfallLongSkyArrow_Description>
+    <MEXY_DroneExecuteModule_ShootBase_SonicSuppression_Label>Firepower - Sonic Suppression</MEXY_DroneExecuteModule_ShootBase_SonicSuppression_Label>
+    <MEXY_DroneExecuteModule_ShootBase_SonicSuppression_Description>Fires non-damaging sonic rounds that suppress hearing, manipulation, and psionic stability on impact and along the flight path.</MEXY_DroneExecuteModule_ShootBase_SonicSuppression_Description>
+
+    <MEXY_GameStartDialog_VoidSignalVanguard>Your vanguard team has landed with far more combat equipment than a normal expedition should need. The reason is already visible: the void monolith is awake, local void concentration is thickening, and mechanoid signal density is far above the mission forecast.&#10;&#10;Void pressure will keep gathering around the expedition. Once it crosses a critical threshold, the resulting disturbance may draw a major anomaly into the colony's reality. Natural anomaly activity may bleed off part of that pressure and buy the colony a short respite, but the monolith will not stay quiet for long.&#10;&#10;The mechanoid trace is also listening. The brighter the colony's power signature becomes, the faster that signal tightens around your position. Once it locks on, machines will converge on the local map edge.</MEXY_GameStartDialog_VoidSignalVanguard>
+    <MEXY_VoidConcentrationThreat_Summary>Void concentration keeps climbing around the awakened monolith. Mechanoid tracking feeds on the colony's power signature. When either signal reaches its threshold, a major threat will emerge.</MEXY_VoidConcentrationThreat_Summary>
+    <MEXY_VoidConcentrationThreat_AlertLabel>Void: {0} | Mech trace: {1}</MEXY_VoidConcentrationThreat_AlertLabel>
+    <MEXY_VoidConcentrationThreat_AlertDesc>Two hostile signals are tightening around this expedition.&#10;&#10;Void concentration: {0}&#10;Void status: {1}&#10;Estimated anomaly emergence: {2}&#10;&#10;Mechanoid tracking: {3}&#10;Today's average generation: {4} W&#10;Estimated daily tracking growth: {5}&#10;Estimated mechanoid contact: {6}&#10;&#10;If void concentration reaches its threshold, the awakened monolith may trigger a deep disturbance and draw a major anomaly into the local area. If the mechanoid trace locks on, a machine force will find its way to the colony's perimeter.</MEXY_VoidConcentrationThreat_AlertDesc>
+    <MEXY_VoidConcentrationThreat_VoidLetterTitle>Major threat: void disturbance</MEXY_VoidConcentrationThreat_VoidLetterTitle>
+    <MEXY_VoidConcentrationThreat_VoidLetterText>Void concentration has crossed a critical threshold. A violent disturbance rolls out from the awakened monolith, and {0} emerges in its wake.&#10;&#10;The colony is in immediate danger.</MEXY_VoidConcentrationThreat_VoidLetterText>
+    <MEXY_VoidConcentrationThreat_MechLetterTitle>Major threat: mechanoid tracking contact</MEXY_VoidConcentrationThreat_MechLetterTitle>
+    <MEXY_VoidConcentrationThreat_MechLetterText>The mechanoid trace has locked onto the colony's power signature. Machine signals converge at the edge of the local map, and a hostile force is moving in.&#10;&#10;The colony is in immediate danger.</MEXY_VoidConcentrationThreat_MechLetterText>
+    <MEXY_VoidConcentrationThreat_StatusGrowing>growing</MEXY_VoidConcentrationThreat_StatusGrowing>
+    <MEXY_VoidConcentrationThreat_StatusPaused>paused for {0}</MEXY_VoidConcentrationThreat_StatusPaused>
+
+</LanguageData>

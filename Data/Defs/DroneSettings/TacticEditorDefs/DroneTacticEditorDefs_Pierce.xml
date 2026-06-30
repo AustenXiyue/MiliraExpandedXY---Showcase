@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+        <defName>MEXY_DroneTacticEditor_AutoPierceRun</defName>
+        <label>Auto Pierce Run</label>
+        <tacticId>AutoPierceRun</tacticId>
+        <computingUnitCost>1</computingUnitCost>
+        <fields>
+        </fields>
+    </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+
+        <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+        <defName>MEXY_DroneTacticEditor_SustainedPierce</defName>
+        <label>Sustained Pierce</label>
+        <tacticId>SustainedPierce</tacticId>
+        <computingUnitCost>1</computingUnitCost>
+        <fields>
+            <li>
+                <key>tactic.sustainedPierce.overrunDistanceCells</key>
+                <label>Overrun / Orbit Distance</label>
+                <fieldType>Float</fieldType>
+                <defaultValue>30</defaultValue>
+                <minValue>1</minValue>
+                <maxValue>999</maxValue>
+            </li>
+            <li>
+                <key>tactic.sustainedPierce.releaseDistanceCells</key>
+                <label>Release Distance</label>
+                <fieldType>Float</fieldType>
+                <defaultValue>1.25</defaultValue>
+                <minValue>0.1</minValue>
+                <maxValue>999</maxValue>
+            </li>
+            <li>
+                <key>tactic.sustainedPierce.flightEndReachDistanceCells</key>
+                <label>Flight End Reach Distance</label>
+                <fieldType>Float</fieldType>
+                <defaultValue>1.5</defaultValue>
+                <minValue>0.1</minValue>
+                <maxValue>999</maxValue>
+            </li>
+            <li>
+                <key>tactic.sustainedPierce.orbitAngularSpeedDegPerSecond</key>
+                <label>Orbit Angular Speed</label>
+                <fieldType>Float</fieldType>
+                <defaultValue>15</defaultValue>
+                <minValue>1</minValue>
+                <maxValue>1440</maxValue>
+            </li>
+            <li>
+                <key>tactic.sustainedPierce.orbitRepathIntervalTicks</key>
+                <label>Orbit Repath Interval</label>
+                <fieldType>Int</fieldType>
+                <defaultValue>8</defaultValue>
+                <minValue>1</minValue>
+                <maxValue>999</maxValue>
+            </li>
+            <li>
+                <key>tactic.sustainedPierce.targetRescanCooldownTicks</key>
+                <label>Target Rescan Cooldown</label>
+                <fieldType>Int</fieldType>
+                <defaultValue>30</defaultValue>
+                <minValue>1</minValue>
+                <maxValue>99999</maxValue>
+            </li>
+            <li>
+                <key>tactic.sustainedPierce.noTargetExitTicks</key>
+                <label>No Target Exit Ticks</label>
+                <fieldType>Int</fieldType>
+                <defaultValue>120</defaultValue>
+                <minValue>1</minValue>
+                <maxValue>99999</maxValue>
+            </li>
+        </fields>
+    </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+
+
+</Defs>
+

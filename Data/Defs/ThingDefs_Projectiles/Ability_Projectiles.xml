@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ThingDef Name="MEXY_CustomBullet" ParentName="BaseBullet" abstract="true">
+        <defName>MEXY_CustomBullet</defName>
+        <label>CustomBullet</label>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <projectile>
+            <damageDef>Bomb</damageDef>
+            <explosionRadius>1</explosionRadius>
+            <damageAmountBase>1</damageAmountBase>
+            <armorPenetrationBase>1</armorPenetrationBase>
+            <stoppingPower>1</stoppingPower>
+            <speed>999</speed>
+        </projectile>
+        <graphicData>
+            <texPath>Things/Mote/BrightFlash</texPath>
+            <shaderType>Mote</shaderType>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1</drawSize>
+            <renderQueue>3200</renderQueue>
+        </graphicData>
+
+    </ThingDef>
+    <ThingDef ParentName="MEXY_CustomBullet">
+        <defName>MEXY_LandToSky_Feather</defName>
+        <label>Energy Feather</label>
+        <thingClass>MiliraExpandedXY.LandToSky_Main_Projectile</thingClass>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <explosionRadius>3.3</explosionRadius>
+            <damageAmountBase>20</damageAmountBase>
+            <armorPenetrationBase>0.5</armorPenetrationBase>
+            <stoppingPower>5.6</stoppingPower>
+            <speed>165</speed>
+        </projectile>
+        <graphicData>
+            <texPath>Things/Mote/BrightFlash</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1</drawSize>
+        </graphicData>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <maxExpectedLifeTicks>96</maxExpectedLifeTicks>
+                <vertexHeight>160</vertexHeight>
+                <vertexLocationPercentage>0.1</vertexLocationPercentage>
+                <randomTargetOffsetRange>4</randomTargetOffsetRange>
+            </li>            
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_ProjectileLeaf_ExplosionOnly</nodePresetDef>
+                
+                <mainNodeKey>MEXY_Ability_Main_LuxPlume</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_Skyfaller</specificNodeKey>
+
+                <stableKey>Projectile.LuxPlumeScatter</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>projectileExplosive_Range</fieldId>
+                        <defaultFloat>3.3</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_Damage</fieldId>
+                        <defaultFloat>20</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_Penetration</fieldId>
+                        <defaultFloat>0.6</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_CEPenetration</fieldId>
+                        <defaultFloat>20</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_CustomBullet">
+        <defName>MEXY_Feather_Skyfaller</defName>
+        <label>Energy Feather</label>
+        <thingClass>MiliraExpandedXY.Skyfaller_Main_Projectile</thingClass>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <explosionRadius>3.3</explosionRadius>
+            <damageAmountBase>20</damageAmountBase>
+            <armorPenetrationBase>0.5</armorPenetrationBase>
+            <stoppingPower>5.6</stoppingPower>
+            <speed>165</speed>
+        </projectile>
+        <graphicData>
+            <texPath>Things/Mote/BrightFlash</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1</drawSize>
+        </graphicData>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <maxExpectedLifeTicks>45</maxExpectedLifeTicks>
+                <randomTargetOffsetRange>4</randomTargetOffsetRange>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_ProjectileLeaf_ExplosionOnly</nodePresetDef>
+
+                <mainNodeKey>MEXY_Ability_Main_LuxHammer</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_HammerLux</specificNodeKey>
+
+                <stableKey>Projectile.HammerLuxSkyfaller</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>projectileExplosive_Range</fieldId>
+                        <defaultFloat>3.3</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_Damage</fieldId>
+                        <defaultFloat>20</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_Penetration</fieldId>
+                        <defaultFloat>0.5</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_CEPenetration</fieldId>
+                        <defaultFloat>20</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+
+    <ThingDef ParentName="MEXY_CustomBullet">
+        <defName>MEXY_Skyfaller_SpearLux</defName>
+        <label>Spear of Luminous</label>
+        <thingClass>MiliraExpandedXY.MeshDraw_Main_Projectile</thingClass>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <explosionRadius>2.3</explosionRadius>
+            <damageAmountBase>50</damageAmountBase>
+            <armorPenetrationBase>1</armorPenetrationBase>
+            <stoppingPower>5.6</stoppingPower>
+            <speed>165</speed>
+        </projectile>
+        <graphicData>
+            <texPath>Milira/Effect/Spear_Effect</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>12</drawSize>
+        </graphicData>
+        <comps></comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <maxExpectedLifeTicks>20</maxExpectedLifeTicks>
+                <useRandomTimeOffset>false</useRandomTimeOffset>
+                <randomTargetOffsetRange>2.9</randomTargetOffsetRange>
+                <trackFleckInfos>
+                    <li>
+                        <fleckDef>MEXY_JetTrailGold</fleckDef>
+                        <phase>1</phase>
+                        <amplitude>0.5</amplitude>
+                        <frequency>0.2</frequency>
+                        <width>0.66</width>
+                    </li>
+                    <li>
+                        <fleckDef>MEXY_JetTrailGold</fleckDef>
+                        <phase>-1</phase>
+                        <amplitude>0.5</amplitude>
+                        <frequency>0.2</frequency>
+                        <width>0.66</width>
+                    </li>
+                </trackFleckInfos>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_ProjectileLeaf_ExplosionOnly</nodePresetDef>
+
+                <mainNodeKey>MEXY_Ability_Main_LuxSpear</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_SpearLux</specificNodeKey>
+
+                <stableKey>Projectile.SpearLux</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>projectileExplosive_Range</fieldId>
+                        <defaultFloat>3.5</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_Damage</fieldId>
+                        <defaultFloat>50</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_Penetration</fieldId>
+                        <defaultFloat>1.2</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_CEPenetration</fieldId>
+                        <defaultFloat>40</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_CustomBullet">
+        <defName>MEXY_LandToSky_Spear</defName>
+        <label>Spear of Luminous</label>
+        <thingClass>MiliraExpandedXY.LuxSpear_LandToSky_Projectile</thingClass>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <explosionRadius>2.3</explosionRadius>
+            <damageAmountBase>30</damageAmountBase>
+            <armorPenetrationBase>0.8</armorPenetrationBase>
+            <stoppingPower>5.6</stoppingPower>
+            <speed>165</speed>
+        </projectile>
+        <graphicData>
+            <texPath>Milira/Effect/Spear_Effect</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>MoteGlow</shaderType>
+            <drawSize>8</drawSize>
+        </graphicData>
+        <comps></comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <maxExpectedLifeTicks>100</maxExpectedLifeTicks>
+                <useRandomTimeOffset >false</useRandomTimeOffset >
+                <vertexHeight>200</vertexHeight>
+                <randomTargetOffsetRange>2.9</randomTargetOffsetRange>
+                <trackFleckInfos>
+                    <li>
+                        <fleckDef>MEXY_JetTrailGold</fleckDef>
+                        <phase>1</phase>
+                        <amplitude>0.5</amplitude>
+                        <frequency>0.2</frequency>
+                        <width>0.66</width>
+                    </li>
+                    <li>
+                        <fleckDef>MEXY_JetTrailGold</fleckDef>
+                        <phase>-1</phase>
+                        <amplitude>0.5</amplitude>
+                        <frequency>0.2</frequency>
+                        <width>0.66</width>
+                    </li>
+                </trackFleckInfos>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_ProjectileLeaf_ExplosionOnly</nodePresetDef>
+
+                <mainNodeKey>MEXY_Ability_Main_LuxSpear</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_Spear</specificNodeKey>
+
+                <stableKey>Projectile.Spear</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>projectileExplosive_Range</fieldId>
+                        <defaultFloat>3.3</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_Damage</fieldId>
+                        <defaultFloat>35</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_Penetration</fieldId>
+                        <defaultFloat>0.9</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_CEPenetration</fieldId>
+                        <defaultFloat>30</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_CustomBullet">
+        <defName>MEXY_GREATSWORD_Bullet</defName>
+        <label>Energy GreatSword</label>
+        <thingClass>MiliraExpandedXY.LuxGS_Projectile</thingClass>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <explosionRadius>9.5</explosionRadius>
+            <damageAmountBase>15</damageAmountBase>
+            <armorPenetrationBase>0.5</armorPenetrationBase>
+            <stoppingPower>5.6</stoppingPower>
+            <speed>300</speed>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/GreatSwordEffect</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(4,8)</drawSize>
+        </graphicData>
+        <comps></comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <useSpeed>true</useSpeed>
+                <multiExplodeCount>10</multiExplodeCount>
+                <useRandomTargetOffset>false</useRandomTargetOffset>
+                <useRandomTimeOffset>false</useRandomTimeOffset>
+                <multiExplodeInterval>2</multiExplodeInterval>
+                <multiExplodeRangeDecayPercent>0.075</multiExplodeRangeDecayPercent>
+                <trackFleckInfos>
+                    <li>
+                        <fleckDef>MEXY_JetTrailGold</fleckDef>
+                        <phase>1</phase>
+                        <amplitude>0.5</amplitude>
+                        <frequency>0.2</frequency>
+                        <width>1</width>
+                    </li>
+                    <li>
+                        <fleckDef>MEXY_JetTrailGold</fleckDef>
+                        <phase>-1</phase>
+                        <amplitude>0.5</amplitude>
+                        <frequency>0.2</frequency>
+                        <width>1</width>
+                    </li>
+                </trackFleckInfos>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_ProjectileLeaf_ExplosionOnly</nodePresetDef>
+
+                <mainNodeKey>MEXY_Ability_Main_LuxGreatSword</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_GreatSword</specificNodeKey>
+
+                <stableKey>Projectile.GreatSword</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>projectileExplosive_Damage</fieldId>
+                        <defaultFloat>15</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_Penetration</fieldId>
+                        <defaultFloat>0.6</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_Range</fieldId>
+                        <defaultFloat>9.5</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_BuildingScale</fieldId>
+                        <defaultFloat>5</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_CEPenetration</fieldId>
+                        <defaultFloat>20</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_CustomBullet">
+        <defName>MEXY_GREATSWORD_LaserLauncher</defName>
+        <label>Solaris Laser Launcher</label>
+        <thingClass>MiliraExpandedXY.LuxGSLaser_Projectile</thingClass>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <explosionRadius>9.5</explosionRadius>
+            <damageAmountBase>8</damageAmountBase>
+            <armorPenetrationBase>0.5</armorPenetrationBase>
+            <stoppingPower>5.6</stoppingPower>
+            <speed>200</speed>
+        </projectile>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/GreatSwordEffect</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(4,8)</drawSize>
+        </graphicData>
+        <comps>
+            <li Class="CompProperties_CameraShaker">
+                <mag>0.02</mag>
+            </li>
+            <li Class="CompProperties_AffectsSky">
+                <skyColors>
+                    <sky>(255, 230, 200)</sky>
+                    <shadow>(225, 220, 185)</shadow>
+                    <overlay>(255, 255, 255)</overlay>
+                    <saturation>1.3</saturation>
+                </skyColors>
+            </li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <useSpeed>true</useSpeed>
+                <useRandomTimeOffset>false</useRandomTimeOffset>
+                <trackFleckInfos>
+                    <li>
+                        <fleckDef>MEXY_JetTrailGold</fleckDef>
+                        <phase>1</phase>
+                        <amplitude>1</amplitude>
+                        <frequency>0.2</frequency>
+                        <width>1</width>
+                    </li>
+                    <li>
+                        <fleckDef>MEXY_JetTrailGold</fleckDef>
+                        <phase>-1</phase>
+                        <amplitude>1</amplitude>
+                        <frequency>0.2</frequency>
+                        <width>1</width>
+                    </li>
+                    <li>
+                        <fleckDef>MEXY_JetTrailGold</fleckDef>
+                        <phase>0.5</phase>
+                        <amplitude>1</amplitude>
+                        <frequency>0.2</frequency>
+                        <width>1</width>
+                    </li>
+                    <li>
+                        <fleckDef>MEXY_JetTrailGold</fleckDef>
+                        <phase>-0.5</phase>
+                        <amplitude>1</amplitude>
+                        <frequency>0.2</frequency>
+                        <width>1</width>
+                    </li>
+                </trackFleckInfos>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_ProjectileLeaf_DirectOnly</nodePresetDef>
+
+                <mainNodeKey>MEXY_Ability_Main_LuxGreatSword</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_GreatSwordLux</specificNodeKey>
+
+                <stableKey>Projectile.GreatSwordLux</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>projectileDirect_Damage</fieldId>
+                        <defaultFloat>8</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileDirect_Penetration</fieldId>
+                        <defaultFloat>1.8</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileDirect_Range</fieldId>
+                        <defaultFloat>9.5</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileDirect_CEPenetration</fieldId>
+                        <defaultFloat>60</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_CustomBullet">
+        <defName>MEXY_Hammer_Projectile</defName>
+        <label>Energy Hammer</label>
+        <thingClass>MiliraExpandedXY.LuxHammer_Projectile</thingClass>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <explosionRadius>9.5</explosionRadius>
+            <damageAmountBase>25</damageAmountBase>
+            <armorPenetrationBase>0.5</armorPenetrationBase>
+            <stoppingPower>5.6</stoppingPower>
+            <speed>200</speed>
+        </projectile>
+        <graphicData>
+            <texPath>Milira/Effect/Hammer_Effect</texPath>
+            <shaderType>MoteGlow</shaderType>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(4,8)</drawSize>
+        </graphicData>
+        <comps></comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <useSpeed>true</useSpeed>
+                <useRandomTimeOffset>false</useRandomTimeOffset>
+                <useRandomTargetOffset>false</useRandomTargetOffset>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_ProjectileLeaf_ExplosionOnly</nodePresetDef>
+
+                <mainNodeKey>MEXY_Ability_Main_LuxHammer</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_Hammer</specificNodeKey>
+
+                <stableKey>Projectile.Hammer</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>projectileExplosive_Damage</fieldId>
+                        <defaultFloat>25</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_Penetration</fieldId>
+                        <defaultFloat>0.6</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_Range</fieldId>
+                        <defaultFloat>9.5</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_StunRatio</fieldId>
+                        <defaultFloat>0.2</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_BuildingScale</fieldId>
+                        <defaultFloat>3</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>projectileExplosive_CEPenetration</fieldId>
+                        <defaultFloat>20</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+
+</Defs>

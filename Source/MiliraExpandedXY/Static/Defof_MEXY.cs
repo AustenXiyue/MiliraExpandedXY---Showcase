@@ -1,0 +1,255 @@
+using RimWorld;
+using Verse;
+
+namespace MiliraExpandedXY
+{
+    [DefOf]
+    public static class Defof_MEXY
+    {
+        public static JobDef MEXY_OracleResurrect;
+        public static JobDef MEXY_OracleResurrectRemote;
+        public static JobDef MEXY_TeleportPawnRemote;
+        public static JobDef MEXY_PlaceGuardshieldRemote;
+        public static JobDef MEXY_GrantDamageAbsorberRemote;
+        public static JobDef MEXY_GrantRegenerationRemote;
+        public static JobDef MEXY_BandageWoundsRemote;
+        public static JobDef MEXY_RestoreVitalityRemote;
+        public static JobDef MEXY_AccelerateCropsRemote;
+        public static JobDef MEXY_OperatePlanetaryMatterExtractor;
+        public static JobDef MEXY_OperateDeepVeinExtractor;
+        public static JobDef MEXY_EditDroneCarrier;
+        public static JobDef MEXY_EditTacticalGear;
+        public static JobDef MEXY_TacticalGear_Heal;
+        public static JobDef MEXY_TacticalGear_Reload;
+        public static JobDef MEXY_DroneCarrier_RefillEnergy;
+        public static JobDef MEXY_TacticalGear_RefillEnergy;
+        public static JobDef MEXY_UseStandardMemoryStorageUnit;
+        public static JobDef MEXY_EnterEssenceCultivationPod;
+        public static JobDef MEXY_LoadCorpseToEssenceCultivationPod;
+        public static JobDef MEXY_LoadPawnToEssenceCultivationPod;
+        public static JobDef MEXY_EnterGeneComprehensiveAnalyzer;
+        public static JobDef MEXY_LoadCorpseToGeneComprehensiveAnalyzer;
+        public static JobDef MEXY_LoadPawnToGeneComprehensiveAnalyzer;
+        public static JobDef MEXY_LoadIgnitionFuelToFusionReactor;
+        public static WorkGiverDef MEXY_LoadEssenceCultivationPod;
+        public static WorkGiverDef MEXY_LoadGeneComprehensiveAnalyzer;
+        public static WorkGiverDef MEXY_LoadFusionReactorIgnitionFuel;
+        public static ApparelLayerDef MEXY_FloatingTacticalGear;
+        public static ApparelLayerDef MEXY_IntegratedTacticalGear;
+        //Vanilla
+        public static SoundDef MEXY_ShieldCore_ChargeUp;
+        public static SoundDef Explosion_GiantBomb;
+        public static SoundDef MEXY_AetheriumJudicate;
+        public static SoundDef MEXY_AetheriumJudicateAfterExplosion;
+        public static SoundDef MEXY_ChargeWarmup;
+        public static SoundDef MEXY_ChargeWarmupDoubleSpeed;
+        public static SoundDef MEXY_ChargeWarmupTripleSpeed;
+        public static SoundDef MEXY_LaserBeamSoundEffect;
+        public static SoundDef MEXY_AirShockWave;
+        public static SoundDef MEXY_ProjectileLaunch;
+        public static SoundDef MEXY_ProjectileLaunchAiry;
+        public static SoundDef MEXY_ProjectileLaunch_Long;
+        public static SoundDef MEXY_SwordSlashMajor;
+        public static SoundDef MEXY_SwordSlashShort;
+        public static SoundDef MEXY_ScytheSlash;
+        public static SoundDef MEXY_ScytheChainMain;
+        public static SoundDef MEXY_ShortSlashI;
+        public static SoundDef MEXY_ShortSlashII;
+        public static SoundDef MEXY_ShortSlashIII;
+        public static SoundDef MEXY_ShortSlashIV;
+        public static SoundDef MEXY_ShortSlashV;
+        public static SoundDef MEXY_LightSlashI;
+        public static SoundDef MEXY_LightSlashII;
+        public static SoundDef MEXY_LightSlashIII;
+        public static SoundDef MEXY_LightSlashIV;
+        public static SoundDef MEXY_AirySound;
+        public static SoundDef MEXY_LongAirySound;
+        public static SoundDef MEXY_WingSwayFast;
+        public static SoundDef MEXY_LanceCharge;
+        public static SoundDef MEXY_LanceChargeA;
+        public static SoundDef MEXY_HumSound;
+        public static SoundDef MEXY_StartLaunch;
+        public static SoundDef MEXY_LandingImpact;
+        public static SoundDef MEXY_Landing;
+        public static SoundDef MEXY_LaunchFeather;
+        public static SoundDef MEXY_AetheriumJudicateShoot;
+        public static SoundDef MEXY_AetheriumJudicateShootHeavy;
+
+        //MiliraExpandedXY
+        public static HediffDef MEXY_NeuroOverload;
+        public static HediffDef MEXY_ResurrectionAftermath;
+        public static HediffDef MEXY_RapidRegeneration;
+        public static HediffDef MEXY_VitalityRestored;
+        public static HediffDef MEXY_MiracleBionic;
+        //public static HediffDef MiliraExpandedXY_DeathDenial;
+        public static StatDef MEXY_MeleeAttackCooldown;
+        public static StatDef MEXY_PsyonicTunerMaxCharge;
+        public static StatDef MEXY_PsyonicTunerChargeRate;
+        public static StatDef MEXY_CognitionOverdriveBonus;
+        public static StatDef MEXY_EnergyRefillCost;
+
+        public static HediffDef MEXY_BladeII_PreventMove;
+        public static HediffDef MEXY_ScytheChain_PreventMove;
+        public static HediffDef MEXY_ScytheMark;
+        public static HediffDef MEXY_DeathOmen;
+        public static HediffDef MiliraExpandedXY_RageMelee;
+        public static HediffDef MEXY_ShieldBoostSequelae;
+        public static HediffDef MEXY_DamageAbsorber;
+        public static HediffDef MEXY_DronePersonalShield;
+        public static HediffDef MEXY_DronePsychicShroud;
+        public static HediffDef MEXY_TacticalGear_Exoskeleton;
+        public static HediffDef MEXY_TacticalGear_MindStabilizer;
+        public static HediffDef MEXY_TacticalGear_RequiemSleep;
+        public static HediffDef MEXY_TacticalGear_EdictComa;
+        public static HediffDef MEXY_DebugDroneCommandLink;
+        public static HediffDef MEXY_DroneCarrierHediff;
+        public static HediffDef MEXY_EssencePodResurrectionComa;
+        public static HediffDef MEXY_SoulAscensionSynchronizer;
+        public static HediffDef MEXY_GeneOveractivation;
+
+        public static ThingDef MEXY_Luxplume_Array;
+        public static ThingDef MEXY_Psyonic_Tuner;
+        public static ThingDef MEXY_CognitiveDelugeRegulator;
+        public static StatDef MEXY_MassCarryingIncrease;
+        public static StatDef MEXY_MassCarryingMultiplier;
+        public static ThingDef MEXY_HammerLux_PawnFlyer;
+        public static ThingDef MEXY_HammerProjectile_PawnFlyer;
+        public static ThingDef MEXY_SpearLux_PawnFlyer;
+        public static ThingDef MEXY_SpearProjectile_PawnFlyer;
+        public static ThingDef MEXY_GSLux_PawnFlyer;
+        public static ThingDef MEXY_GSProjectile_PawnFlyer;
+        public static ThingDef MEXY_BurstMove_PawnFlyer;
+        public static ThingDef MEXY_BurstEnergy_PawnFlyer;
+        public static ThingDef MEXY_RoundSlash_PawnFlyer;
+        public static ThingDef MEXY_FeatherProjectile_PawnFlyer;
+        public static ThingDef MEXY_BladeI_PawnFlyer;
+        public static ThingDef MEXY_BladeII_PawnFlyer;
+        public static ThingDef MEXY_BladeIII_PawnFlyer;
+        public static ThingDef MEXY_BladeIV_PawnFlyer;
+        public static ThingDef MEXY_BladeSlash_PawnFlyer;
+        public static ThingDef MEXY_ScytheSlash_PawnFlyer;
+        public static ThingDef MEXY_ScytheChain_PawnFlyer;
+        public static ThingDef MEXY_RiftEdgeScreenSlash_PawnFlyer;
+        public static ThingDef MEXY_LanceVolly_PawnFlyer;
+        public static ThingDef MEXY_LanceCharge_PawnFlyer;
+        public static ThingDef MEXY_PawnFlyer;
+        public static ThingDef MEXY_TEST_SPEAR_CHARGE;
+        public static ThingDef MEXY_TEST_GS_CHARGE;
+        public static ThingDef MEXY_TEST_GSLaser_CHARGE;
+        public static ThingDef MEXY_TEST_Hammer_CHARGE;
+        public static ThingDef MEXY_Mote_ExplosionGenerator;
+        public static ThingDef MEXY_Mote_DelayedDetonation;
+        public static ThingDef MEXY_Mote_SolarisExplosionWarmup;
+        public static ThingDef MEXY_Mote_WhiteSlashAnimated;
+        public static ThingDef MEXY_Mote_GoldDistortionSlashAnimated;
+        public static ThingDef MEXY_Mote_GoldDistortionSlashSmallAnimated;
+        public static FleckDef MEXY_JetTrailWhite;
+        public static FleckDef MEXY_JetTrailGoldFastOut;
+        public static FleckDef MEXY_JetTrailRed;
+        public static FleckDef FeatherBrightFlashTrail;
+        public static FleckDef MEXY_WingEffect_Thrown_Particle;
+        public static FleckDef MEXY_WingEffect_Thrown_Particle_Big;
+        public static FleckDef MEXY_HammerLux_FlareFlash;
+        public static FleckDef MEXY_FlashMechBandGold;
+        public static FleckDef MEXY_HammerLux_LandingCrack;
+        public static FleckDef MEXY_SpearLux_LandingCrack;
+        public static FleckDef MEXY_RingShockWave;
+        public static FleckDef MEXY_OuterDistortion;
+        public static FleckDef MEXY_InnerDistortion;
+        public static FleckDef MEXY_SmallFeather;
+        public static FleckDef MEXY_Mote_PowerBeam;
+        public static FleckDef MEXY_Fleck_TargetCircle;
+        public static FleckDef MEXY_Mote_InnerRuneRing;
+        public static FleckDef MEXY_VoidNodeCollapseContractRingSlow;
+        public static FleckDef MEXY_DisruptorFlareGlow;
+
+        //SpaceSlash
+
+        public static FleckDef MEXY_SlashFade_Red_60;
+        public static FleckDef MEXY_SlashFade_Red_80;
+        public static FleckDef MEXY_SlashFade_Red_120;
+        public static FleckDef MEXY_SlashFadeRight_Red_60;
+        public static FleckDef MEXY_SlashFadeRight_Red_80;
+        public static FleckDef MEXY_SlashFadeRight_Red_120;
+        public static FleckDef MEXY_SlashFade_Gold_60;
+        public static FleckDef MEXY_SlashFade_Gold_80;
+        public static FleckDef MEXY_SlashFade_Gold_120;
+        public static FleckDef MEXY_SlashFadeRight_Gold_60;
+        public static FleckDef MEXY_SlashFadeRight_Gold_80;
+        public static FleckDef MEXY_SlashFadeRight_Gold_120;
+        public static FleckDef MEXY_SlashTrail_Red_60;
+        public static FleckDef MEXY_SlashTrail_Red_80;
+        public static FleckDef MEXY_SlashTrail_Red_120;
+        public static FleckDef MEXY_SlashTrail_Gold_60;
+        public static FleckDef MEXY_SlashTrail_Gold_80;
+        public static FleckDef MEXY_SlashTrail_Gold_120;
+        public static FleckDef MEXY_SlashTrailRight_Red_60;
+        public static FleckDef MEXY_SlashTrailRight_Red_80;
+        public static FleckDef MEXY_SlashTrailRight_Red_120;
+        public static FleckDef MEXY_SlashTrailRight_Gold_60;
+        public static FleckDef MEXY_SlashTrailRight_Gold_80;
+        public static FleckDef MEXY_SlashTrailRight_Gold_120;
+        public static FleckDef MEXY_BlastMechBandGoldLine;
+        public static FleckDef MEXY_Building_TrapRepulsiveDistortion_Long;
+        public static FleckDef MEXY_TacticalGear_RepulsiveDistortion;
+        public static FleckDef MEXY_Mote_GoldFlashStrong;
+
+        public static EffecterDef MEXY_ShieldExpandingPulse;
+        public static EffecterDef MEXY_SolringenRingEffecter;
+        public static EffecterDef Milira_PlasmaChargeFire_Forward;
+        public static EffecterDef MEXY_TrapAttractiveActivated;
+        public static EffecterDef MEXY_Concentrate_Particles;
+        public static EffecterDef MEXY_ShieldBreakExpanding;
+        public static EffecterDef MEXY_TargetExpandingPulse;
+
+        public static DamageDef MEXY_SolarErosion;
+        public static DamageDef MEXY_Heliolysis_LongFleck;
+        public static DamageDef MEXY_Heliolysis;
+
+        public static ThingDef MEXY_LandToSky_Spear;
+        public static ThingDef MEXY_Skyfaller_SpearLux;
+        public static ThingDef MEXY_GREATSWORD_Bullet;
+        public static ThingDef MEXY_Hammer_Projectile;
+        public static ThingDef MEXY_GREATSWORD_LaserLauncher;
+        public static ThingDef MEXY_Space_Folder_I;
+        public static ThingDef MEXY_Space_Folder_II;
+        public static ThingDef MEXY_Space_Folder_III;
+        public static ThingDef MiliraExpandedXY_SmartHospitalBed;
+        public static ThingDef MiliraExpandedXY_AutoMatterExtractor;
+        public static ThingDef MiliraExpandedXY_DeepVeinExtractor;
+        public static ThingDef MiliraExpandedXY_AutoDeepVeinBreaker;
+        public static ThingDef MiliraExpandedXY_LifeEssenceExtractor;
+        public static ThingDef MEXY_EssenceCultivationPod;
+        public static ThingDef MEXY_BioCultivationModule;
+        public static ThingDef MEXY_GeneComprehensiveAnalyzer;
+        public static ThingDef MiliraExpandedXY_FusionReactor;
+        public static ThingDef MEXY_CultivatedXenogerm;
+        public static ThingDef MEXY_ParticleConstructor;
+        public static ThingDef MEXY_LifeEssenceUnit;
+        public static ThingDef MEXY_StandardMatterUnit;
+        public static ThingDef MEXY_HighEnergyMatterUnit;
+        public static ThingDef MEXY_StandardMemoryStorageUnit;
+        public static ThingDef MEXY_OracleCrystal;
+        public static ThingDef Milira_SunLightFuel;
+        public static ThingDef MEXY_TacticalGear_DawnLight;
+        public static ThingDef MEXY_TacticalGear_Skyfire;
+        public static ThingDef MEXY_TacticalGear_ActiveWarmup;
+        public static ThingDef MEXY_LandToSky_Feather;
+        public static ThingDef MEXY_Feather_Skyfaller;
+        public static ThingDef MEXY_Bullet_AnniStorm;
+        public static ThingDef MEXY_Bullet_AnniStorm_Charged;
+        public static ThingDef MEXY_Bullet_AnniStormConcen;
+        public static ThingDef MEXY_Bullet_AnniStormConcen_Charged;
+
+
+
+
+        public static ThingDef MEXY_Mote_ResurrectWarmupOracle;
+        public static ThingDef Mote_ResurrectFlashOracle;
+        public static ThingDef Mote_MEXY_ResurrectSilhouetteOracle;
+        public static ThingDef MEXY_Guardshield;
+        public static ThingDef MEXY_JointShieldNode;
+
+        public static RulePackDef Event_ShieldPreventHypnotized;
+    }
+}

@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!-- Ability-->
+    <MiliraExpandedXY.MEXY_NodePresetDef>
+        <defName>MEXY_NodePreset_Ability_AbilityLeaf_Default</defName>
+
+        <baseNodeKey>MEXY_Ability_Base_Node</baseNodeKey>
+        <baseOrder>0</baseOrder>
+
+        <leafLabelKey>MEXY_Ability_Leaf_Ability</leafLabelKey>
+        <leafOrder>0</leafOrder>
+
+        <fieldPresetDefs>
+            <li>MEXY_Ability_Default</li>
+        </fieldPresetDefs>
+    </MiliraExpandedXY.MEXY_NodePresetDef>
+
+
+    <MiliraExpandedXY.MEXY_NodePresetDef>
+        <defName>MEXY_NodePreset_Ability_FlyerLeaf_ProjectileLauncher</defName>
+
+        <baseNodeKey>MEXY_Ability_Base_Node</baseNodeKey>
+
+        <leafLabelKey>MEXY_Ability_Leaf_Flyer</leafLabelKey>
+        <leafOrder>1</leafOrder>
+
+        <fieldPresetDefs>
+            <li>MEXY_PawnFlyer_ProjectileLauncher</li>
+        </fieldPresetDefs>
+    </MiliraExpandedXY.MEXY_NodePresetDef>
+
+    <MiliraExpandedXY.MEXY_NodePresetDef>
+        <defName>MEXY_NodePreset_Ability_ProjectileLeaf_ExplosionOnly</defName>
+
+        <baseNodeKey>MEXY_Ability_Base_Node</baseNodeKey>
+
+        <leafLabelKey>MEXY_Ability_Leaf_Projectile</leafLabelKey>
+        <leafOrder>2</leafOrder>
+
+        <fieldPresetDefs>
+            <li>MEXY_Projectile_Explosion</li>
+        </fieldPresetDefs>
+    </MiliraExpandedXY.MEXY_NodePresetDef>
+
+
+    <MiliraExpandedXY.MEXY_NodePresetDef>
+        <defName>MEXY_NodePreset_Ability_ProjectileLeaf_DirectOnly</defName>
+
+        <baseNodeKey>MEXY_Ability_Base_Node</baseNodeKey>
+
+        <leafLabelKey>MEXY_Ability_Leaf_Projectile</leafLabelKey>
+        <leafOrder>2</leafOrder>
+
+        <fieldPresetDefs>
+            <li>MEXY_Projectile_Direct</li>
+        </fieldPresetDefs>
+    </MiliraExpandedXY.MEXY_NodePresetDef>
+
+
+
+
+
+
+    <MiliraExpandedXY.MEXY_NodePresetDef>
+        <defName>MEXY_NodePreset_Weapon_ProjectileLeaf_Explosion</defName>
+
+        <baseNodeKey>MEXY_Ranged_Weapon_Base_Node</baseNodeKey>
+
+        <leafLabelKey>MEXY_Weapon_Leaf_Projectile</leafLabelKey>
+        <leafOrder>2</leafOrder>
+
+        <fieldPresetDefs>
+            <li>MEXY_Projectile_Explosion</li>
+            <li>MEXY_Projectile_FlySpeed</li>
+        </fieldPresetDefs>
+    </MiliraExpandedXY.MEXY_NodePresetDef>
+
+
+    <MiliraExpandedXY.MEXY_NodePresetDef>
+        <defName>MEXY_NodePreset_Weapon_ProjectileLeaf_Direct</defName>
+
+        <baseNodeKey>MEXY_Ranged_Weapon_Base_Node</baseNodeKey>
+
+        <leafLabelKey>MEXY_Weapon_Leaf_Projectile</leafLabelKey>
+        <leafOrder>2</leafOrder>
+
+        <fieldPresetDefs>
+            <li>MEXY_Projectile_Direct</li>
+            <li>MEXY_Projectile_Direct_StoppingPower</li>
+            <li>MEXY_Projectile_FlySpeed</li>
+        </fieldPresetDefs>
+    </MiliraExpandedXY.MEXY_NodePresetDef>
+
+
+
+
+
+
+
+
+
+
+    <!-- Flyer combinations -->
+    <MiliraExpandedXY.MEXY_NodePresetDef>
+        <defName>MEXY_NodePreset_Ability_FlyerLeaf_DirectExplosionLauncher</defName>
+
+        <baseNodeKey>MEXY_Ability_Base_Node</baseNodeKey>
+
+        <leafLabelKey>MEXY_Ability_Leaf_Flyer</leafLabelKey>
+        <leafOrder>1</leafOrder>
+
+        <fieldPresetDefs>
+            <li>MEXY_PawnFlyer_Direct</li>
+            <li>MEXY_PawnFlyer_Explosion</li>
+            <li>MEXY_PawnFlyer_ProjectileLauncher</li>
+        </fieldPresetDefs>
+    </MiliraExpandedXY.MEXY_NodePresetDef>
+
+    <MiliraExpandedXY.MEXY_NodePresetDef>
+        <defName>MEXY_NodePreset_Ability_FlyerLeaf_DirectLauncher</defName>
+
+        <baseNodeKey>MEXY_Ability_Base_Node</baseNodeKey>
+
+        <leafLabelKey>MEXY_Ability_Leaf_Flyer</leafLabelKey>
+        <leafOrder>1</leafOrder>
+
+        <fieldPresetDefs>
+            <li>MEXY_PawnFlyer_Direct</li>
+            <li>MEXY_PawnFlyer_ProjectileLauncher</li>
+        </fieldPresetDefs>
+    </MiliraExpandedXY.MEXY_NodePresetDef>
+
+    <MiliraExpandedXY.MEXY_NodePresetDef>
+        <defName>MEXY_NodePreset_Ability_FlyerLeaf_ExplosionLauncher</defName>
+
+        <baseNodeKey>MEXY_Ability_Base_Node</baseNodeKey>
+
+        <leafLabelKey>MEXY_Ability_Leaf_Flyer</leafLabelKey>
+        <leafOrder>1</leafOrder>
+
+        <fieldPresetDefs>
+            <li>MEXY_PawnFlyer_Explosion</li>
+            <li>MEXY_PawnFlyer_ProjectileLauncher</li>
+        </fieldPresetDefs>
+    </MiliraExpandedXY.MEXY_NodePresetDef>
+
+    <MiliraExpandedXY.MEXY_NodePresetDef>
+        <defName>MEXY_NodePreset_Ability_FlyerLeaf_DirectOnly</defName>
+
+        <baseNodeKey>MEXY_Ability_Base_Node</baseNodeKey>
+
+        <leafLabelKey>MEXY_Ability_Leaf_Flyer</leafLabelKey>
+        <leafOrder>1</leafOrder>
+
+        <fieldPresetDefs>
+            <li>MEXY_PawnFlyer_Direct</li>
+        </fieldPresetDefs>
+    </MiliraExpandedXY.MEXY_NodePresetDef>
+
+    <MiliraExpandedXY.MEXY_NodePresetDef>
+        <defName>MEXY_NodePreset_Ability_FlyerLeaf_ExplosionOnly</defName>
+
+        <baseNodeKey>MEXY_Ability_Base_Node</baseNodeKey>
+
+        <leafLabelKey>MEXY_Ability_Leaf_Flyer</leafLabelKey>
+        <leafOrder>1</leafOrder>
+
+        <fieldPresetDefs>
+            <li>MEXY_PawnFlyer_Explosion</li>
+        </fieldPresetDefs>
+    </MiliraExpandedXY.MEXY_NodePresetDef>
+
+    <MiliraExpandedXY.MEXY_NodePresetDef>
+        <defName>MEXY_NodePreset_Ability_FlyerLeaf_DirectExplosion</defName>
+
+        <baseNodeKey>MEXY_Ability_Base_Node</baseNodeKey>
+
+        <leafLabelKey>MEXY_Ability_Leaf_Flyer</leafLabelKey>
+        <leafOrder>1</leafOrder>
+
+        <fieldPresetDefs>
+            <li>MEXY_PawnFlyer_Direct</li>
+            <li>MEXY_PawnFlyer_Explosion</li>
+        </fieldPresetDefs>
+    </MiliraExpandedXY.MEXY_NodePresetDef>
+
+</Defs>

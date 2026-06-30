@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+    <MEXY_DroneEditorParameter_ShotsPerRound_Label>Shots Per Round</MEXY_DroneEditorParameter_ShotsPerRound_Label>
+    <MEXY_DroneEditorParameter_ShotsPerRound_Description>Burst count: controls how many projectiles are fired in one firing sequence.</MEXY_DroneEditorParameter_ShotsPerRound_Description>
+    <MEXY_DroneEditorParameter_ProjectileDamagePercent_Label>Projectile Damage %</MEXY_DroneEditorParameter_ProjectileDamagePercent_Label>
+    <MEXY_DroneEditorParameter_ProjectileDamagePercent_Description>Damage adjustment: scales projectile damage relative to the module base value.</MEXY_DroneEditorParameter_ProjectileDamagePercent_Description>
+    <MEXY_DroneEditorParameter_ProjectilePenetrationPercent_Label>Projectile Penetration %</MEXY_DroneEditorParameter_ProjectilePenetrationPercent_Label>
+    <MEXY_DroneEditorParameter_ProjectilePenetrationPercent_Description>Penetration adjustment: scales projectile armor penetration relative to the module base value.</MEXY_DroneEditorParameter_ProjectilePenetrationPercent_Description>
+    <MEXY_DroneEditorParameter_ProjectileAccuracyPercent_Label>Projectile Accuracy %</MEXY_DroneEditorParameter_ProjectileAccuracyPercent_Label>
+    <MEXY_DroneEditorParameter_ProjectileAccuracyPercent_Description>Hit chance adjustment: scales projectile accuracy and affects expected damage output.</MEXY_DroneEditorParameter_ProjectileAccuracyPercent_Description>
+    <MEXY_DroneEditorParameter_ShotIntervalTicks_Label>Shot Interval Ticks</MEXY_DroneEditorParameter_ShotIntervalTicks_Label>
+    <MEXY_DroneEditorParameter_ShotIntervalTicks_Description>Ticks between shots within the same execute round.</MEXY_DroneEditorParameter_ShotIntervalTicks_Description>
+    <MEXY_DroneEditorParameter_ImplosionDamagePoolPercent_Label>Implosion Damage Pool %</MEXY_DroneEditorParameter_ImplosionDamagePoolPercent_Label>
+    <MEXY_DroneEditorParameter_ImplosionDamagePoolPercent_Description>Scales the longbow implosion damage pool.</MEXY_DroneEditorParameter_ImplosionDamagePoolPercent_Description>
+    <MEXY_DroneEditorParameter_SmartLongbowTargeting_Label>Smart Longbow Targeting</MEXY_DroneEditorParameter_SmartLongbowTargeting_Label>
+    <MEXY_DroneEditorParameter_SmartLongbowTargeting_Description>Improves longbow target selection for armor-piercing impact behavior.</MEXY_DroneEditorParameter_SmartLongbowTargeting_Description>
+    <MEXY_DroneEditorParameter_LongbowSensitized_Label>Longbow Sensitized</MEXY_DroneEditorParameter_LongbowSensitized_Label>
+    <MEXY_DroneEditorParameter_LongbowSensitized_Description>Disables longbow overpenetration at increased energy cost.</MEXY_DroneEditorParameter_LongbowSensitized_Description>
+    <MEXY_DroneEditorParameter_ExplosionDamage_Label>Explosion Damage</MEXY_DroneEditorParameter_ExplosionDamage_Label>
+    <MEXY_DroneEditorParameter_ExplosionDamage_Description>Base damage dealt by the explosion.</MEXY_DroneEditorParameter_ExplosionDamage_Description>
+    <MEXY_DroneEditorParameter_ExplosionPenetration_Label>Explosion Penetration</MEXY_DroneEditorParameter_ExplosionPenetration_Label>
+    <MEXY_DroneEditorParameter_ExplosionPenetration_Description>Armor penetration used by the explosion.</MEXY_DroneEditorParameter_ExplosionPenetration_Description>
+    <MEXY_DroneEditorParameter_ExplosionRadius_Label>Explosion Radius</MEXY_DroneEditorParameter_ExplosionRadius_Label>
+    <MEXY_DroneEditorParameter_ExplosionRadius_Description>Radius of the explosion in cells.</MEXY_DroneEditorParameter_ExplosionRadius_Description>
+    <MEXY_DroneEditorParameter_IFF_Label>IFF</MEXY_DroneEditorParameter_IFF_Label>
+    <MEXY_DroneEditorParameter_IFF_Description>Identifies friendly units when resolving target coverage.</MEXY_DroneEditorParameter_IFF_Description>
+    <MEXY_DroneEditorParameter_SmartCoverage_Label>Smart Coverage</MEXY_DroneEditorParameter_SmartCoverage_Label>
+    <MEXY_DroneEditorParameter_SmartCoverage_Description>Chooses explosion coverage with nearby targets and friendly safety in mind.</MEXY_DroneEditorParameter_SmartCoverage_Description>
+    <MEXY_DroneEditorParameter_SubExplosionDamage_Label>Sub Explosion Damage</MEXY_DroneEditorParameter_SubExplosionDamage_Label>
+    <MEXY_DroneEditorParameter_SubExplosionDamage_Description>Base damage dealt by each sub-explosion.</MEXY_DroneEditorParameter_SubExplosionDamage_Description>
+    <MEXY_DroneEditorParameter_SubExplosionPenetration_Label>Sub Explosion Penetration</MEXY_DroneEditorParameter_SubExplosionPenetration_Label>
+    <MEXY_DroneEditorParameter_SubExplosionPenetration_Description>Armor penetration used by each sub-explosion.</MEXY_DroneEditorParameter_SubExplosionPenetration_Description>
+    <MEXY_DroneEditorParameter_SpreadRadius_Label>Spread Radius</MEXY_DroneEditorParameter_SpreadRadius_Label>
+    <MEXY_DroneEditorParameter_SpreadRadius_Description>Radius used to spread sub-explosions around the target area.</MEXY_DroneEditorParameter_SpreadRadius_Description>
+    <MEXY_DroneEditorParameter_SubExplosionCount_Label>Sub Explosion Count</MEXY_DroneEditorParameter_SubExplosionCount_Label>
+    <MEXY_DroneEditorParameter_SubExplosionCount_Description>Number of sub-explosions generated by the shot.</MEXY_DroneEditorParameter_SubExplosionCount_Description>
+    <MEXY_DroneEditorParameter_GravityTrailBudgetPercent_Label>Gravity Trail Budget %</MEXY_DroneEditorParameter_GravityTrailBudgetPercent_Label>
+    <MEXY_DroneEditorParameter_GravityTrailBudgetPercent_Description>Scales the budget available to the gravity trail projectile path.</MEXY_DroneEditorParameter_GravityTrailBudgetPercent_Description>
+    <MEXY_DroneEditorParameter_HediffDef_Label>Hediff Def</MEXY_DroneEditorParameter_HediffDef_Label>
+    <MEXY_DroneEditorParameter_HediffDef_Description>Hediff applied by this module.</MEXY_DroneEditorParameter_HediffDef_Description>
+    <MEXY_DroneEditorParameter_ApplySeverity_Label>Apply Severity</MEXY_DroneEditorParameter_ApplySeverity_Label>
+    <MEXY_DroneEditorParameter_ApplySeverity_Description>Severity added each time the effect is applied.</MEXY_DroneEditorParameter_ApplySeverity_Description>
+    <MEXY_DroneEditorParameter_AoeRadius_Label>AoE Radius</MEXY_DroneEditorParameter_AoeRadius_Label>
+    <MEXY_DroneEditorParameter_AoeRadius_Description>Radius in cells used to find affected targets.</MEXY_DroneEditorParameter_AoeRadius_Description>
+    <MEXY_DroneEditorParameter_KnockbackRadius_Label>Knockback Radius</MEXY_DroneEditorParameter_KnockbackRadius_Label>
+    <MEXY_DroneEditorParameter_KnockbackRadius_Description>Effective push radius. The value in parentheses is the base radius before drone combat efficiency.</MEXY_DroneEditorParameter_KnockbackRadius_Description>
+    <MEXY_DroneEditorParameter_TerrorPulse_Label>Terror Pulse</MEXY_DroneEditorParameter_TerrorPulse_Label>
+    <MEXY_DroneEditorParameter_TerrorPulse_Description>When enabled, pushed enemies also receive fear effects and mech stun. Execute power becomes 140%.</MEXY_DroneEditorParameter_TerrorPulse_Description>
+    <MEXY_DroneEditorParameter_TerrorPulseRadius_Label>Terror Radius</MEXY_DroneEditorParameter_TerrorPulseRadius_Label>
+    <MEXY_DroneEditorParameter_TerrorPulseRadius_Description>Radius in cells used to find enemies affected by the terror pulse.</MEXY_DroneEditorParameter_TerrorPulseRadius_Description>
+    <MEXY_DroneEditorParameter_TerrorPulseInterval_Label>Terror Interval</MEXY_DroneEditorParameter_TerrorPulseInterval_Label>
+    <MEXY_DroneEditorParameter_TerrorPulseInterval_Description>Time between terror pulse attempts while the module is active.</MEXY_DroneEditorParameter_TerrorPulseInterval_Description>
+    <MEXY_DroneEditorParameter_MechStunDuration_Label>Mech Stun</MEXY_DroneEditorParameter_MechStunDuration_Label>
+    <MEXY_DroneEditorParameter_MechStunDuration_Description>Stun duration applied to mechanoid targets hit by an enabled terror pulse.</MEXY_DroneEditorParameter_MechStunDuration_Description>
+    <MEXY_DroneEditorParameter_EligibleMode_Label>Eligible Mode</MEXY_DroneEditorParameter_EligibleMode_Label>
+    <MEXY_DroneEditorParameter_EligibleMode_Description>Controls which targets are eligible based on existing hediff state.</MEXY_DroneEditorParameter_EligibleMode_Description>
+    <MEXY_DroneEditorParameter_SeverityThreshold_Label>Severity Threshold</MEXY_DroneEditorParameter_SeverityThreshold_Label>
+    <MEXY_DroneEditorParameter_SeverityThreshold_Description>Severity threshold used by the eligibility mode.</MEXY_DroneEditorParameter_SeverityThreshold_Description>
+    <MEXY_DroneEditorParameter_MaxSeverity_Label>Max Severity</MEXY_DroneEditorParameter_MaxSeverity_Label>
+    <MEXY_DroneEditorParameter_MaxSeverity_Description>Maximum severity this module will apply; negative values disable the cap.</MEXY_DroneEditorParameter_MaxSeverity_Description>
+    <MEXY_DroneEditorParameter_WarmupTicks_Label>Warmup Ticks</MEXY_DroneEditorParameter_WarmupTicks_Label>
+    <MEXY_DroneEditorParameter_WarmupTicks_Description>Ticks spent warming up before the main effect is applied.</MEXY_DroneEditorParameter_WarmupTicks_Description>
+    <MEXY_DroneEditorParameter_FadeOutMinTicks_Label>Fade Out Min Ticks</MEXY_DroneEditorParameter_FadeOutMinTicks_Label>
+    <MEXY_DroneEditorParameter_FadeOutMinTicks_Description>Minimum ticks used by the fade-out visual effect.</MEXY_DroneEditorParameter_FadeOutMinTicks_Description>
+    <MEXY_DroneEditorParameter_FadeOutMaxTicks_Label>Fade Out Max Ticks</MEXY_DroneEditorParameter_FadeOutMaxTicks_Label>
+    <MEXY_DroneEditorParameter_FadeOutMaxTicks_Description>Maximum ticks used by the fade-out visual effect.</MEXY_DroneEditorParameter_FadeOutMaxTicks_Description>
+    <MEXY_DroneEditorParameter_BeamWidth_Label>Beam Width</MEXY_DroneEditorParameter_BeamWidth_Label>
+    <MEXY_DroneEditorParameter_BeamWidth_Description>Visual width of the beam effect.</MEXY_DroneEditorParameter_BeamWidth_Description>
+    <MEXY_DroneEditorParameter_WarmupStartAlpha_Label>Warmup Start Alpha</MEXY_DroneEditorParameter_WarmupStartAlpha_Label>
+    <MEXY_DroneEditorParameter_WarmupStartAlpha_Description>Starting opacity used by the warmup visual effect.</MEXY_DroneEditorParameter_WarmupStartAlpha_Description>
+    <MEXY_DroneEditorParameter_FullAlpha_Label>Full Alpha</MEXY_DroneEditorParameter_FullAlpha_Label>
+    <MEXY_DroneEditorParameter_FullAlpha_Description>Opacity used when the visual effect reaches full intensity.</MEXY_DroneEditorParameter_FullAlpha_Description>
+    <MEXY_DroneEditorParameter_TargetHaloScale_Label>Target Halo Scale</MEXY_DroneEditorParameter_TargetHaloScale_Label>
+    <MEXY_DroneEditorParameter_TargetHaloScale_Description>Visual scale of the target halo effect.</MEXY_DroneEditorParameter_TargetHaloScale_Description>
+    <MEXY_DroneEditorParameter_TargetHaloMaxAlpha_Label>Target Halo Max Alpha</MEXY_DroneEditorParameter_TargetHaloMaxAlpha_Label>
+    <MEXY_DroneEditorParameter_TargetHaloMaxAlpha_Description>Maximum opacity of the target halo effect.</MEXY_DroneEditorParameter_TargetHaloMaxAlpha_Description>
+    <MEXY_DroneEditorParameter_ConstructionWorkSpeedPercent_Label>Construction Work Speed %</MEXY_DroneEditorParameter_ConstructionWorkSpeedPercent_Label>
+    <MEXY_DroneEditorParameter_ConstructionWorkSpeedPercent_Description>Scales construction beam work speed. Higher speed increases execute power cost.</MEXY_DroneEditorParameter_ConstructionWorkSpeedPercent_Description>
+    <MEXY_DroneEditorParameter_AllowDeconstruction_Label>Allow Deconstruction</MEXY_DroneEditorParameter_AllowDeconstruction_Label>
+    <MEXY_DroneEditorParameter_AllowDeconstruction_Description>Allows the construction beam to work on deconstruct-designated buildings.</MEXY_DroneEditorParameter_AllowDeconstruction_Description>
+    <MEXY_DroneEditorParameter_AllowRepair_Label>Allow Repair</MEXY_DroneEditorParameter_AllowRepair_Label>
+    <MEXY_DroneEditorParameter_AllowRepair_Description>Allows the construction beam to scan the vanilla repairable building list and repair damaged buildings.</MEXY_DroneEditorParameter_AllowRepair_Description>
+    <MEXY_DroneEditorParameter_AllowQualityBuildings_Label>Allow Quality Buildings</MEXY_DroneEditorParameter_AllowQualityBuildings_Label>
+    <MEXY_DroneEditorParameter_AllowQualityBuildings_Description>Allows the construction beam to build frames whose finished building has quality. Increases execute power cost.</MEXY_DroneEditorParameter_AllowQualityBuildings_Description>
+    <MEXY_DroneEditorParameter_AllowMining_Label>Allow Mining</MEXY_DroneEditorParameter_AllowMining_Label>
+    <MEXY_DroneEditorParameter_AllowMining_Description>Allows the construction beam to work on mine-designated mineable rocks. At 100% combat efficiency and 100% work speed, mining matches a level 8 miner at normal work speed.</MEXY_DroneEditorParameter_AllowMining_Description>
+    <MEXY_DroneEditorParameter_CraftingQualityWork_Label>Craft Quality Work</MEXY_DroneEditorParameter_CraftingQualityWork_Label>
+    <MEXY_DroneEditorParameter_CraftingQualityWork_Description>Changes the crafting beam from speeding up recipe work to adding hidden quality work to unfinished crafted items. Quality work can improve the final quality roll.</MEXY_DroneEditorParameter_CraftingQualityWork_Description>
+    <MEXY_CraftingQualityWorkInspect>Crafting assist work: {0} ({1} / {2})</MEXY_CraftingQualityWorkInspect>
+    <MEXY_DroneEditorParameter_Projectile_Label>Projectile</MEXY_DroneEditorParameter_Projectile_Label>
+    <MEXY_DroneEditorParameter_Projectile_Description>Projectile ThingDef launched by this module.</MEXY_DroneEditorParameter_Projectile_Description>
+    <MEXY_DroneEditorParameter_RequireAim_Label>Require Aim</MEXY_DroneEditorParameter_RequireAim_Label>
+    <MEXY_DroneEditorParameter_RequireAim_Description>Requires the drone to face the target before firing.</MEXY_DroneEditorParameter_RequireAim_Description>
+    <MEXY_DroneEditorParameter_AimTolerance_Label>Aim Tolerance</MEXY_DroneEditorParameter_AimTolerance_Label>
+    <MEXY_DroneEditorParameter_AimTolerance_Description>Allowed facing error in degrees before firing.</MEXY_DroneEditorParameter_AimTolerance_Description>
+    <MEXY_DroneEditorParameter_ShieldDamageMultiplierPercent_Label>Shield Break Value %</MEXY_DroneEditorParameter_ShieldDamageMultiplierPercent_Label>
+    <MEXY_DroneEditorParameter_ShieldDamageMultiplierPercent_Description>Scales the desired shield damage used by force decay. Higher values increase execute power cost.</MEXY_DroneEditorParameter_ShieldDamageMultiplierPercent_Description>
+    <MEXY_DroneEditorParameter_PsychicShroud_Label>Psychic Shroud</MEXY_DroneEditorParameter_PsychicShroud_Label>
+    <MEXY_DroneEditorParameter_PsychicShroud_Description>When enabled, the maintained personal shield also refreshes a psychic shroud that heavily suppresses the target's psychic sensitivity.</MEXY_DroneEditorParameter_PsychicShroud_Description>
+    <MEXY_DroneEditorParameter_AllowPsylinkTargets_Label>Allow Psylink Targets</MEXY_DroneEditorParameter_AllowPsylinkTargets_Label>
+    <MEXY_DroneEditorParameter_AllowPsylinkTargets_Description>When psychic shroud is enabled, allows the drone to select pawns with psylinks. When disabled, psylink targets are excluded.</MEXY_DroneEditorParameter_AllowPsylinkTargets_Description>
+    <MEXY_DroneEditorParameter_ShieldHardening_Label>Shield Hardening</MEXY_DroneEditorParameter_ShieldHardening_Label>
+    <MEXY_DroneEditorParameter_ShieldHardening_Description>Limits the damage amount billed to carrier energy from each absorbed hit. Very large hits still get blocked, but their energy cost is capped.</MEXY_DroneEditorParameter_ShieldHardening_Description>
+    <MEXY_DroneEditorParameter_ShieldMaxCandidateDistance_Label>Max Candidate Distance</MEXY_DroneEditorParameter_ShieldMaxCandidateDistance_Label>
+    <MEXY_DroneEditorParameter_ShieldMaxCandidateDistance_Description>Maximum distance from the owner anchor used when scanning allied pawns that may receive a personal shield.</MEXY_DroneEditorParameter_ShieldMaxCandidateDistance_Description>
+    <MEXY_DroneEditorParameter_ShieldSameFactionOnly_Label>Same Faction Only</MEXY_DroneEditorParameter_ShieldSameFactionOnly_Label>
+    <MEXY_DroneEditorParameter_ShieldSameFactionOnly_Description>When enabled, the drone only shields pawns from the owner's faction. When disabled, any non-hostile friendly pawn may be selected.</MEXY_DroneEditorParameter_ShieldSameFactionOnly_Description>
+    <MEXY_DroneEditorParameter_ShieldPrioritizeDownedTargets_Label>Prioritize Downed Targets</MEXY_DroneEditorParameter_ShieldPrioritizeDownedTargets_Label>
+    <MEXY_DroneEditorParameter_ShieldPrioritizeDownedTargets_Description>When enabled, downed allied pawns are preferred over standing targets when choosing who should receive the personal shield.</MEXY_DroneEditorParameter_ShieldPrioritizeDownedTargets_Description>
+    <MEXY_DroneEditorParameter_ShieldAllowDownedRetarget_Label>Allow Downed Retarget</MEXY_DroneEditorParameter_ShieldAllowDownedRetarget_Label>
+    <MEXY_DroneEditorParameter_ShieldAllowDownedRetarget_Description>When enabled, an active shield session may switch to a newly found downed ally if downed target priority is enabled.</MEXY_DroneEditorParameter_ShieldAllowDownedRetarget_Description>
+    <MEXY_DroneEditorParameter_ShieldRefreshIntervalTicks_Label>Shield Refresh Interval</MEXY_DroneEditorParameter_ShieldRefreshIntervalTicks_Label>
+    <MEXY_DroneEditorParameter_ShieldRefreshIntervalTicks_Description>Internal refresh cadence for reapplying the short-lived personal shield hediff. Hidden by default.</MEXY_DroneEditorParameter_ShieldRefreshIntervalTicks_Description>
+    <MEXY_DroneEditorParameter_ShieldLifetimeTicks_Label>Shield Lifetime</MEXY_DroneEditorParameter_ShieldLifetimeTicks_Label>
+    <MEXY_DroneEditorParameter_ShieldLifetimeTicks_Description>Internal lifetime of each refreshed personal shield hediff. Hidden by default and normally kept slightly above the refresh interval.</MEXY_DroneEditorParameter_ShieldLifetimeTicks_Description>
+    <MEXY_DroneEditorParameter_ShieldMaxMaintainDistance_Label>Max Maintain Distance</MEXY_DroneEditorParameter_ShieldMaxMaintainDistance_Label>
+    <MEXY_DroneEditorParameter_ShieldMaxMaintainDistance_Description>Maximum distance from the shield target at which the drone can progress and refresh the personal shield.</MEXY_DroneEditorParameter_ShieldMaxMaintainDistance_Description>
+    <MEXY_DroneEditorParameter_ShieldClaimRefreshTtl_Label>Claim Refresh TTL</MEXY_DroneEditorParameter_ShieldClaimRefreshTtl_Label>
+    <MEXY_DroneEditorParameter_ShieldClaimRefreshTtl_Description>Internal reservation lifetime used to prevent multiple drones from choosing the same shield target. Hidden by default.</MEXY_DroneEditorParameter_ShieldClaimRefreshTtl_Description>
+    <MEXY_DroneEditorParameter_HardeningBillableDamageCap_Label>Hardening Billable Damage Cap</MEXY_DroneEditorParameter_HardeningBillableDamageCap_Label>
+    <MEXY_DroneEditorParameter_HardeningBillableDamageCap_Description>Maximum damage from one absorbed hit that can be billed while shield hardening is active.</MEXY_DroneEditorParameter_HardeningBillableDamageCap_Description>
+    <MEXY_DroneEditorParameter_StrengthPool_Label>Strength Pool</MEXY_DroneEditorParameter_StrengthPool_Label>
+    <MEXY_DroneEditorParameter_StrengthPool_Description>Effective shield node strength provided by this drone. The value in parentheses is the base strength before module scaling.</MEXY_DroneEditorParameter_StrengthPool_Description>
+    <MEXY_DroneEditorParameter_RechargeSpeed_Label>Recharge Speed</MEXY_DroneEditorParameter_RechargeSpeed_Label>
+    <MEXY_DroneEditorParameter_RechargeSpeed_Description>Effective shield node recharge provided by this drone per second.</MEXY_DroneEditorParameter_RechargeSpeed_Description>
+    <MEXY_DroneEditorParameter_ShieldNodeHubMode_Label>Hub Mode</MEXY_DroneEditorParameter_ShieldNodeHubMode_Label>
+    <MEXY_DroneEditorParameter_ShieldNodeHubMode_Description>When enabled, this drone creates and maintains a primary shield node hub. When disabled, it supports existing nodes.</MEXY_DroneEditorParameter_ShieldNodeHubMode_Description>
+    <MEXY_DroneEditorParameter_ShieldNodeAutoJoin_Label>Auto Join Nodes</MEXY_DroneEditorParameter_ShieldNodeAutoJoin_Label>
+    <MEXY_DroneEditorParameter_ShieldNodeAutoJoin_Description>When enabled, this support drone automatically joins a suitable nearby shield node.</MEXY_DroneEditorParameter_ShieldNodeAutoJoin_Description>
+    <MEXY_DroneEditorParameter_ShieldNodeBalanceSupportLoad_Label>Balance Support Load</MEXY_DroneEditorParameter_ShieldNodeBalanceSupportLoad_Label>
+    <MEXY_DroneEditorParameter_ShieldNodeBalanceSupportLoad_Description>When enabled, automatic joining prefers shield nodes with fewer supporters.</MEXY_DroneEditorParameter_ShieldNodeBalanceSupportLoad_Description>
+    <MEXY_DroneEditorParameter_DamageDef_Label>Damage Def</MEXY_DroneEditorParameter_DamageDef_Label>
+    <MEXY_DroneEditorParameter_DamageDef_Description>DamageDef used by this module.</MEXY_DroneEditorParameter_DamageDef_Description>
+    <MEXY_DroneEditorParameter_DamageAmount_Label>Damage Amount</MEXY_DroneEditorParameter_DamageAmount_Label>
+    <MEXY_DroneEditorParameter_DamageAmount_Description>Base damage amount applied by this module.</MEXY_DroneEditorParameter_DamageAmount_Description>
+    <MEXY_DroneEditorParameter_ArmorPenetration_Label>Armor Penetration</MEXY_DroneEditorParameter_ArmorPenetration_Label>
+    <MEXY_DroneEditorParameter_ArmorPenetration_Description>Armor penetration applied by this module.</MEXY_DroneEditorParameter_ArmorPenetration_Description>
+    <MEXY_DroneEditorParameter_TreatmentSpeedPercent_Label>Treatment Speed %</MEXY_DroneEditorParameter_TreatmentSpeedPercent_Label>
+    <MEXY_DroneEditorParameter_TreatmentSpeedPercent_Description>Scales emergency bandage treatment speed. Higher speed shortens treatment time and increases execute power cost.</MEXY_DroneEditorParameter_TreatmentSpeedPercent_Description>
+    <MEXY_DroneEditorParameter_TreatmentQualityBoostPercent_Label>Treatment Quality Boost %</MEXY_DroneEditorParameter_TreatmentQualityBoostPercent_Label>
+    <MEXY_DroneEditorParameter_TreatmentQualityBoostPercent_Description>Adds emergency bandage treatment quality bonus using the same quality scaling as combat efficiency. Higher quality increases execute power cost.</MEXY_DroneEditorParameter_TreatmentQualityBoostPercent_Description>
+    <MEXY_DroneEditorParameter_MedicalTendTargetQualityPercent_Label>Target Tend Quality %</MEXY_DroneEditorParameter_MedicalTendTargetQualityPercent_Label>
+    <MEXY_DroneEditorParameter_MedicalTendTargetQualityPercent_Description>Target quality for therapeutic retending. Lower targets reduce execute power cost; higher targets increase it.</MEXY_DroneEditorParameter_MedicalTendTargetQualityPercent_Description>
+    <MEXY_DroneEditorParameter_MedicalTendRetendQualityBoostPercent_Label>Retend Quality Boost %</MEXY_DroneEditorParameter_MedicalTendRetendQualityBoostPercent_Label>
+    <MEXY_DroneEditorParameter_MedicalTendRetendQualityBoostPercent_Description>Scales the quality gained by each therapeutic retend. Higher boost greatly increases execute power cost.</MEXY_DroneEditorParameter_MedicalTendRetendQualityBoostPercent_Description>
+    <MEXY_DroneEditorParameter_SonicSuppressionSeverityThreshold_Label>Suppression Threshold</MEXY_DroneEditorParameter_SonicSuppressionSeverityThreshold_Label>
+    <MEXY_DroneEditorParameter_SonicSuppressionSeverityThreshold_Description>The drone only selects enemies whose Hediff severity is below this threshold.</MEXY_DroneEditorParameter_SonicSuppressionSeverityThreshold_Description>
+    <MEXY_DroneEditorParameter_SonicSuppressionRequirePsylink_Label>Psylink Targets Only</MEXY_DroneEditorParameter_SonicSuppressionRequirePsylink_Label>
+    <MEXY_DroneEditorParameter_SonicSuppressionRequirePsylink_Description>When enabled, the drone only selects enemies with a psylink.</MEXY_DroneEditorParameter_SonicSuppressionRequirePsylink_Description>
+    <MEXY_DroneEditorParameter_PrecisionDoubleTap_SmartCharge_Label>Smart Mode</MEXY_DroneEditorParameter_PrecisionDoubleTap_SmartCharge_Label>
+    <MEXY_DroneEditorParameter_PrecisionDoubleTap_SmartCharge_Description>Automatically extends charge time against heavier armor. Increases execute power cost to 130% while enabled.</MEXY_DroneEditorParameter_PrecisionDoubleTap_SmartCharge_Description>
+
+</LanguageData>

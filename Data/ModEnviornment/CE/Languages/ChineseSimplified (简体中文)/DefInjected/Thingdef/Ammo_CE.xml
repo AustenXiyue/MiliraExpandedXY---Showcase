@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+
+  <Ammo_SolarisMatterCell.label>恒星物质单元</Ammo_SolarisMatterCell.label>
+  <Ammo_SolarisMatterCell.description>包含从极端高压环境制取的稳态恒星级高能物质，能够如冰雪般消融绝大多数物质</Ammo_SolarisMatterCell.description>
+  <Ammo_SolarisMatterCellEMP.label>恒星物质单元-EMP</Ammo_SolarisMatterCellEMP.label>
+  <Ammo_SolarisMatterCellEMP.description>包含从极端高压环境制取的稳态恒星级高能物质，能够如冰雪般消融绝大多数物质</Ammo_SolarisMatterCellEMP.description>
+  <Ammo_SolarisMatterCellOverload.label>恒星物质单元-过载</Ammo_SolarisMatterCellOverload.label>
+  <Ammo_SolarisMatterCellOverload.description>包含从极端高压环境制取的稳态恒星级高能物质，能够如冰雪般消融绝大多数物质</Ammo_SolarisMatterCellOverload.description>
+
+  <MEXY_BulletCE_AethJud.label>日蚀射线</MEXY_BulletCE_AethJud.label>
+  <MEXY_BulletCE_AethJud_Charged.label>日蚀射线(充能)</MEXY_BulletCE_AethJud_Charged.label>
+  <MEXY_BulletCE_AethJudExplosive.label>星爆原核</MEXY_BulletCE_AethJudExplosive.label>
+  <MEXY_BulletCE_AethJudExplosive_Charged.label>星爆原核(充能)</MEXY_BulletCE_AethJudExplosive_Charged.label>
+  
+  <MEXY_BulletCE_AethJudEMP.label>日蚀射线-EMP</MEXY_BulletCE_AethJudEMP.label>
+  <MEXY_BulletCE_AethJudEMP_Charged.label>日蚀射线-EMP(充能)</MEXY_BulletCE_AethJudEMP_Charged.label>
+  <MEXY_BulletCE_AethJudEMPExplosive.label>星爆原核-EMP</MEXY_BulletCE_AethJudEMPExplosive.label>
+  <MEXY_BulletCE_AethJudEMPExplosive_Charged.label>星爆原核-EMP(充能)</MEXY_BulletCE_AethJudEMPExplosive_Charged.label>
+  
+  <MEXY_BulletCE_AethJudOverload.label>日蚀射线-过载</MEXY_BulletCE_AethJudOverload.label>
+  <MEXY_BulletCE_AethJudOverload_Charged.label>日蚀射线-过载(充能)</MEXY_BulletCE_AethJudOverload_Charged.label>
+  <MEXY_BulletCE_AethJudOverloadExplosive.label>星爆原核-过载</MEXY_BulletCE_AethJudOverloadExplosive.label>
+  <MEXY_BulletCE_AethJudOverloadExplosive_Charged.label>星爆原核-过载(充能)</MEXY_BulletCE_AethJudOverloadExplosive_Charged.label>
+  
+
+  
+  <MEXY_BulletCE_AnniStorm.label>日蚀射线</MEXY_BulletCE_AnniStorm.label>
+  <MEXY_BulletCE_AnniStorm_Charged.label>日蚀射线(充能)</MEXY_BulletCE_AnniStorm_Charged.label>
+  <MEXY_BulletCE_AnniStormConcen.label>聚能射线</MEXY_BulletCE_AnniStormConcen.label>
+  <MEXY_BulletCE_AnniStormConcen_Charged.label>聚能射线(充能)</MEXY_BulletCE_AnniStormConcen_Charged.label>
+  
+  <MEXY_BulletCE_AnniStormEMP.label>日蚀射线-EMP</MEXY_BulletCE_AnniStormEMP.label>
+  <MEXY_BulletCE_AnniStormEMP_Charged.label>日蚀射线-EMP(充能)</MEXY_BulletCE_AnniStormEMP_Charged.label>
+  <MEXY_BulletCE_AnniStormEMPConcen.label>聚能射线-EMP</MEXY_BulletCE_AnniStormEMPConcen.label>
+  <MEXY_BulletCE_AnniStormEMPConcen_Charged.label>聚能射线-EMP(充能)</MEXY_BulletCE_AnniStormEMPConcen_Charged.label>
+  
+  
+  <MEXY_BulletCE_AnniStormOverload.label>日蚀射线-过载</MEXY_BulletCE_AnniStormOverload.label>
+  <MEXY_BulletCE_AnniStormOverload_Charged.label>日蚀射线-过载(充能)</MEXY_BulletCE_AnniStormOverload_Charged.label>
+  <MEXY_BulletCE_AnniStormOverloadConcen.label>聚能射线-过载</MEXY_BulletCE_AnniStormOverloadConcen.label>
+  <MEXY_BulletCE_AnniStormOverloadConcen_Charged.label>聚能射线-过载(充能)</MEXY_BulletCE_AnniStormOverloadConcen_Charged.label>
+  
+</LanguageData>

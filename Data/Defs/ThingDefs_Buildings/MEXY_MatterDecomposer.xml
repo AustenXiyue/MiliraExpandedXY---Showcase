@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="BuildingBase">
+        <defName>MiliraExpandedXY_MatterDecomposer</defName>
+        <label>matter decomposer</label>
+        <description>A large stationary decomposition platform. It disassembles eligible items and converts their value into internal standard matter units.</description>
+        <thingClass>MiliraExpandedXY.Buildings.MatterDecomposer_Building</thingClass>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Building/EU/MatterDecomposer</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(4,4)</drawSize>
+            <drawOffset>(0,0,0.4)</drawOffset>
+        </graphicData>
+        <uiIconScale>0.85</uiIconScale>
+        <altitudeLayer>Building</altitudeLayer>
+        <rotatable>true</rotatable>
+        <fillPercent>0.5</fillPercent>
+        <pathCost>35</pathCost>
+        <statBases>
+            <WorkToBuild>26000</WorkToBuild>
+            <MaxHitPoints>1800</MaxHitPoints>
+            <Flammability>0</Flammability>
+            <Beauty>2</Beauty>
+            <DeteriorationRate>0.0</DeteriorationRate>
+        </statBases>
+        <size>(3,2)</size>
+        <costList>
+            <Milira_SplendidSteel>160</Milira_SplendidSteel>
+            <Milira_SolarCrystal>6</Milira_SolarCrystal>
+            <MEXY_GravilatticeAlloy>40</MEXY_GravilatticeAlloy>
+        </costList>
+        <building>
+            <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+            <claimable>true</claimable>
+        </building>
+        <hasInteractionCell>true</hasInteractionCell>
+        <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+        <inspectorTabs>
+            <li>MiliraExpandedXY.Buildings.ITab_MatterDecomposerContents</li>
+            <li>ITab_Storage</li>
+        </inspectorTabs>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <designationCategory>Misc</designationCategory>
+        <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+        <researchPrerequisites>
+            <li>MEXY_MassWeaving</li>
+        </researchPrerequisites>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>750</basePowerConsumption>
+                <transmitsPower>true</transmitsPower>
+            </li>
+            <li Class="CompProperties_Flickable" />
+            <li Class="MiliraExpandedXY.Buildings.CompProperties_MatterDecomposer">
+                <capacity>200</capacity>
+                <autoEjectThreshold>100</autoEjectThreshold>
+                <conversionFactor>0.8</conversionFactor>
+                <efficiencyMultiplier>1.0</efficiencyMultiplier>
+                <allowManufactured>true</allowManufactured>
+                <conversionIntervalTicks>300</conversionIntervalTicks>
+                <stockCheckIntervalTicks>120</stockCheckIntervalTicks>
+                <outputThingDef>MEXY_StandardMatterUnit</outputThingDef>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="BuildingBase">
+        <defName>MiliraExpandedXY_PortableMatterDecomposer</defName>
+        <label>portable matter decomposer</label>
+        <description>A compact and minifiable decomposition unit. It can be uninstalled and redeployed, but only supports raw resources and suffers extra conversion loss.</description>
+        <thingClass>MiliraExpandedXY.Buildings.MatterDecomposer_Building</thingClass>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Building/EU/PortableMatterDecomposer</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(3.7,3.7)</drawSize>
+            <drawOffset>(0,0,0.25)</drawOffset>
+        </graphicData>
+        <uiIconScale>0.8</uiIconScale>
+        <altitudeLayer>Building</altitudeLayer>
+        <rotatable>true</rotatable>
+        <fillPercent>0.5</fillPercent>
+        <pathCost>25</pathCost>
+        <statBases>
+            <WorkToBuild>12000</WorkToBuild>
+            <MaxHitPoints>900</MaxHitPoints>
+            <Mass>25</Mass>
+            <Flammability>0</Flammability>
+            <Beauty>1</Beauty>
+            <DeteriorationRate>0.0</DeteriorationRate>
+        </statBases>
+        <size>(2,1)</size>
+        <costList>
+            <Milira_SplendidSteel>90</Milira_SplendidSteel>
+            <Milira_SolarCrystal>3</Milira_SolarCrystal>
+            <MEXY_GravilatticeAlloy>15</MEXY_GravilatticeAlloy>
+        </costList>
+        <thingCategories>
+            <li>BuildingsMisc</li>
+        </thingCategories>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <building>
+            <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+            <claimable>true</claimable>
+        </building>
+        <hasInteractionCell>true</hasInteractionCell>
+        <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+        <inspectorTabs>
+            <li>MiliraExpandedXY.Buildings.ITab_MatterDecomposerContents</li>
+            <li>ITab_Storage</li>
+        </inspectorTabs>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <designationCategory>Misc</designationCategory>
+        <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+        <researchPrerequisites>
+            <li>MEXY_MatterConstruction</li>
+        </researchPrerequisites>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>400</basePowerConsumption>
+                <transmitsPower>true</transmitsPower>
+            </li>
+            <li Class="CompProperties_Flickable" />
+            <li Class="MiliraExpandedXY.Buildings.CompProperties_MatterDecomposer">
+                <capacity>200</capacity>
+                <autoEjectThreshold>100</autoEjectThreshold>
+                <conversionFactor>0.8</conversionFactor>
+                <efficiencyMultiplier>1.0</efficiencyMultiplier>
+                <allowManufactured>false</allowManufactured>
+                <conversionIntervalTicks>1200</conversionIntervalTicks>
+                <stockCheckIntervalTicks>120</stockCheckIntervalTicks>
+                <outputThingDef>MEXY_StandardMatterUnit</outputThingDef>
+            </li>
+        </comps>
+    </ThingDef>
+
+</Defs>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <MEXY_DeepVeinExtractor_StatusRunning>状态：运行中</MEXY_DeepVeinExtractor_StatusRunning>
+  <MEXY_DeepVeinExtractor_StatusStopped>状态：停机</MEXY_DeepVeinExtractor_StatusStopped>
+  <MEXY_DeepVeinExtractor_StatusReserveLow>状态：深层矿脉储量不足</MEXY_DeepVeinExtractor_StatusReserveLow>
+  <MEXY_DeepVeinExtractor_TargetOre>目标矿物：{0}</MEXY_DeepVeinExtractor_TargetOre>
+  <MEXY_DeepVeinExtractor_PortionsPerDay>产出轮次：{0}/天</MEXY_DeepVeinExtractor_PortionsPerDay>
+  <MEXY_DeepVeinExtractor_Progress>当前循环进度：{0}%</MEXY_DeepVeinExtractor_Progress>
+  <MEXY_DeepVeinExtractor_ReserveInspect>本地图深层矿脉储量：{0}/{1}</MEXY_DeepVeinExtractor_ReserveInspect>
+  <MEXY_DeepVeinExtractor_SelectTarget>选择目标矿物：{0}</MEXY_DeepVeinExtractor_SelectTarget>
+  <MEXY_DeepVeinExtractor_SelectTargetDesc>选择该装置定向产出的深钻资源。</MEXY_DeepVeinExtractor_SelectTargetDesc>
+  <MEXY_DeepVeinExtractor_NoValidTarget>未配置可用的目标矿物。</MEXY_DeepVeinExtractor_NoValidTarget>
+  <MEXY_DeepVeinExtractor_GizmoTarget>目标 {0}</MEXY_DeepVeinExtractor_GizmoTarget>
+  <MEXY_DeepVeinExtractor_GizmoCycles>轮次 {0}/天</MEXY_DeepVeinExtractor_GizmoCycles>
+  <MEXY_DeepVeinExtractor_GizmoProgress>开采进度 {0}</MEXY_DeepVeinExtractor_GizmoProgress>
+  <MEXY_DeepVeinExtractor_GizmoReserve>深层矿脉储量 {0}/{1}</MEXY_DeepVeinExtractor_GizmoReserve>
+  <MEXY_DeepVeinExtractor_GizmoReserveMissing>没有地图储量数据。</MEXY_DeepVeinExtractor_GizmoReserveMissing>
+  <MEXY_DeepVeinExtractor_GizmoReserveTooltip>储量：{0}/{1}。每天恢复 {2}。每次产出消耗 {3}。</MEXY_DeepVeinExtractor_GizmoReserveTooltip>
+  <MEXY_AutoDeepVeinBreaker_StatusRunning>状态：运行中</MEXY_AutoDeepVeinBreaker_StatusRunning>
+  <MEXY_AutoDeepVeinBreaker_StatusStopped>状态：停机</MEXY_AutoDeepVeinBreaker_StatusStopped>
+  <MEXY_AutoDeepVeinBreaker_PortionsPerDay>产出轮次：{0}/天</MEXY_AutoDeepVeinBreaker_PortionsPerDay>
+  <MEXY_AutoDeepVeinBreaker_Progress>当前轮次进度：{0}%</MEXY_AutoDeepVeinBreaker_Progress>
+  <MEXY_AutoDeepVeinBreaker_StatusReserveLow>状态：深层矿脉储量不足</MEXY_AutoDeepVeinBreaker_StatusReserveLow>
+  <MEXY_AutoDeepVeinBreaker_ReserveInspect>本地图深层矿脉储量：{0}/{1}</MEXY_AutoDeepVeinBreaker_ReserveInspect>
+  <MEXY_AutoDeepVeinBreaker_GizmoCycles>轮次 {0}/天</MEXY_AutoDeepVeinBreaker_GizmoCycles>
+  <MEXY_AutoDeepVeinBreaker_GizmoProgress>开采进度 {0}</MEXY_AutoDeepVeinBreaker_GizmoProgress>
+  <MEXY_AutoDeepVeinBreaker_GizmoReserve>深层矿脉储量 {0}/{1}</MEXY_AutoDeepVeinBreaker_GizmoReserve>
+  <MEXY_AutoDeepVeinBreaker_GizmoReserveMissing>没有地图储量数据。</MEXY_AutoDeepVeinBreaker_GizmoReserveMissing>
+  <MEXY_AutoDeepVeinBreaker_GizmoReserveTooltip>储量：{0}/{1}。每天恢复 {2}。每次产出消耗 {3}。破采装置只会在储量高于 {4} 时运行。</MEXY_AutoDeepVeinBreaker_GizmoReserveTooltip>
+</LanguageData>

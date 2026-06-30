@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Biotech">
+        <defName>MEXY_GeneCultivator</defName>
+        <label>gene cultivator</label>
+        <description>A directed gene cultivation platform. It consumes life essence units to grow implantable xenogerms for selected genes.</description>
+        <thingClass>Building</thingClass>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Building/LE/GeneCultivator</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(4.5,4.5)</drawSize>
+            <drawOffset>(0,0,0.25)</drawOffset>
+        </graphicData>
+        <uiIconScale>0.85</uiIconScale>
+        <tickerType>Normal</tickerType>
+        <altitudeLayer>Building</altitudeLayer>
+        <rotatable>true</rotatable>
+        <fillPercent>0.5</fillPercent>
+        <pathCost>35</pathCost>
+        <statBases>
+            <WorkToBuild>28000</WorkToBuild>
+            <MaxHitPoints>1800</MaxHitPoints>
+            <Flammability>0</Flammability>
+            <Beauty>2</Beauty>
+            <DeteriorationRate>0.0</DeteriorationRate>
+        </statBases>
+        <size>(3,2)</size>
+        <costList>
+            <Milira_SplendidSteel>140</Milira_SplendidSteel>
+            <Milira_FeatherThread>80</Milira_FeatherThread>
+            <Milira_SolarCrystal>6</Milira_SolarCrystal>
+            <MEXY_LifeEssenceUnit>40</MEXY_LifeEssenceUnit>
+        </costList>
+        <building>
+            <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+            <claimable>true</claimable>
+        </building>
+        <hasInteractionCell>true</hasInteractionCell>
+        <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <designationCategory>Misc</designationCategory>
+        <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+        <researchPrerequisites>
+            <li>MEXY_EvolutionCatalysis</li>
+        </researchPrerequisites>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="MiliraExpandedXY.Buildings.CompProperties_GeneCultivator" />
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>900</basePowerConsumption>
+                <transmitsPower>true</transmitsPower>
+            </li>
+            <li Class="CompProperties_Flickable" />
+            <li Class="CompProperties_Refuelable">
+                <compClass>MiliraExpandedXY.Buildings.CompRefuelable_NoTime</compClass>
+                <fuelCapacity>400</fuelCapacity>
+                <fuelConsumptionRate>0</fuelConsumptionRate>
+                <fuelFilter>
+                    <thingDefs>
+                        <li>MEXY_LifeEssenceUnit</li>
+                    </thingDefs>
+                </fuelFilter>
+                <initialFuelPercent>0</initialFuelPercent>
+                <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+                <autoRefuelPercent>0.25</autoRefuelPercent>
+                <fuelLabel>life essence unit</fuelLabel>
+                <consumeFuelOnlyWhenUsed>false</consumeFuelOnlyWhenUsed>
+            </li>
+        </comps>
+    </ThingDef>
+
+</Defs>

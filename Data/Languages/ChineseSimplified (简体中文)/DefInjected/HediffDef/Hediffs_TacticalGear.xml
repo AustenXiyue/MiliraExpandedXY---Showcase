@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MEXY_TacticalGear_Exoskeleton.label>塑能外骨骼</MEXY_TacticalGear_Exoskeleton.label>
+  <MEXY_TacticalGear_Exoskeleton.description>战术模块正在以塑形能量强化佩戴者身体，提升移动与近战输出。</MEXY_TacticalGear_Exoskeleton.description>
+  <MEXY_TacticalGear_MindStabilizer.label>思维稳定器</MEXY_TacticalGear_MindStabilizer.label>
+  <MEXY_TacticalGear_MindStabilizer.description>战术模块正在压制情绪波动，并加速佩戴者的战斗思考。</MEXY_TacticalGear_MindStabilizer.description>
+  <MEXY_TacticalGear_RequiemSleep.label>安魂曲沉睡</MEXY_TacticalGear_RequiemSleep.label>
+  <MEXY_TacticalGear_RequiemSleep.description>战术灵能安抚迫使该生物陷入深眠，直接伤害会打断该效果。</MEXY_TacticalGear_RequiemSleep.description>
+  <MEXY_TacticalGear_EdictComa.label>敕令昏迷</MEXY_TacticalGear_EdictComa.label>
+  <MEXY_TacticalGear_EdictComa.description>战术敕令迫使该生物陷入深度昏迷。</MEXY_TacticalGear_EdictComa.description>
+</LanguageData>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ThingDef Name="MEXY_Shield_Core_Base" ParentName="MEXY_ApparelBase" Abstract="True">
+        <apparel>
+            <layers>
+                <li>MEXY_Shield_Core</li>
+            </layers>
+        </apparel>
+        <comps>
+            <li Class="MiliraExpandedXY.Apparels.CompProperties_Attach_TimedHediff_ThingComp">
+                <hediff>MiliraExpandedXY_ShieldEnvironmentProtection</hediff>
+            </li>
+        </comps>
+    </ThingDef>
+
+
+    <ThingDef ParentName="MEXY_Shield_Core_Base">
+        <defName>MEXY_ShieldCore_Prototype</defName>
+        <label>Sentient Shield – Prototype</label>
+        <description>The Prototype was limited in its capabilities, offering basic shielding without advanced features.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Apparel/ShieldPro_Ranged</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <recipeMaker>
+            <recipeUsers Inherit="false">
+                <li>Milira_UniversalBench</li>
+            </recipeUsers>
+            <researchPrerequisite>MEXY_IterativeArtificialIntelligence</researchPrerequisite>
+            <effectWorking></effectWorking>
+            <soundWorking></soundWorking>
+            <skillRequirements Inherit="false">
+                <Crafting>5</Crafting>
+                <Intellectual>10</Intellectual>
+            </skillRequirements>
+        </recipeMaker>
+        <statBases>
+            <EnergyShieldRechargeRate>0.05</EnergyShieldRechargeRate>
+            <EnergyShieldEnergyMax>1</EnergyShieldEnergyMax>
+        </statBases>
+        <costList>
+            <MEXY_GravilatticeAlloy>15</MEXY_GravilatticeAlloy>
+            <ComponentSpacer>2</ComponentSpacer>
+        </costList>
+        <comps>
+            <li Class="MiliraExpandedXY.Apparels.CompProperties_ShieldCore_Main">
+                <blocksRangedWeapons>false</blocksRangedWeapons>
+                <energyLossPerDamage>0.01</energyLossPerDamage>
+                <startingTicksToReset>1200</startingTicksToReset>
+                <energyOnReset>1</energyOnReset>
+                <hexShieldPalette>Tuning</hexShieldPalette>
+            </li>
+        </comps>
+    </ThingDef>
+
+
+
+    <ThingDef ParentName="MEXY_Shield_Core_Base">
+        <defName>MEXY_ShieldCore_Melee</defName>
+        <label>Sentient Shield – Resonance</label>
+        <description>Links to the wearer’s mental frequency and projects an adaptive shield network. 
+Its buffering unit allows psi overload.
+This Resonance variant offers increased shield capacity and faster regeneration but disables the use of ranged weapons.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Apparel/ShieldCoreB</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <recipeMaker>
+            <researchPrerequisite>MEXY_IntelligentShieldCore</researchPrerequisite>
+        </recipeMaker>
+        <statBases>
+            <EnergyShieldRechargeRate>0.15</EnergyShieldRechargeRate>
+            <EnergyShieldEnergyMax>10</EnergyShieldEnergyMax>
+        </statBases>
+        <equippedStatOffsets>
+            <MeleeDamageFactor>0.5</MeleeDamageFactor>
+        </equippedStatOffsets>
+        <costList>
+            <MEXY_ShieldCore_Prototype>1</MEXY_ShieldCore_Prototype>
+            <MEXY_GravilatticeAlloy>50</MEXY_GravilatticeAlloy>
+            <ComponentSpacer>3</ComponentSpacer>
+            <MEXY_PsycholuxCrystal>2</MEXY_PsycholuxCrystal>
+        </costList>
+        <comps>
+            <li Class="MiliraExpandedXY.Apparels.CompProperties_ShieldCore_Main">
+                <blocksRangedWeapons>true</blocksRangedWeapons>
+                <energyLossPerDamage>0.01</energyLossPerDamage>
+                <barColor>(0.64,0.25,0,1)</barColor>
+                <startingTicksToReset>2000</startingTicksToReset>
+                <energyOnReset>0.5</energyOnReset>
+                <shieldBoostHediff>MiliraExpandedXY_RageMelee</shieldBoostHediff>
+                <hexShieldPalette>Resonance</hexShieldPalette>
+            </li>
+        </comps>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_Shield_Core_Base">
+        <defName>MEXY_ShieldCore_Ranged</defName>
+        <label>Sentient Shield – Tuning</label>
+        <description>Links to the wearer’s mental frequency and projects an adaptive shield network. 
+Its buffering unit allows psi overload.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Apparel/ShieldCoreA</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <recipeMaker>
+            <researchPrerequisite>MEXY_IntelligentShieldCore</researchPrerequisite>
+        </recipeMaker>
+        <statBases>
+            <EnergyShieldRechargeRate>0.1</EnergyShieldRechargeRate>
+            <EnergyShieldEnergyMax>5</EnergyShieldEnergyMax>
+        </statBases>
+        <equippedStatOffsets>
+            <ShootingAccuracyPawn>15.0</ShootingAccuracyPawn>
+        </equippedStatOffsets>
+        <costList>
+            <MEXY_ShieldCore_Prototype>1</MEXY_ShieldCore_Prototype>
+            <MEXY_GravilatticeAlloy>50</MEXY_GravilatticeAlloy>
+            <ComponentSpacer>3</ComponentSpacer>
+            <MEXY_PsycholuxCrystal>2</MEXY_PsycholuxCrystal>
+        </costList>
+        <comps>
+            <li Class="MiliraExpandedXY.Apparels.CompProperties_ShieldCore_Main">
+                <blocksRangedWeapons>false</blocksRangedWeapons>
+                <energyLossPerDamage>0.01</energyLossPerDamage>
+                <startingTicksToReset>1200</startingTicksToReset>
+                <energyOnReset>0.1</energyOnReset>
+                <shieldBoostHediff>MiliraExpandedXY_RageRanged</shieldBoostHediff>
+                <hexShieldPalette>Tuning</hexShieldPalette>
+            </li>
+        </comps>
+    </ThingDef>
+</Defs> 

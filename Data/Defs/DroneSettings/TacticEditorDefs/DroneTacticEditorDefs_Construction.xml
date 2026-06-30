@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+    <defName>MEXY_DroneTacticEditor_ConstructionAssist</defName>
+    <label>Construction Assist</label>
+    <description>Selects material-ready construction frames and positions the drone for construction beam work.</description>
+    <tacticId>ConstructionAssist</tacticId>
+    <computingUnitCost>1</computingUnitCost>
+    <fields>
+      <li>
+        <key>tactic.construction.maxCandidateDistanceCells</key>
+        <label>Max Candidate Distance Cells</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>50</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>999</maxValue>
+        <scope>Tactic</scope>
+      </li>
+      <li>
+        <key>tactic.construction.anchorSearchRadiusCells</key>
+        <label>Anchor Search Radius</label>
+        <fieldType>Int</fieldType>
+        <defaultValue>8</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>30</maxValue>
+        <scope>Tactic</scope>
+      </li>
+      <li>
+        <key>tactic.construction.minAnchorDistanceCells</key>
+        <label>Min Anchor Distance</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>2</defaultValue>
+        <minValue>0</minValue>
+        <maxValue>30</maxValue>
+        <scope>Tactic</scope>
+      </li>
+      <li>
+        <key>tactic.construction.maxAnchorExecuteDistanceCells</key>
+        <label>Anchor Execute Distance</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>1.2</defaultValue>
+        <minValue>0.1</minValue>
+        <maxValue>10</maxValue>
+        <scope>Tactic</scope>
+      </li>
+      <li>
+        <key>tactic.construction.allClaimedPriorityMultiplier</key>
+        <label>All Claimed Priority Multiplier</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>0.25</defaultValue>
+        <minValue>0</minValue>
+        <maxValue>1</maxValue>
+        <scope>Tactic</scope>
+      </li>
+      <li>
+        <key>tactic.construction.claimRefreshTtlTicks</key>
+        <label>Claim Refresh TTL</label>
+        <fieldType>Int</fieldType>
+        <defaultValue>90</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>99999</maxValue>
+        <scope>Tactic</scope>
+      </li>
+    </fields>
+  </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+</Defs>

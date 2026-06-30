@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <HediffDef>
+        <defName>MEXY_RapidRegeneration</defName>
+        <label>Rapid regeneration</label>
+        <hediffClass>MiliraExpandedXY.MiracleRegeneration_Hediff</hediffClass>
+        <description>A massive amount of life energy has merged into this creature's body, and it will heal all damage at an astonishing rate until the energy is depleted.</description>
+        <isBad>false</isBad>
+        <preventsDeath>false</preventsDeath>
+        <keepOnBodyPartRestoration>True</keepOnBodyPartRestoration>
+        <stages>
+            <li>
+                <minSeverity>0</minSeverity>
+                <regeneration>100000</regeneration>
+                <showRegenerationStat>false</showRegenerationStat>
+                <statOffsets>
+                    <PainShockThreshold>10</PainShockThreshold>
+                </statOffsets>
+            </li>
+        </stages>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <disappearsAfterTicks>7500</disappearsAfterTicks> 
+                <showRemainingTime>true</showRemainingTime> 
+            </li>
+        </comps>
+    </HediffDef>
+    <HediffDef>
+        <defName>MEXY_Invincible</defName>
+        <label>Divine protection</label>
+        <hediffClass>MiliraExpandedXY.Hediff_DamageAbsorber</hediffClass>
+        <description>Divine oracle energy condenses on the surface of this creature, blocking all external damage - this creature will take no damage until the duration ends.</description>
+        <isBad>false</isBad>
+        <preventsDeath>false</preventsDeath>
+        <keepOnBodyPartRestoration>True</keepOnBodyPartRestoration>
+        <stages>
+            <li>
+                <minSeverity>0</minSeverity>
+            </li>
+        </stages>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <disappearsAfterTicks>7500</disappearsAfterTicks> 
+                <showRemainingTime>true</showRemainingTime> 
+            </li>
+        </comps>
+    </HediffDef>
+    <HediffDef>
+        <defName>MEXY_DamageAbsorber</defName>
+        <label>Divine protection</label>
+        <hediffClass>MiliraExpandedXY.Hediff_DamageAbsorber</hediffClass>
+        <description>Divine oracle energy condenses on the surface of this creature, blocking all external damage - this creature will take no damage until the energy is depleted.</description>
+        <isBad>false</isBad>
+        <preventsDeath>false</preventsDeath>
+        <keepOnBodyPartRestoration>True</keepOnBodyPartRestoration>
+        <stages>
+            <li>
+                <minSeverity>0</minSeverity>
+            </li>
+        </stages>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <disappearsAfterTicks>60000</disappearsAfterTicks> 
+                <showRemainingTime>true</showRemainingTime> 
+            </li>
+        </comps>
+    </HediffDef>
+    <HediffDef>
+        <defName>MEXY_DronePersonalShield</defName>
+        <label>Drone personal shield</label>
+        <hediffClass>MiliraExpandedXY.Hediff_DronePersonalShield</hediffClass>
+        <description>A drone-maintained personal shield continuously intercepts incoming damage while the linked drone remains in upkeep range.</description>
+        <isBad>false</isBad>
+        <preventsDeath>false</preventsDeath>
+        <keepOnBodyPartRestoration>True</keepOnBodyPartRestoration>
+        <stages>
+            <li>
+                <minSeverity>0</minSeverity>
+            </li>
+        </stages>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <disappearsAfterTicks>32</disappearsAfterTicks>
+                <showRemainingTime>false</showRemainingTime>
+            </li>
+        </comps>
+    </HediffDef>
+    <HediffDef>
+        <defName>MEXY_DronePsychicShroud</defName>
+        <label>Drone psychic shroud</label>
+        <hediffClass>HediffWithComps</hediffClass>
+        <description>A drone-maintained mental shroud suppresses the target's psychic sensitivity while the personal shield remains active.</description>
+        <isBad>false</isBad>
+        <preventsDeath>false</preventsDeath>
+        <keepOnBodyPartRestoration>True</keepOnBodyPartRestoration>
+        <stages>
+            <li>
+                <minSeverity>0</minSeverity>
+                <statOffsets>
+                    <PsychicSensitivity>-10</PsychicSensitivity>
+                </statOffsets>
+            </li>
+        </stages>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <disappearsAfterTicks>32</disappearsAfterTicks>
+                <showRemainingTime>false</showRemainingTime>
+            </li>
+        </comps>
+    </HediffDef>
+    <HediffDef>
+        <defName>MEXY_VitalityRestored</defName>
+        <label>Vitality overflowing</label>
+        <description>Life energy has fulfilled all physiological needs of this creature. This creature now feels infinitely vigorous and energetic.</description>
+        <hediffClass>HediffWithComps</hediffClass>
+        <defaultLabelColor>(0.2, 1, 0.2)</defaultLabelColor>
+        <isBad>false</isBad>
+        <maxSeverity>1.0</maxSeverity>
+        <initialSeverity>1.0</initialSeverity>
+        <stages>
+            <li>
+                <minSeverity>0</minSeverity>
+                <statOffsets>
+                    <MoveSpeed>0.2</MoveSpeed>
+                </statOffsets>
+            </li>
+        </stages>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <disappearsAfterTicks>21600</disappearsAfterTicks> 
+                <showRemainingTime>true</showRemainingTime> 
+                <!-- 6 hours -->
+            </li>
+        </comps>
+    </HediffDef>
+    <HediffDef>
+        <defName>MEXY_MiracleBionic</defName>
+        <label>Function emergence</label>
+        <description>A massive amount of life energy has been injected into this creature's organs and immune system. This creature is now immune to most external diseases and will develop immunity to existing diseases at a faster rate.</description>
+        <hediffClass>HediffWithComps</hediffClass>
+        <defaultLabelColor>(0.8, 0.2, 1, 1)</defaultLabelColor>
+        <isBad>false</isBad>
+        <maxSeverity>1.0</maxSeverity>
+        <initialSeverity>1.0</initialSeverity>
+        <stages>
+            <li>
+                <minSeverity>0</minSeverity>
+                <statOffsets>
+                    <InjuryHealingFactor>1.0</InjuryHealingFactor>
+                    <ImmunityGainSpeed>3.0</ImmunityGainSpeed>
+                </statOffsets>
+                <makeImmuneTo>
+                    <li>Flu</li>
+                    <li>Malaria</li>
+                    <li>SleepingSickness</li>
+                    <li>Plague</li>
+                    <li>WoundInfection</li>
+                    <li>LungRot</li>
+                    <li>GutWorms</li>
+                    <li>MuscleParasites</li>
+                    <li>OrganDecay</li>
+                </makeImmuneTo>
+            </li>
+        </stages>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <disappearsAfterTicks>900000</disappearsAfterTicks> 
+                <showRemainingTime>true</showRemainingTime> 
+                <!-- 15 days (15 * 60000) -->
+            </li>
+        </comps>
+    </HediffDef>
+
+    <HediffDef>
+        <defName>MEXY_SoulAscensionSynchronizer</defName>
+        <label>soul ascension synchronizer</label>
+        <description>A soul ascension synchronizer has been implanted into this creature, stabilizing consciousness and accelerating skill learning.</description>
+        <hediffClass>HediffWithComps</hediffClass>
+        <isBad>false</isBad>
+        <maxSeverity>1.0</maxSeverity>
+        <initialSeverity>1.0</initialSeverity>
+        <stages>
+            <li>
+                <minSeverity>0</minSeverity>
+                <statOffsets>
+                    <GlobalLearningFactor>0.25</GlobalLearningFactor>
+                </statOffsets>
+                <capMods>
+                    <li>
+                        <capacity>Consciousness</capacity>
+                        <offset>0.10</offset>
+                    </li>
+                </capMods>
+            </li>
+        </stages>
+    </HediffDef>
+
+    <HediffDef MayRequire="Ludeon.RimWorld.Biotech">
+        <defName>MEXY_GeneOveractivation</defName>
+        <label>gene overactivation</label>
+        <description>This creature's genes have been overactivated by comprehensive gene sampling. Until the overactivation subsides, this creature cannot be sampled again and its hunger falls faster.</description>
+        <hediffClass>HediffWithComps</hediffClass>
+        <isBad>true</isBad>
+        <maxSeverity>1.0</maxSeverity>
+        <initialSeverity>1.0</initialSeverity>
+        <stages>
+            <li>
+                <minSeverity>0</minSeverity>
+                <hungerRateFactor>1.25</hungerRateFactor>
+            </li>
+        </stages>
+        <comps>
+            <li Class="HediffCompProperties_Disappears">
+                <disappearsAfterTicks>60000</disappearsAfterTicks>
+                <showRemainingTime>true</showRemainingTime>
+            </li>
+        </comps>
+    </HediffDef>
+    
+</Defs> 

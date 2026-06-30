@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <MEXY_Bullet_AetherimJudic.label>日蚀射线</MEXY_Bullet_AetherimJudic.label>
+  <MEXY_Bullet_AetherimJudic_Charged.label>日蚀射线(充能)</MEXY_Bullet_AetherimJudic_Charged.label>
+  <MEXY_Bullet_AetherimJudicExplo.label>星爆原核</MEXY_Bullet_AetherimJudicExplo.label>
+  <MEXY_Bullet_AetherimJudicExplo_Charged.label>星爆原核(充能)</MEXY_Bullet_AetherimJudicExplo_Charged.label>
+
+  <MEXY_Bullet_AnniStorm.label>日蚀射线</MEXY_Bullet_AnniStorm.label>
+  <MEXY_Bullet_AnniStorm_Charged.label>日蚀射线(充能)</MEXY_Bullet_AnniStorm_Charged.label>
+  <MEXY_Bullet_AnniStormConcen.label>聚能射线</MEXY_Bullet_AnniStormConcen.label>
+  <MEXY_Bullet_AnniStormConcen_Charged.label>聚能射线(充能)</MEXY_Bullet_AnniStormConcen_Charged.label>
+
+  <MEXY_CustomBullet.label>子弹</MEXY_CustomBullet.label>
+
+  <MEXY_LandToSky_Feather.label>光能羽翼</MEXY_LandToSky_Feather.label>
+  <MEXY_Feather_Skyfaller.label>光能羽翼</MEXY_Feather_Skyfaller.label>
+  <MEXY_Skyfaller_SpearLux.label>光能战矛</MEXY_Skyfaller_SpearLux.label>
+  <MEXY_LandToSky_Spear.label>光能战矛</MEXY_LandToSky_Spear.label>
+  <MEXY_GREATSWORD_Bullet.label>光能巨剑</MEXY_GREATSWORD_Bullet.label>
+  <MEXY_GREATSWORD_LaserLauncher.label>日蚀射线发生器</MEXY_GREATSWORD_LaserLauncher.label>
+  <MEXY_Hammer_Projectile.label>光能战锤</MEXY_Hammer_Projectile.label>
+  <MEXY_DroneBullet_SonicSuppression.label>音爆压制弹</MEXY_DroneBullet_SonicSuppression.label>
+</LanguageData>

@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <AbilityDef ParentName="MEXY_Luxplume_PawnFlyer_Base">
+        <defName>MEXY_Blade_LuxPlume_I</defName>
+        <label>Riftblade Dance of Malena</label>
+        <description>The</description>
+        <iconPath>MiliraExpandedXY/UI/Skill/BladeLux</iconPath>
+        <cooldownTicksRange>0</cooldownTicksRange>
+        <displayOrder>200</displayOrder>
+        <verbProperties>
+            <warmupTime>0.1</warmupTime>
+            <range>40.1</range>
+        </verbProperties>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_BladeCharge_CompAbilityEffect"></li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.AbilityVerb_ModExtension">
+                <PawnFlyer>MEXY_BladeI_PawnFlyer</PawnFlyer>
+            </li>
+        </modExtensions>
+    </AbilityDef>
+    <AbilityDef ParentName="MEXY_Luxplume_PawnFlyer_Base">
+        <defName>MEXY_Blade_LuxPlume_II</defName>
+        <label>Riftblade Dance of Malena</label>
+        <description>The</description>
+        <iconPath>MiliraExpandedXY/UI/Skill/BladeLux</iconPath>
+        <cooldownTicksRange>0</cooldownTicksRange>
+        <displayOrder>201</displayOrder>
+        <verbProperties>
+            <warmupTime>0.1</warmupTime>
+            <range>40.1</range>
+        </verbProperties>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_BladeGravity_CompAbilityEffect"></li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.AbilityVerb_ModExtension">
+                <PawnFlyer>MEXY_BladeII_PawnFlyer</PawnFlyer>
+            </li>
+        </modExtensions>
+    </AbilityDef>
+    <AbilityDef>
+        <defName>MEXY_Blade_LuxPlume_III</defName>
+        <label>Riftblade Dance of Malena</label>
+        <description>The</description>
+        <iconPath>MiliraExpandedXY/UI/Skill/BladeLux</iconPath>
+        <cooldownTicksRange>0</cooldownTicksRange>
+        <hostile>false</hostile>
+        <displayOrder>202</displayOrder>
+        <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+        <verbProperties>
+            <verbClass>MiliraExpandedXY.Abilities.Lux_PawnFlyer_Verb_CastAbility</verbClass>
+            <label>jump</label>
+            <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+            <warmupTime>0.1</warmupTime>
+            <range>40.1</range>
+            <requireLineOfSight>false</requireLineOfSight>
+            <flightEffecterDef>Milira_BurstFly</flightEffecterDef>
+            <soundCast></soundCast>
+            <soundLanding></soundLanding>
+            <targetParams>
+                <canTargetLocations>true</canTargetLocations>
+                <canTargetPawns>true</canTargetPawns>
+                <canTargetBuildings>true</canTargetBuildings>
+            </targetParams>
+        </verbProperties>
+        <jobDef>CastJump</jobDef>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_BladeSkyfall_CompAbilityEffect"></li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.AbilityVerb_ModExtension">
+                <PawnFlyer>MEXY_BladeIII_PawnFlyer</PawnFlyer>
+            </li>
+        </modExtensions>
+    </AbilityDef>
+    <AbilityDef ParentName="MEXY_Luxplume_PawnFlyer_Base">
+        <defName>MEXY_Blade_LuxPlume_IV</defName>
+        <label>Riftblade Dance of Malena</label>
+        <description>The</description>
+        <iconPath>MiliraExpandedXY/UI/Skill/BladeLux</iconPath>
+        <cooldownTicksRange>0</cooldownTicksRange>
+        <displayOrder>203</displayOrder>
+        <verbProperties>
+            <warmupTime>0.1</warmupTime>
+            <range>40.1</range>
+        </verbProperties>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_BladeSlashAdv_CompAbilityEffect"></li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.AbilityVerb_ModExtension">
+                <PawnFlyer>MEXY_BladeIV_PawnFlyer</PawnFlyer>
+            </li>
+        </modExtensions>
+    </AbilityDef>
+    
+    <MiliraExpandedXY.LuxPlumeSkill_AbilityDef>
+        <abilityClass>MiliraExpandedXY.Abilities.LuxPlumeSkill_Ability</abilityClass>
+        <category>Psychic</category>
+        <defName>MEXY_BladeLuxAdv_LuxPlume</defName>
+        <label>Blade Strike of Malena</label>
+        <description>Phase 1: Flap energy wings to dash toward the target, damaging enemies along the path.  
+    Phase 2: Create a spatial focal point that draws in nearby enemies.  
+    Phase 3: Summon three energy blades and slash toward the target.</description>
+        <level>6</level>
+        <iconPath>MiliraExpandedXY/UI/Skill/BladeLux</iconPath>
+        <displayOrder>200</displayOrder>
+        <cooldownTicksRange>0~480</cooldownTicksRange>
+        <charges>3</charges>
+        <cooldownPerCharge>false</cooldownPerCharge>
+        <aiCanUse>false</aiCanUse>
+        <statBases>
+            <Ability_EntropyGain>45</Ability_EntropyGain>
+            <Ability_PsyfocusCost>0.125</Ability_PsyfocusCost>
+        </statBases>
+        <verbProperties>
+            <verbClass>MiliraExpandedXY.Abilities.Blade_Lux_PawnFlyer_Verb_CastAbility</verbClass>
+            <label>jump</label>
+            <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+            <warmupTime>0.1</warmupTime>
+            <range>60.1</range>
+            <requireLineOfSight>false</requireLineOfSight>
+            <flightEffecterDef>Milira_BurstFly</flightEffecterDef>
+            <soundCast></soundCast>
+            <soundLanding></soundLanding>
+            <targetParams>
+                <canTargetLocations>true</canTargetLocations>
+                <canTargetPawns>true</canTargetPawns>
+                <canTargetBuildings>true</canTargetBuildings>
+            </targetParams>
+        </verbProperties>
+        <jobDef>CastJump</jobDef>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_BladeLuxAdv_CompAbilityEffect"></li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_AbilityLeaf_Default</nodePresetDef>
+                <mainNodeKey>MEXY_Ability_Main_LuxKatana</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_KatanaLux</specificNodeKey>
+
+                <stableKey>Ability.KatanaLux</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>EntropyGain</fieldId>
+                        <type>Float</type>
+                        <defaultFloat>25</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>psyFocusConsumption</fieldId>
+                        <type>Percent</type>
+                        <defaultFloat>1.19</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </MiliraExpandedXY.LuxPlumeSkill_AbilityDef>
+    <MiliraExpandedXY.LuxPlumeSkill_AbilityDef ParentName="MEXY_Luxplume_PawnFlyer_Base">
+        <defName>MEXY_BladeSlash_LuxPlume</defName>
+        <label>Slash of Malena</label>
+        <description>Conjure an energy blade and perform a slashing strike toward the target.</description>
+        <iconPath>MiliraExpandedXY/UI/Skill/BladeSlash</iconPath>
+        <level>3</level>
+        <cooldownTicksRange>120</cooldownTicksRange>
+        <displayOrder>204</displayOrder>
+        <statBases>
+            <Ability_EntropyGain>45</Ability_EntropyGain>
+            <Ability_PsyfocusCost>0.55</Ability_PsyfocusCost>
+        </statBases>
+        <verbProperties>
+            <warmupTime>0.1</warmupTime>
+            <range>40.1</range>
+            <requireLineOfSight>false</requireLineOfSight>
+        </verbProperties>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_BladeSlash_CompAbilityEffect"></li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.AbilityVerb_ModExtension">
+                <PawnFlyer>MEXY_BladeSlash_PawnFlyer</PawnFlyer>
+                <RequirePawnAbleToStand>false</RequirePawnAbleToStand>
+                <ignoreRange>true</ignoreRange>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_AbilityLeaf_Default</nodePresetDef>
+                <mainNodeKey>MEXY_Ability_Main_LuxKatana</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_Katana</specificNodeKey>
+
+                <stableKey>Ability.Katana</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>EntropyGain</fieldId>
+                        <type>Float</type>
+                        <defaultFloat>40</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>psyFocusConsumption</fieldId>
+                        <type>Percent</type>
+                        <defaultFloat>0.42</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </MiliraExpandedXY.LuxPlumeSkill_AbilityDef>
+</Defs> 

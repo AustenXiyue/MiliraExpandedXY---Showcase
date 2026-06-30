@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="BenchBase">
+        <defName>MiliraExpandedXY_MatterRecomposer</defName>
+        <label>matter recomposer</label>
+        <description>A large stationary reconfiguration platform. It reconstructs items by consuming standard matter units.</description>
+        <thingClass>Building_WorkTable</thingClass>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Building/EU/MatterRecomposer</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(4,4)</drawSize>
+            <drawOffset>(0,0,0.4)</drawOffset>
+        </graphicData>
+        <uiIconScale>0.85</uiIconScale>
+        <tickerType>Normal</tickerType>
+        <altitudeLayer>Building</altitudeLayer>
+        <rotatable>true</rotatable>
+        <fillPercent>0.5</fillPercent>
+        <pathCost>35</pathCost>
+        <statBases>
+            <WorkToBuild>28000</WorkToBuild>
+            <MaxHitPoints>1800</MaxHitPoints>
+            <Flammability>0</Flammability>
+            <Beauty>2</Beauty>
+            <DeteriorationRate>0.0</DeteriorationRate>
+        </statBases>
+        <size>(3,2)</size>
+        <costList>
+            <Milira_SplendidSteel>180</Milira_SplendidSteel>
+            <Milira_SolarCrystal>8</Milira_SolarCrystal>
+            <MEXY_GravilatticeAlloy>50</MEXY_GravilatticeAlloy>
+            <MEXY_StandardMatterUnit>40</MEXY_StandardMatterUnit>
+        </costList>
+        <building>
+            <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+            <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+            <claimable>true</claimable>
+            <workTableRoomRole>Workshop</workTableRoomRole>
+            <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
+        </building>
+        <hasInteractionCell>true</hasInteractionCell>
+        <interactionCellOffset>(0,0,-2)</interactionCellOffset>
+        <inspectorTabs>
+            <li>ITab_Bills</li>
+        </inspectorTabs>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <designationCategory>Misc</designationCategory>
+        <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+        <researchPrerequisites>
+            <li>MEXY_MassWeaving</li>
+        </researchPrerequisites>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>900</basePowerConsumption>
+                <transmitsPower>true</transmitsPower>
+            </li>
+            <li Class="CompProperties_Flickable" />
+            <li Class="CompProperties_Refuelable">
+                <compClass>MiliraExpandedXY.Buildings.CompRefuelable_NoTime</compClass>
+                <fuelCapacity>400</fuelCapacity>
+                <fuelConsumptionRate>0</fuelConsumptionRate>
+                <fuelFilter>
+                    <thingDefs>
+                        <li>MEXY_StandardMatterUnit</li>
+                    </thingDefs>
+                </fuelFilter>
+                <initialFuelPercent>0</initialFuelPercent>
+                <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+                <autoRefuelPercent>0.25</autoRefuelPercent>
+                <fuelLabel>standard matter unit</fuelLabel>
+                <consumeFuelOnlyWhenUsed>false</consumeFuelOnlyWhenUsed>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="BenchBase">
+        <defName>MiliraExpandedXY_PortableMatterRecomposer</defName>
+        <label>portable matter recomposer</label>
+        <description>A compact and minifiable reconfiguration unit. It can be uninstalled and redeployed, but only supports reconstruction of raw resources.</description>
+        <thingClass>Building_WorkTable</thingClass>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Building/EU/PortableMatterRecomposer</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(3.7,3.7)</drawSize>
+            <drawOffset>(0,0,0.25)</drawOffset>
+        </graphicData>
+        <uiIconScale>0.8</uiIconScale>
+        <tickerType>Normal</tickerType>
+        <altitudeLayer>Building</altitudeLayer>
+        <rotatable>true</rotatable>
+        <fillPercent>0.5</fillPercent>
+        <pathCost>25</pathCost>
+        <statBases>
+            <WorkToBuild>14000</WorkToBuild>
+            <MaxHitPoints>900</MaxHitPoints>
+            <Flammability>0</Flammability>
+            <Beauty>1</Beauty>
+            <DeteriorationRate>0.0</DeteriorationRate>
+        </statBases>
+        <size>(2,1)</size>
+        <costList>
+            <Milira_SplendidSteel>100</Milira_SplendidSteel>
+            <Milira_SolarCrystal>4</Milira_SolarCrystal>
+            <MEXY_GravilatticeAlloy>20</MEXY_GravilatticeAlloy>
+            <MEXY_StandardMatterUnit>20</MEXY_StandardMatterUnit>
+        </costList>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <building>
+            <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+            <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+            <claimable>true</claimable>
+            <workTableRoomRole>Workshop</workTableRoomRole>
+            <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
+        </building>
+        <hasInteractionCell>true</hasInteractionCell>
+        <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+        <inspectorTabs>
+            <li>ITab_Bills</li>
+        </inspectorTabs>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <designationCategory>Misc</designationCategory>
+        <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+        <researchPrerequisites>
+            <li>MEXY_MatterConstruction</li>
+        </researchPrerequisites>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>500</basePowerConsumption>
+                <transmitsPower>true</transmitsPower>
+            </li>
+            <li Class="CompProperties_Flickable" />
+            <li Class="CompProperties_Refuelable">
+                <compClass>MiliraExpandedXY.Buildings.CompRefuelable_NoTime</compClass>
+                <fuelCapacity>200</fuelCapacity>
+                <fuelConsumptionRate>0</fuelConsumptionRate>
+                <fuelFilter>
+                    <thingDefs>
+                        <li>MEXY_StandardMatterUnit</li>
+                    </thingDefs>
+                </fuelFilter>
+                <initialFuelPercent>0</initialFuelPercent>
+                <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+                <autoRefuelPercent>0.25</autoRefuelPercent>
+                <fuelLabel>standard matter unit</fuelLabel>
+                <consumeFuelOnlyWhenUsed>false</consumeFuelOnlyWhenUsed>
+            </li>
+        </comps>
+    </ThingDef>
+
+</Defs>

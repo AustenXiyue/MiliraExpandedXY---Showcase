@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <MEXY_PlanetaryExtractor_ModeAuto>模式：全自动</MEXY_PlanetaryExtractor_ModeAuto>
+  <MEXY_PlanetaryExtractor_ModeManual>模式：由 {0} 操作中</MEXY_PlanetaryExtractor_ModeManual>
+  <MEXY_PlanetaryExtractor_SpeedPercent>抽取速度：{0}%</MEXY_PlanetaryExtractor_SpeedPercent>
+  <MEXY_PlanetaryExtractor_OutputPerDay>预计产出：{0}/天</MEXY_PlanetaryExtractor_OutputPerDay>
+  <MEXY_PlanetaryExtractor_Progress>当前循环进度：{0}%</MEXY_PlanetaryExtractor_Progress>
+</LanguageData>

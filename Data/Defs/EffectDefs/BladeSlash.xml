@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <FleckDef ParentName="MEXY_FleckBase_HighLayer" Name="MEXY_SpaceSlashEffect" Abstract="True">
+        <graphicData>
+            <graphicClass>Graphic_FleckPulse</graphicClass>
+            <shaderType>TransparentAnimated</shaderType>
+            <drawSize>(10,1)</drawSize>  
+            <color>(1, 1, 1, 1)</color>
+            <shaderParameters>
+                <_NumFrames>20</_NumFrames>
+                <_FramesPerSec>80</_FramesPerSec>
+                <_Loop>0</_Loop>
+                <_Duration>.2</_Duration>
+            </shaderParameters>
+        </graphicData>
+        <altitudeLayer>MapDataOverlay</altitudeLayer>
+        <fadeInTime>0</fadeInTime>
+        <solidTime>0</solidTime>
+        <fadeOutTime>0</fadeOutTime>
+        <growthRate>0</growthRate>
+        <rotateTowardsMoveDirection>true</rotateTowardsMoveDirection>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SpaceSlashEffect" Name="MEXY_SlashFade" Abstract="True">
+        <solidTime>0.25</solidTime>
+        <fadeOutTime>0.75</fadeOutTime>
+        <rotateTowardsMoveDirection>true</rotateTowardsMoveDirection>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashFade" Name="MEXY_SlashFade_60" Abstract="True">
+        <graphicData>
+            <shaderParameters>
+                <_FramesPerSec>60</_FramesPerSec>
+            </shaderParameters>
+        </graphicData>
+        <solidTime>0.5</solidTime>
+        <fadeOutTime>1.5</fadeOutTime>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashFade" Name="MEXY_SlashFade_80" Abstract="True">
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashFade" Name="MEXY_SlashFade_120" Abstract="True">
+        <graphicData>
+            <shaderParameters>
+                <_FramesPerSec>120</_FramesPerSec>
+            </shaderParameters>
+        </graphicData>
+        <solidTime>0.15</solidTime>
+        <fadeOutTime>0.5</fadeOutTime>
+    </FleckDef>
+
+
+
+    <FleckDef ParentName="MEXY_SpaceSlashEffect" Name="MEXY_SlashTrail" Abstract="True">
+        <graphicData>
+            <shaderType>GlowAnimated</shaderType>
+            <shaderParameters>
+                <_NumFrames>40</_NumFrames>
+            </shaderParameters>
+        </graphicData>
+        <solidTime>0.25</solidTime>
+        <fadeOutTime>0.25</fadeOutTime>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail" Name="MEXY_SlashTrail_60" Abstract="True">
+        <graphicData>
+            <shaderParameters>
+                <_FramesPerSec>60</_FramesPerSec>
+            </shaderParameters>
+        </graphicData>
+        <solidTime>0.33</solidTime>
+        <fadeOutTime>0.33</fadeOutTime>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail" Name="MEXY_SlashTrail_80" Abstract="True">
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail" Name="MEXY_SlashTrail_120" Abstract="True">
+        <graphicData>
+            <shaderParameters>
+                <_FramesPerSec>120</_FramesPerSec>
+            </shaderParameters>
+        </graphicData>
+        <solidTime>0.16</solidTime>
+        <fadeOutTime>0.16</fadeOutTime>
+    </FleckDef>
+
+
+    <!---========================================================================================================================-->
+
+
+    <FleckDef ParentName="MEXY_SlashFade_60">
+        <defName>MEXY_SlashFade_Red_60</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashFade_80">
+        <defName>MEXY_SlashFade_Red_80</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashFade_120">
+        <defName>MEXY_SlashFade_Red_120</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet</texPath>
+        </graphicData>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_SlashFade_60">
+        <defName>MEXY_SlashFadeRight_Red_60</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashFade_80">
+        <defName>MEXY_SlashFadeRight_Red_80</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashFade_120">
+        <defName>MEXY_SlashFadeRight_Red_120</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right</texPath>
+        </graphicData>
+    </FleckDef>
+
+
+    <FleckDef ParentName="MEXY_SlashFade_60">
+        <defName>MEXY_SlashFade_Gold_60</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashFade_80">
+        <defName>MEXY_SlashFade_Gold_80</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashFade_120">
+        <defName>MEXY_SlashFade_Gold_120</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_SlashFade_60">
+        <defName>MEXY_SlashFadeRight_Gold_60</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashFade_80">
+        <defName>MEXY_SlashFadeRight_Gold_80</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashFade_120">
+        <defName>MEXY_SlashFadeRight_Gold_120</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+
+
+    <FleckDef ParentName="MEXY_SlashTrail_60">
+        <defName>MEXY_SlashTrail_Red_60</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Flipped</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail_80">
+        <defName>MEXY_SlashTrail_Red_80</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Flipped</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail_120">
+        <defName>MEXY_SlashTrail_Red_120</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Flipped</texPath>
+        </graphicData>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_SlashTrail_60">
+        <defName>MEXY_SlashTrail_Gold_60</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Flipped_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail_80">
+        <defName>MEXY_SlashTrail_Gold_80</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Flipped_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail_120">
+        <defName>MEXY_SlashTrail_Gold_120</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Flipped_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+
+
+
+    <FleckDef ParentName="MEXY_SlashTrail_60">
+        <defName>MEXY_SlashTrailLead_Red_60</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_FlippedLead</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail_80">
+        <defName>MEXY_SlashTrailLead_Red_80</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_FlippedLead</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail_120">
+        <defName>MEXY_SlashTrailLead_Red_120</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_FlippedLead</texPath>
+        </graphicData>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_SlashTrail_60">
+        <defName>MEXY_SlashTrailLead_Gold_60</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_FlippedLead_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail_80">
+        <defName>MEXY_SlashTrailLead_Gold_80</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_FlippedLead_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail_120">
+        <defName>MEXY_SlashTrailLead_Gold_120</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_FlippedLead_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+
+
+
+
+    <FleckDef ParentName="MEXY_SlashTrail_60">
+        <defName>MEXY_SlashTrailRight_Red_60</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right_Flipped</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail_80">
+        <defName>MEXY_SlashTrailRight_Red_80</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right_Flipped</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail_120">
+        <defName>MEXY_SlashTrailRight_Red_120</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right_Flipped</texPath>
+        </graphicData>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_SlashTrail_60">
+        <defName>MEXY_SlashTrailRight_Gold_60</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right_Flipped_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail_80">
+        <defName>MEXY_SlashTrailRight_Gold_80</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right_Flipped_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail_120">
+        <defName>MEXY_SlashTrailRight_Gold_120</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right_Flipped_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+
+
+
+    <FleckDef ParentName="MEXY_SlashTrail_60">
+        <defName>MEXY_SlashTrailRightLead_Red_60</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right_FlippedLead</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail_80">
+        <defName>MEXY_SlashTrailRightLead_Red_80</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right_FlippedLead</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail_120">
+        <defName>MEXY_SlashTrailRightLead_Red_120</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right_FlippedLead</texPath>
+        </graphicData>
+    </FleckDef>
+
+    <FleckDef ParentName="MEXY_SlashTrail_60">
+        <defName>MEXY_SlashTrailRightLead_Gold_60</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right_FlippedLead_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail_80">
+        <defName>MEXY_SlashTrailRightLead_Gold_80</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right_FlippedLead_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+    <FleckDef ParentName="MEXY_SlashTrail_120">
+        <defName>MEXY_SlashTrailRightLead_Gold_120</defName>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/SlashEffect/SlashSheet_Right_FlippedLead_Gold</texPath>
+        </graphicData>
+    </FleckDef>
+
+
+
+
+</Defs>

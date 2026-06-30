@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="EtherealThingBase">
+        <defName>MEXY_FusionReactor_LightAnchor</defName>
+        <label>fusion reactor light anchor</label>
+        <thingClass>ThingWithComps</thingClass>
+        <selectable>false</selectable>
+        <tickerType>Never</tickerType>
+        <comps>
+            <li Class="CompProperties_Glower">
+                <glowRadius>8</glowRadius>
+                <glowColor>(255,235,180,0)</glowColor>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="BuildingBase">
+        <defName>MiliraExpandedXY_FusionReactor</defName>
+        <label>fusion reactor</label>
+        <description>A high-energy fusion reactor derived from Solringen-class spatial-interference technology. It needs high-energy matter units for ignition, then runs at a controllable output profile by consuming standard matter units as fusion feedstock.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Building/EU/FusionReactor_Idle</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(7,7)</drawSize>
+            <drawOffset>(0,0,0.65)</drawOffset>
+        </graphicData>
+        <uiIconScale>0.85</uiIconScale>
+        <tickerType>Normal</tickerType>
+        <altitudeLayer>PawnUnused</altitudeLayer>
+        <passability>PassThroughOnly</passability>
+        <castEdgeShadows>false</castEdgeShadows>
+        <rotatable>false</rotatable>
+        <fillPercent>0.5</fillPercent>
+        <canOverlapZones>false</canOverlapZones>
+        <pathCost>42</pathCost>
+        <statBases>
+            <WorkToBuild>80000</WorkToBuild>
+            <MaxHitPoints>5000</MaxHitPoints>
+            <Cleanliness>10</Cleanliness>
+            <Flammability>0</Flammability>
+            <Beauty>20</Beauty>
+            <DeteriorationRate>0.0</DeteriorationRate>
+        </statBases>
+        <size>(5,5)</size>
+        <costList>
+            <ComponentSpacer>10</ComponentSpacer>
+            <MEXY_GravilatticeAlloy>200</MEXY_GravilatticeAlloy>
+            <MEXY_PsycholuxCrystal>8</MEXY_PsycholuxCrystal>
+        </costList>
+        <building>
+            <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+            <claimable>true</claimable>
+        </building>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <researchPrerequisites>
+            <li>MEXY_HighEnergyFieldConfinement</li>
+        </researchPrerequisites>
+        <designationCategory>Misc</designationCategory>
+        <constructionSkillPrerequisite>15</constructionSkillPrerequisite>
+        <specialDisplayRadius>0</specialDisplayRadius>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>0</basePowerConsumption>
+                <transmitsPower>true</transmitsPower>
+            </li>
+            <li Class="CompProperties_Flickable" />
+            <li Class="CompProperties_Refuelable">
+                <compClass>MiliraExpandedXY.Buildings.CompRefuelable_NoTime</compClass>
+                <fuelCapacity>200</fuelCapacity>
+                <fuelConsumptionRate>0</fuelConsumptionRate>
+                <fuelFilter>
+                    <thingDefs>
+                        <li>MEXY_StandardMatterUnit</li>
+                    </thingDefs>
+                </fuelFilter>
+                <initialFuelPercent>0</initialFuelPercent>
+                <showAllowAutoRefuelToggle>false</showAllowAutoRefuelToggle>
+                <autoRefuelPercent>0.25</autoRefuelPercent>
+                <fuelLabel>standard matter unit</fuelLabel>
+                <consumeFuelOnlyWhenUsed>false</consumeFuelOnlyWhenUsed>
+            </li>
+            <li Class="MiliraExpandedXY.Buildings.CompProperties_FusionReactor">
+                <ignitionFuelDef>MEXY_HighEnergyMatterUnit</ignitionFuelDef>
+                <ignitionFuelRequired>5</ignitionFuelRequired>
+                <ignitionFuelCapacity>10</ignitionFuelCapacity>
+                <energyOrbTexPath>MiliraExpandedXY/Building/EU/FusionReactor_EnergyOrb</energyOrbTexPath>
+                <energyOrbDrawSize>(6,6)</energyOrbDrawSize>
+                <energyOrbDrawOffset>(0,0,1.4)</energyOrbDrawOffset>
+                <topDeviceTexPath>MiliraExpandedXY/Building/EU/FusionReactor_TopDevice</topDeviceTexPath>
+                <lightAnchorEnabled>true</lightAnchorEnabled>
+                <lightAnchorThingDef>MEXY_FusionReactor_LightAnchor</lightAnchorThingDef>
+                <lightAnchorCellOffset>(0,0,0)</lightAnchorCellOffset>
+                <lightAnchorGlowRadius>10</lightAnchorGlowRadius>
+                <energyOrbRenderQueueOffset>200</energyOrbRenderQueueOffset>
+                <drawEnergyOrbGlowOverlay>true</drawEnergyOrbGlowOverlay>
+                <energyOrbGlowOverlayColor>(1,1,1,1)</energyOrbGlowOverlayColor>
+                <energyOrbGlowRenderQueueOffset>201</energyOrbGlowRenderQueueOffset>
+                <drawTopDeviceGlowOverlay>false</drawTopDeviceGlowOverlay>
+                <topDeviceGlowOverlayColor>(1,1,1,1)</topDeviceGlowOverlayColor>
+                <topDeviceGlowRenderQueueOffset>1</topDeviceGlowRenderQueueOffset>
+                <minPowerW>2000</minPowerW>
+                <powerChangePerDayW>8000</powerChangePerDayW>
+                <minEfficiencyWdPerUnit>2000</minEfficiencyWdPerUnit>
+                <maxEfficiencyWdPerUnit>9000</maxEfficiencyWdPerUnit>
+                <efficiencyCurveK>0.000055</efficiencyCurveK>
+                <fuelConversionFactor>0.2</fuelConversionFactor>
+                <starvedShutdownHours>2</starvedShutdownHours>
+            </li>
+        </comps>
+        <designationHotKey>Misc6</designationHotKey>
+        <placeWorkers />
+    </ThingDef>
+
+</Defs>

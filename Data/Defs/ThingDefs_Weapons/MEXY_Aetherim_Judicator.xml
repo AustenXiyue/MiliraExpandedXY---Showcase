@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ThingDef ParentName="BaseHumanMakeableGun" Class="MiliraExpandedXY.Weapons.MEXY_MultiModeWeaponDef">
+        <thingClass>MiliraExpandedXY.Weapons.MEXY_MultiModeWeapon</thingClass>
+        <tickerType>Normal</tickerType>
+        <defName>MEXY_Aetherim_Judicator</defName>
+        <label>Aetherim Judicator</label>
+        <description>A compact phase-space weapon commissioned by the Cradol Execution Mechanism. When fired, the energy beam “dives” into phase space at the muzzle and arrives almost instantaneously at the target coordinates; then its embedded AI guides the beam back into real space for a pinpoint strike.  
+    Because the beam bypasses conventional defenses, it is nearly impossible to intercept—but each shot requires lengthy phase-path calculations, significantly extending aiming time.</description>
+        <soundInteract>Interact_Rifle</soundInteract>
+        <equippedAngleOffset>45</equippedAngleOffset>
+        <uiIconScale>1.0</uiIconScale>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/Aetherium</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <statBases>
+            <DeteriorationRate>0.0</DeteriorationRate>
+            <Beauty>10</Beauty>
+            <WorkToMake>50000</WorkToMake>
+            <Mass>6</Mass>
+            <Flammability>0.0</Flammability>
+            <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+            <AccuracyTouch>1</AccuracyTouch>
+            <AccuracyShort>1</AccuracyShort>
+            <AccuracyMedium>1</AccuracyMedium>
+            <AccuracyLong>1</AccuracyLong>
+            <Ancot_WeaponMaxCharge>15</Ancot_WeaponMaxCharge>
+            <Ancot_WeaponChargeTick>9000</Ancot_WeaponChargeTick>
+            <Ancot_EnergyWeaponCorrectionFactor>1</Ancot_EnergyWeaponCorrectionFactor>
+            <Ancot_EnergyWeaponResetTime>36000</Ancot_EnergyWeaponResetTime>
+            <MEXY_EnergyRefillCost>12.5</MEXY_EnergyRefillCost>
+        </statBases>
+        <costList>
+            <MEXY_GravilatticeAlloy>50</MEXY_GravilatticeAlloy>
+            <ComponentSpacer>15</ComponentSpacer>
+            <MEXY_PsycholuxCrystal>4</MEXY_PsycholuxCrystal>
+            <Milira_SunPlateSteel>100</Milira_SunPlateSteel>
+        </costList>
+        <weaponTags inherit="false"></weaponTags>
+        <generateAllowChance>0</generateAllowChance>
+        <verbs>
+            <li>
+                <verbClass>MiliraExpandedXY.Weapons.MultiModeWeapon_Verb</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>MEXY_Bullet_AetherimJudic</defaultProjectile>
+                <burstShotCount>1</burstShotCount>
+                <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+                <requireLineOfSight>false</requireLineOfSight>
+                <warmupTime>3</warmupTime>
+                <range>65.1</range>
+                <soundCast>MEXY_AetheriumJudicateShoot</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>6</muzzleFlashScale>
+                <canGoWild>false</canGoWild>
+                <targetParams>
+                    <canTargetLocations>true</canTargetLocations>
+                </targetParams>
+                <aimingTargetMote>MEXY_Mote_TargetAim</aimingTargetMote>
+                <aimingTargetEffecter>MEXY_TargetExpandingPulse</aimingTargetEffecter>
+            </li>
+        </verbs>
+        <thingSetMakerTags>
+            <li>RewardStandardQualitySuper</li>
+        </thingSetMakerTags>
+        <comps>      
+            <li Class="MiliraExpandedXY.CompProperties_MultiModeWeaponCharge">
+                <projectileCharged>MEXY_Bullet_AetherimJudic_Charged</projectileCharged>
+            </li>  
+        </comps>
+        <recipeMaker>
+            <recipeUsers Inherit="false">
+                <li>MEXY_ParticleConstructor</li>
+            </recipeUsers>
+            <researchPrerequisite>MEXY_SpacePhaseInterference</researchPrerequisite>
+            <useIngredientsForColor>false</useIngredientsForColor>
+            <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+            <workSkill>Crafting</workSkill>
+            <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+            <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+            <skillRequirements>
+                <Crafting>15</Crafting>
+                <Intellectual>15</Intellectual>
+            </skillRequirements>
+            <displayPriority>1004</displayPriority>
+        </recipeMaker>
+        <tools>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>0.9</cooldownTime>
+            </li>
+        </tools>
+
+        <modExtensions>
+            <li Class="MiliraExpandedXY.Weapons.RangeWeaponModesExtension">
+                <modes>
+                    <li>
+                        <Tag>MEXY_Default_Tag</Tag>
+                        <Label>MEXY_NormalMode_Label</Label>
+                        <Description>Normal Mode</Description>
+                        <PsyFocusCost>0</PsyFocusCost>
+                        <chargeCostPerShot>1</chargeCostPerShot>
+                        <projectileDef>MEXY_Bullet_AetherimJudic</projectileDef>
+                        <projectileDefCharge>MEXY_Bullet_AetherimJudic_Charged</projectileDefCharge>
+                        <fireEffecter>Milira_PlasmaChargeFire_Forward</fireEffecter>
+                        <fireEffecterCharge>Milira_PlasmaChargeFire_Forward</fireEffecterCharge>
+                        <VerbProps>
+                            <hasStandardCommand>true</hasStandardCommand>
+                            <burstShotCount>1</burstShotCount>
+                            <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+                            <requireLineOfSight>false</requireLineOfSight>
+                            <warmupTime>3</warmupTime>
+                            <range>65.1</range>
+                            <soundCast>MEXY_AetheriumJudicateShoot</soundCast>
+                            <soundCastTail>GunTail_Heavy</soundCastTail>
+                            <muzzleFlashScale>6</muzzleFlashScale>
+                            <canGoWild>false</canGoWild>
+                            <targetParams>
+                                <canTargetLocations>true</canTargetLocations>
+                            </targetParams>
+                            <aimingTargetMote>MEXY_Mote_TargetAim</aimingTargetMote>
+                            <aimingTargetEffecter>MEXY_TargetExpandingPulse</aimingTargetEffecter>
+                        </VerbProps>
+                    </li>
+                    <li>
+                        <Tag>MEXY_ExplosionBullet_Tag</Tag>
+                        <Label>MEXY_ExplosionBullet_Label</Label>
+                        <projectileDef>MEXY_Bullet_AetherimJudicExplo</projectileDef>
+                        <projectileDefCharge>MEXY_Bullet_AetherimJudicExplo_Charged</projectileDefCharge>
+                        <fireEffecter>Milira_PlasmaChargeFire_Forward</fireEffecter>
+                        <fireEffecterCharge>Milira_PlasmaChargeFire_Forward</fireEffecterCharge>
+                        <PsyFocusCost>0.0</PsyFocusCost>
+                        <chargeCostPerShot>5</chargeCostPerShot>
+                        <Description>Concentrate Power, with High penetration</Description>
+                        <VerbProps>
+                            <hasStandardCommand>true</hasStandardCommand>
+                            <burstShotCount>1</burstShotCount>
+                            <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+                            <requireLineOfSight>false</requireLineOfSight>
+                            <warmupTime>5</warmupTime>
+                            <range>65.1</range>
+                            <soundCast>MEXY_AetheriumJudicateShootHeavy</soundCast>
+                            <soundCastTail>GunTail_Heavy</soundCastTail>
+                            <muzzleFlashScale>12</muzzleFlashScale>
+                            <canGoWild>false</canGoWild>
+                            <targetParams>
+                                <canTargetLocations>true</canTargetLocations>
+                            </targetParams>
+                            <aimingTargetMote>MEXY_Mote_TargetAim</aimingTargetMote>
+                            <aimingTargetEffecter>MEXY_TargetExpandingPulse</aimingTargetEffecter>
+                        </VerbProps>
+                    </li>
+                    <li>
+                        <Tag>MEXY_RailStrike_Tag</Tag>
+                        <Label>MEXY_RailStrike_Label</Label>
+                        <Description>Concentrate Power, with High penetration</Description>
+                        <projectileDef>MEXY_Bullet_AetherimJudic</projectileDef>
+                        <projectileDefCharge>MEXY_Bullet_AetherimJudic_Charged</projectileDefCharge>
+                        <fireEffecter>Milira_PlasmaChargeFire_Forward</fireEffecter>
+                        <fireEffecterCharge>Milira_PlasmaChargeFire_Forward</fireEffecterCharge>
+                        <PsyFocusCost>0.05</PsyFocusCost>
+                        <chargeCostPerShot>1</chargeCostPerShot>
+                        <VerbProps>
+                            <hasStandardCommand>true</hasStandardCommand>
+                            <burstShotCount>3</burstShotCount>
+                            <ticksBetweenBurstShots>40</ticksBetweenBurstShots>
+                            <requireLineOfSight>false</requireLineOfSight>
+                            <warmupTime>11</warmupTime>
+                            <range>999</range>
+                            <soundCast>MEXY_AetheriumJudicateShoot</soundCast>
+                            <soundCastTail>GunTail_Heavy</soundCastTail>
+                            <muzzleFlashScale>12</muzzleFlashScale>
+                            <canGoWild>false</canGoWild>
+                            <targetParams>
+                                <canTargetLocations>true</canTargetLocations>
+                            </targetParams>
+                            <aimingTargetMote>MEXY_Mote_TargetAim</aimingTargetMote>
+                            <aimingTargetEffecter>MEXY_TargetExpandingPulse</aimingTargetEffecter>
+                        </VerbProps>
+                    </li>
+                </modes>
+            </li>
+        </modExtensions>
+    </ThingDef>
+    <ThingDef ParentName="BaseBullet" Name="MEXY_Bullet_AetherimJudic_Base">
+        <defName>MEXY_Bullet_AetherimJudic_Base</defName>
+        <thingClass>MiliraExpandedXY.AbsoluteHit_Bullet</thingClass>
+        <graphicData>
+            <texPath>Milira/ProjectileNew/Bullet_Plasma</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>0</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_Bullet_AetherimJudic_Base">
+        <defName>MEXY_Bullet_AetherimJudic</defName>
+        <label>Solaris Beam</label>
+        <projectile>
+            <damageDef>MEXY_SolarErosion</damageDef>
+            <damageAmountBase>70</damageAmountBase>
+            <armorPenetrationBase>1.5</armorPenetrationBase>
+            <stoppingPower>10</stoppingPower>
+            <speed>999</speed>
+            <flyOverhead>true</flyOverhead>
+        </projectile>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <landingEffecterDef>MEXY_Aetherim_HitLand</landingEffecterDef>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Weapon_ProjectileLeaf_Direct</nodePresetDef>
+                <mainNodeKey>MEXY_Weapon_Main_AetherimJudicator</mainNodeKey>
+                <specificNodeKey>MEXY_Weapon_Specific_AetherimJudicator_Mode_Normal</specificNodeKey>
+
+                <stableKey>Projectile.AetherimJudic</stableKey>
+                <fields>
+
+                    <li>
+                        <fieldId>projectileDirect_Damage</fieldId>
+                        <defaultFloat>70</defaultFloat>
+                    </li>
+                    <li>
+                        <fieldId>projectileDirect_Penetration</fieldId>
+                        <defaultFloat>1.5</defaultFloat>
+                    </li>
+                    <li>
+                        <fieldId>projectileDirect_CEPenetration</fieldId>
+                        <defaultFloat>NaN</defaultFloat>
+                    </li>
+                    <li>
+                        <fieldId>projectileDirect_StoppingPower</fieldId>
+                        <defaultFloat>10</defaultFloat>
+                    </li>
+                    <li>
+                        <fieldId>projectileDirect_Range</fieldId>
+                        <hide>true</hide>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_Bullet_AetherimJudic_Base">
+        <defName>MEXY_Bullet_AetherimJudic_Charged</defName>
+        <label>Solaris Beam Charged</label>
+        <projectile>
+            <damageDef>MEXY_SolarErosion</damageDef>
+            <damageAmountBase>105</damageAmountBase>
+            <armorPenetrationBase>2.25</armorPenetrationBase>
+            <stoppingPower>20</stoppingPower>
+            <speed>999</speed>
+            <flyOverhead>true</flyOverhead>
+        </projectile>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <landingEffecterDef>MEXY_Aetherim_HitLand</landingEffecterDef>
+            </li>            
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Weapon_ProjectileLeaf_Direct</nodePresetDef>
+                <mainNodeKey>MEXY_Weapon_Main_AetherimJudicator</mainNodeKey>
+                <specificNodeKey>MEXY_Weapon_Specific_AetherimJudicator_Mode_Normal</specificNodeKey>
+                <leafLabelKey>MEXY_Weapon_Leaf_Projectile_Charged</leafLabelKey>
+
+                <stableKey>Projectile.AetherimJudicCharged</stableKey>
+                <fields>
+
+                    <li>
+                        <fieldId>projectileDirect_Damage</fieldId>
+                        <defaultFloat>105</defaultFloat>
+                    </li>
+                    <li>
+                        <fieldId>projectileDirect_Penetration</fieldId>
+                        <defaultFloat>2.25</defaultFloat>
+                    </li>
+                    <li>
+                        <fieldId>projectileDirect_CEPenetration</fieldId>
+                        <defaultFloat>NaN</defaultFloat>
+                    </li>
+                    <li>
+                        <fieldId>projectileDirect_StoppingPower</fieldId>
+                        <defaultFloat>20</defaultFloat>
+                    </li>
+                    <li>
+                        <fieldId>projectileDirect_Range</fieldId>
+                        <hide>true</hide>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_Bullet_AetherimJudic_Base">
+        <defName>MEXY_Bullet_AetherimJudicExplo</defName>
+        <label>Solaris Beam Concentrated</label>
+        <thingClass>MiliraExpandedXY.AbsoluteHitExplosive_Bullet</thingClass>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <damageAmountBase>50</damageAmountBase>
+            <explosionRadius>2</explosionRadius>
+            <armorPenetrationBase>1</armorPenetrationBase>
+            <stoppingPower>10</stoppingPower>
+            <speed>999</speed>
+            <flyOverhead>true</flyOverhead>
+        </projectile>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <landingEffecterDef>MEXY_Aetherim_HitLandMoreParticle</landingEffecterDef>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_Bullet_AetherimJudic_Base">
+        <defName>MEXY_Bullet_AetherimJudicExplo_Charged</defName>
+        <label>Solaris Beam Concentrated Charged</label>
+        <thingClass>MiliraExpandedXY.AbsoluteHitExplosive_Bullet</thingClass>
+        <projectile>
+            <damageDef>MEXY_Heliolysis</damageDef>
+            <damageAmountBase>75</damageAmountBase>
+            <explosionRadius>3</explosionRadius>
+            <armorPenetrationBase>1.5</armorPenetrationBase>
+            <stoppingPower>20</stoppingPower>
+            <speed>999</speed>
+            <flyOverhead>true</flyOverhead>
+        </projectile>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.CustomProjectile_ModExtension">
+                <landingEffecterDef>MEXY_Aetherim_HitLandMoreParticle</landingEffecterDef>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+</Defs>

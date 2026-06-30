@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    
+    <ThingDef>
+        <defName>SpaceFolderContainer</defName>
+        <thingClass>UnfinishedThing</thingClass>
+        <category>Item</category>
+        <label>space folder container</label>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Item/SpaceFolderContainer</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <altitudeLayer>Item</altitudeLayer>
+        <useHitPoints>false</useHitPoints>
+        <isUnfinishedThing>true</isUnfinishedThing>
+        <scatterableOnMapGen>false</scatterableOnMapGen>
+        <selectable>true</selectable>
+        <tradeability>None</tradeability>
+        <drawerType>MapMeshOnly</drawerType>
+        <statBases>
+            <MaxHitPoints>5000</MaxHitPoints>
+            <DeteriorationRate>0.0</DeteriorationRate>
+            <Flammability>0</Flammability>
+            <Beauty>3</Beauty>
+            <Mass>1</Mass>
+        </statBases>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+        </comps>
+        <alwaysHaulable>true</alwaysHaulable>
+        <rotatable>false</rotatable>
+        <pathCost>14</pathCost>
+        <thingCategories>
+            <li>Unfinished</li>
+        </thingCategories>
+    </ThingDef>
+    
+    
+    
+    
+    
+    
+    
+    <ThingDef Name="MEXY_SpaceFolderBase" ParentName="MEXY_ApparelBaseNoQuality" Abstract="true">
+        <apparel>
+            <layers>
+                <li>MEXY_Space_Folder</li>
+            </layers>
+        </apparel>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_SpaceFolderBase">
+        <defName>MEXY_Space_Folder_Prototype</defName>
+        <label>Space Folder-Prototype</label>
+        <description>Uses dense-material compression to create internal spatial focal points, drastically reducing the wearer’s weight burden.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Apparel/SpaceFolderPrototype</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawOffset>(0,0,0)</drawOffset>
+        </graphicData>
+        <costList>
+            <ComponentIndustrial>5</ComponentIndustrial>
+            <ComponentSpacer>1</ComponentSpacer>
+            <Milira_SplendidSteel>100</Milira_SplendidSteel>
+        </costList>
+        <statBases>
+            <WorkToMake>6000</WorkToMake>
+        </statBases>
+        <recipeMaker>
+            <recipeUsers Inherit="false">
+                <li>Milira_UniversalBench</li>
+            </recipeUsers>
+            <researchPrerequisite>MEXY_AdvancedSpaceTheory</researchPrerequisite>
+        </recipeMaker>
+        <equippedStatOffsets>
+            <WorkSpeedGlobal>0.1</WorkSpeedGlobal>
+            <CarryingCapacity>200</CarryingCapacity>
+            <Ancot_ExtraCaravanCarryCapacity>200</Ancot_ExtraCaravanCarryCapacity>
+        </equippedStatOffsets>
+        <tradeTags></tradeTags>
+        <allowedArchonexusCount>1</allowedArchonexusCount>
+    </ThingDef>
+    <ThingDef ParentName="MEXY_SpaceFolderBase">
+        <defName>MEXY_Space_Folder_I</defName>
+        <label>Space Folder Mk.I</label>
+        <description>Uses dense-material compression to create internal spatial focal points, drastically reducing the wearer’s weight burden.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Apparel/SpaceFolderWhite</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawOffset>(0,0,0)</drawOffset>
+        </graphicData>
+        <costList>
+            <MEXY_GravilatticeAlloy>15</MEXY_GravilatticeAlloy>
+            <MEXY_Space_Folder_Prototype>1</MEXY_Space_Folder_Prototype>
+        </costList>
+        <statBases>
+            <WorkToMake>12000</WorkToMake>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>MEXY_SpaceWarping</researchPrerequisite>
+        </recipeMaker>
+        <equippedStatOffsets>
+            <WorkSpeedGlobal>0.33</WorkSpeedGlobal>
+            <CarryingCapacity>400</CarryingCapacity>
+            <Ancot_ExtraCaravanCarryCapacity>400</Ancot_ExtraCaravanCarryCapacity>
+        </equippedStatOffsets>
+        <tradeTags></tradeTags>
+        <allowedArchonexusCount>1</allowedArchonexusCount>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_SpaceFolderBase">
+        <defName>MEXY_Space_Folder_II</defName>
+        <label>Space Folder Mk.II</label>
+        <description>Uses dense-material compression to create internal spatial focal points, drastically reducing the wearer’s weight burden.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Apparel/SpaceFolder</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawOffset>(0,0,0)</drawOffset>
+        </graphicData>
+        <costList>
+            <MEXY_Space_Folder_I>1</MEXY_Space_Folder_I>
+            <MEXY_GravilatticeAlloy>20</MEXY_GravilatticeAlloy>
+            <ComponentSpacer>2</ComponentSpacer>
+        </costList>
+        <statBases>
+            <WorkToMake>20000</WorkToMake>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>MEXY_SubspaceCutting</researchPrerequisite>
+        </recipeMaker>
+        <comps></comps>
+        <equippedStatOffsets>
+            <WorkSpeedGlobal>0.75</WorkSpeedGlobal>
+            <CarryingCapacity>750</CarryingCapacity>
+            <Ancot_ExtraCaravanCarryCapacity>750</Ancot_ExtraCaravanCarryCapacity>
+        </equippedStatOffsets>
+        <tradeTags></tradeTags>
+        <allowedArchonexusCount>1</allowedArchonexusCount>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_SpaceFolderBase">
+        <defName>MEXY_Space_Folder_III</defName>
+        <label>Space Folder Mk.III</label>
+        <description>Uses dense-material compression to create internal spatial focal points, drastically reducing the wearer’s weight burden.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Apparel/SpaceFolderShine</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawOffset>(0,0,0)</drawOffset>
+        </graphicData>
+        <costList>
+            <MEXY_Space_Folder_II>1</MEXY_Space_Folder_II>
+            <MEXY_GravilatticeAlloy>25</MEXY_GravilatticeAlloy>
+            <ComponentSpacer>2</ComponentSpacer>
+        </costList>
+        <statBases>
+            <WorkToMake>25000</WorkToMake>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>MEXY_SpaceFolderShaping</researchPrerequisite>
+        </recipeMaker>
+        <comps></comps>
+        <equippedStatOffsets>
+            <WorkSpeedGlobal>1.5</WorkSpeedGlobal>
+            <CarryingCapacity>1500</CarryingCapacity>
+            <Ancot_ExtraCaravanCarryCapacity>1500</Ancot_ExtraCaravanCarryCapacity>
+        </equippedStatOffsets>
+        <tradeTags></tradeTags>
+        <allowedArchonexusCount>1</allowedArchonexusCount>
+    </ThingDef>
+</Defs>

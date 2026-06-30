@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <MiliraExpandedXY.Buildings.MatterGlobalListsDef>
+        <defName>MEXY_MatterGlobalLists_Default</defName>
+        <label>default matter global lists</label>
+
+        <!-- 1) 分解黑名单：在这里的物品不生成分解配方 -->
+        <decomposeBlacklistDefNames>
+            <!-- <li>Silver</li> -->
+        </decomposeBlacklistDefNames>
+
+        <!-- 2) 分解价值覆盖：覆盖“分解时”市场价值 -->
+        <decomposeValueOverrides>
+            <li>
+                <defName>WoodLog</defName>
+                <marketValue>0.3</marketValue>
+            </li>
+        </decomposeValueOverrides>
+
+        <!-- 3) 重组黑名单：给后续重组装置预留 -->
+        <recomposeBlacklistDefNames>
+            <li>SmokeleafLeaves</li>
+            <li>PsychoidLeaves</li>
+            <li>RawHops</li>
+            <li>Gravcore</li>
+            <li>GravlitePanel</li>
+            <li>SignalChip</li>
+            <li>NanostructuringChip</li>
+            <li>PowerfocusChip</li>
+            <li>MechSerumResurrector</li>
+            <li>MechSerumHealer</li>
+            <li>Shard</li>
+            <li>ShuttleEngine</li>
+        </recomposeBlacklistDefNames>
+
+        <!-- 4) Recompose category blacklist. Applies to direct or descendant ThingCategoryDef matches. -->
+        <recomposeBlacklistCategoryDefNames>
+            <li>StoneBlocks</li>
+        </recomposeBlacklistCategoryDefNames>
+
+        <!-- 5) Recompose value overrides. -->
+        <recomposeValueOverrides>
+            <!--
+            <li>
+                <defName>Steel</defName>
+                <marketValue>2.5</marketValue>
+            </li>
+            -->
+        </recomposeValueOverrides>
+    </MiliraExpandedXY.Buildings.MatterGlobalListsDef>
+
+</Defs>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <ThoughtDef>
+    <defName>MiliraExpandedXY_Solringen_Buff_Thought</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>MiliraExpandedXY_Solringen_Buff</hediff>
+    <validWhileDespawned>true</validWhileDespawned>
+    <stages>
+      <li>
+        <label>Solringen - tranquility</label>
+        <description>I feel an unprecedented peace and tranquility in my heart.</description>
+        <baseMoodEffect>10</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <ThoughtDef>
+    <defName>MEXY_VitalityRestored_Thought</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>MEXY_VitalityRestored</hediff>
+    <validWhileDespawned>true</validWhileDespawned>
+    <stages>
+      <li>
+        <label>vitality overflowing</label>
+        <description>My body is in an unprecedented state. I feel endless vitality surging from within my body.</description>
+        <baseMoodEffect>50</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+</Defs>

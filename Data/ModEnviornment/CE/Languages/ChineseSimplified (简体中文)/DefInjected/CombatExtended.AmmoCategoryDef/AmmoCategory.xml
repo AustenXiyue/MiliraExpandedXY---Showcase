@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <SolarisMatterCell.label>恒星物质单元</SolarisMatterCell.label>
+  <SolarisMatterCell.description>恒星物质单元内部装载了极高能量的星体物质，只有通过专门设计的超高密度约束装置才能稳定发射。被约束的能量射线能够持续熔蚀常规装甲，具有较强的穿透力</SolarisMatterCell.description>
+  <SolarisMatterEMPCell.label>恒星物质单元-EMP</SolarisMatterEMPCell.label>
+  <SolarisMatterEMPCell.description>EMP物质单元替换了部分能量频率，发射后会在命中目标处释放类似太阳风的电磁冲击。虽然其烧蚀效果有所减弱，但能够产生强大的电磁冲击</SolarisMatterEMPCell.description>
+  <SolarisMatterOverloadCell.label>恒星物质单元-过载</SolarisMatterOverloadCell.label>
+  <SolarisMatterOverloadCell.description>过载物质单元装入了更多的恒星物质以追求更强的伤害输出。然而由于约束装置的功率限制，其能量射线会迅速失去稳定性，导致穿透力低于标准单元，但烧蚀力显著增强。</SolarisMatterOverloadCell.description>
+</LanguageData>

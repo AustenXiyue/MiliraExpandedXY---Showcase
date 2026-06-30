@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <Event_ShieldPreventHypnotized.rulePack.rulesStrings>
+        <li>r_logentry->[INITIATOR_definite]试图催眠[SUBJECT_definite]，但是被智能护盾阻止了。</li>
+    </Event_ShieldPreventHypnotized.rulePack.rulesStrings>
+    <MEXY_Damage_StarCoreExplosion.rulePack.rulesStrings>
+        <li>damaged_past->撕碎了</li>      
+        <li>damaged_past->碳化了</li>     
+        <li>damaged_past->熔化了</li>  
+        <li>destroyed_past(p=4)->汽化了</li>      
+        <li>destroyed_past(p=3)->焚毁了</li>    
+        <li>destroyed_past->解离了</li>       
+        <li>destroyed_past->抹除了</li>      
+    </MEXY_Damage_StarCoreExplosion.rulePack.rulesStrings>
+  
+</LanguageData>

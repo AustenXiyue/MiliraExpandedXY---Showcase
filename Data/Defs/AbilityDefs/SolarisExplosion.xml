@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  
+    <AbilityDef>
+        <defName>MEXY_SolarisExplosion</defName>
+        <abilityClass>MiliraExpandedXY.Abilities.LuxPlumeSkill_Ability</abilityClass>
+        <label>Solaris Explosion</label>
+        <description>The Regulator unit’s artificial simulacrum synchronizes fully with the user’s mind. Upon locking onto the target coordinates, it overrides safety protocols and overloads its crystal core to warp space as a guiding beacon. Then, the Cradol mechanism extracts trace high-energy matter from an artificial star’s reaction layer and transmits it across vast distances. Upon arrival, the runaway material detonates in a cataclysmic explosion. The regulator unit replaces the user’s consciousness to guide the strike and shield against lethal psionic turbulence—resulting in the unit’s destruction and severe neural overheating for the user.</description>
+        <iconPath>MiliraExpandedXY/UI/Skill/SolarExplosion</iconPath>
+        <cooldownTicksRange>60</cooldownTicksRange>
+        <displayOrder>999</displayOrder>
+        <statBases>
+            <Ability_EntropyGain>500</Ability_EntropyGain>
+            <Ability_PsyfocusCost>10</Ability_PsyfocusCost>
+        </statBases>
+        <aiCanUse>true</aiCanUse>
+        <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+        <verbProperties>
+            <verbClass>MiliraExpandedXY.Abilities.LuxPlumeSkill_Verb_CastAbility</verbClass>
+            <warmupTime>10</warmupTime>
+            <range>120</range>
+            <requireLineOfSight>false</requireLineOfSight>
+            <targetParams>
+                <canTargetLocations>true</canTargetLocations>
+                <canTargetPawns>true</canTargetPawns>
+                <canTargetBuildings>true</canTargetBuildings>
+            </targetParams>
+        </verbProperties>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_SolarisExplosion_CompAbilityEffect">
+                <explosionTicksRange>200</explosionTicksRange>
+                <damageAmount>2000</damageAmount>
+                <armorPenetration>10</armorPenetration>
+                <explosionRadius>35.9</explosionRadius>
+                <aimingMoteMaxScale>30</aimingMoteMaxScale>
+                <warmupMoteInitialStrength>-0.2</warmupMoteInitialStrength>
+                <warmupMoteContractStartStrength>-0.45</warmupMoteContractStartStrength>
+                <warmupMoteFlareStrength>-1</warmupMoteFlareStrength>
+                <warmupMoteInitialHoleSize>0.01</warmupMoteInitialHoleSize>
+                <warmupMoteFlareHoleSize>0.1</warmupMoteFlareHoleSize>
+            </li>
+        </comps>
+    </AbilityDef>
+
+    <AbilityDef>
+        <defName>MEXY_SolarisExplosion_Test</defName>
+        <abilityClass>MiliraExpandedXY.Abilities.LuxPlumeSkill_Ability</abilityClass>
+        <label>Solaris Explosion Test</label>
+        <description>Debug test version of Solaris Explosion with no psyfocus, entropy, charge, apparel charge, or neuro overload cost.</description>
+        <iconPath>MiliraExpandedXY/UI/Skill/SolarExplosion</iconPath>
+        <cooldownTicksRange>0</cooldownTicksRange>
+        <displayOrder>1000</displayOrder>
+        <statBases>
+            <Ability_EntropyGain>0</Ability_EntropyGain>
+            <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+        </statBases>
+        <aiCanUse>false</aiCanUse>
+        <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+        <verbProperties>
+            <verbClass>MiliraExpandedXY.Abilities.LuxPlumeSkill_Verb_CastAbility</verbClass>
+            <warmupTime>10</warmupTime>
+            <range>120</range>
+            <requireLineOfSight>false</requireLineOfSight>
+            <targetParams>
+                <canTargetLocations>true</canTargetLocations>
+                <canTargetPawns>true</canTargetPawns>
+                <canTargetBuildings>true</canTargetBuildings>
+            </targetParams>
+        </verbProperties>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_SolarisExplosion_CompAbilityEffect">
+                <explosionTicksRange>200</explosionTicksRange>
+                <damageAmount>2000</damageAmount>
+                <armorPenetration>10</armorPenetration>
+                <explosionRadius>35.9</explosionRadius>
+                <aimingMoteMaxScale>70</aimingMoteMaxScale>
+                <warmupMoteInitialStrength>-0.2</warmupMoteInitialStrength>
+                <warmupMoteContractStartStrength>-0.6</warmupMoteContractStartStrength>
+                <warmupMoteFlareStrength>-1</warmupMoteFlareStrength>
+                <warmupMoteInitialHoleSize>0.01</warmupMoteInitialHoleSize>
+                <warmupMoteFlareHoleSize>0.1</warmupMoteFlareHoleSize>
+                <applyNeuroOverload>false</applyNeuroOverload>
+            </li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.AbilityVerb_ModExtension">
+                <freeCast>true</freeCast>
+            </li>
+        </modExtensions>
+    </AbilityDef>
+
+
+</Defs>

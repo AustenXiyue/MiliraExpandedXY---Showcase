@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="MEXY_ApparelBaseNoQuality">
+        <defName>MEXY_DroneCarrierApparel_TierOne</defName>
+        <label>drone carrier harness I</label>
+        <description>A wearable drone carrier with basic drone storage capacity and energy data for the particle constructor. Its stored drone loadout and behavior settings can be modified at a Milira universal workbench.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Equipment/DroneEq/L1/DroneCarrierL1_Item</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>2</drawSize>
+            <drawOffset>(0,0,0.2)</drawOffset>
+        </graphicData>
+        <recipeMaker>
+            <recipeUsers Inherit="false">
+                <li>Milira_DroneBench</li>
+            </recipeUsers>
+            <researchPrerequisites Inherit="false">
+                <li>Milira_FloatUnit</li>
+                <li>MEXY_BasicGennary</li>
+            </researchPrerequisites>
+            <effectWorking></effectWorking>
+            <soundWorking></soundWorking>
+            <skillRequirements Inherit="false">
+                <Crafting>8</Crafting>
+                <Intellectual>8</Intellectual>
+            </skillRequirements>
+        </recipeMaker>
+        <costList>
+            <Milira_SplendidSteel>120</Milira_SplendidSteel>
+            <Milira_SolarCrystal>2</Milira_SolarCrystal>
+            <ComponentIndustrial>8</ComponentIndustrial>
+        </costList>
+        <statBases>
+            <WorkToMake>12000</WorkToMake>
+        </statBases>
+        <apparel>
+            <wornGraphicPath>MiliraExpandedXY/Equipment/DroneEq/L1/DroneCarrierL1</wornGraphicPath>
+            <wornGraphicData>
+                <renderUtilityAsPack>true</renderUtilityAsPack>
+                <north>
+                    <offset>(0, 0)</offset>
+                    <scale>(2, 2)</scale>
+                </north>
+                <south>
+                    <offset>(0, 0)</offset>
+                    <scale>(2, 2)</scale>
+                </south>
+                <east>
+                    <offset>(0, 0)</offset>
+                    <scale>(2, 2)</scale>
+                </east>
+                <west>
+                    <offset>(0, 0)</offset>
+                    <scale>(2, 2)</scale>
+                </west>
+            </wornGraphicData>
+            <layers>
+                <li>MEXY_FloatingTacticalGear</li>
+            </layers>
+        </apparel>
+        <comps>
+            <li Class="MiliraExpandedXY.Drone.Carrier.CompProperties_DroneCarrierApparel">
+                <capacity>2</capacity>
+                <maxEnergy>1000</maxEnergy>
+                <allowedDroneDefs>
+                    <li>MEXY_DemoDrone_Platform_150_1_2_Def</li>
+                    <li>MEXY_DemoDrone_Platform_200_2_3_Def</li>
+                    <li>MEXY_DemoDrone_Platform_300_3_5_Def</li>
+                    <li>MEXY_DemoDrone_Vector_150_1_2_Def</li>
+                    <li>MEXY_DemoDrone_Vector_200_2_3_Def</li>
+                    <li>MEXY_DemoDrone_Vector_300_3_5_Def</li>
+                </allowedDroneDefs>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_ApparelBaseNoQuality">
+        <defName>MEXY_DroneCarrierApparel_TierTwo</defName>
+        <label>drone carrier harness II</label>
+        <description>A wearable drone carrier with improved drone storage capacity and energy data for the particle constructor. Its stored drone loadout and behavior settings can be modified at a Milira universal workbench.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Equipment/DroneEq/L2/DroneCarrierL2_Item</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>2</drawSize>
+            <drawOffset>(0,0,0.2)</drawOffset>
+        </graphicData>
+        <recipeMaker>
+            <recipeUsers Inherit="false">
+                <li>MEXY_ParticleConstructor</li>
+            </recipeUsers>
+            <researchPrerequisites Inherit="false">
+                <li>Milira_FloatUnitII</li>
+                <li>MEXY_AdvancedGennary</li>
+                <li>MEXY_SpaceWarping</li>
+            </researchPrerequisites>
+            <effectWorking></effectWorking>
+            <soundWorking></soundWorking>
+            <skillRequirements Inherit="false">
+                <Crafting>8</Crafting>
+                <Intellectual>8</Intellectual>
+            </skillRequirements>
+        </recipeMaker>
+        <costList>
+            <Milira_SplendidSteel>180</Milira_SplendidSteel>
+            <Milira_SunPlateSteel>10</Milira_SunPlateSteel>
+            <MEXY_GravilatticeAlloy>15</MEXY_GravilatticeAlloy>
+            <Milira_SolarCrystal>4</Milira_SolarCrystal>
+            <ComponentIndustrial>8</ComponentIndustrial>
+            <ComponentSpacer>2</ComponentSpacer>
+        </costList>
+        <statBases>
+            <WorkToMake>20000</WorkToMake>
+        </statBases>
+        <apparel>
+            <wornGraphicPath>MiliraExpandedXY/Equipment/DroneEq/L2/DroneCarrierL2</wornGraphicPath>
+            <wornGraphicData>
+                <renderUtilityAsPack>true</renderUtilityAsPack>
+                <north>
+                    <offset>(0, 0)</offset>
+                    <scale>(2, 2)</scale>
+                </north>
+                <south>
+                    <offset>(0, 0)</offset>
+                    <scale>(2, 2)</scale>
+                </south>
+                <east>
+                    <offset>(0, 0)</offset>
+                    <scale>(2, 2)</scale>
+                </east>
+                <west>
+                    <offset>(0, 0)</offset>
+                    <scale>(2, 2)</scale>
+                </west>
+            </wornGraphicData>
+            <layers>
+                <li>MEXY_FloatingTacticalGear</li>
+            </layers>
+        </apparel>
+        <comps>
+            <li Class="MiliraExpandedXY.Drone.Carrier.CompProperties_DroneCarrierApparel">
+                <capacity>4</capacity>
+                <maxEnergy>2000</maxEnergy>
+                <allowedDroneDefs>
+                    <li>MEXY_DemoDrone_Platform_150_1_2_Def</li>
+                    <li>MEXY_DemoDrone_Platform_200_2_3_Def</li>
+                    <li>MEXY_DemoDrone_Platform_300_3_5_Def</li>
+                    <li>MEXY_DemoDrone_Vector_150_1_2_Def</li>
+                    <li>MEXY_DemoDrone_Vector_200_2_3_Def</li>
+                    <li>MEXY_DemoDrone_Vector_300_3_5_Def</li>
+                </allowedDroneDefs>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_ApparelBaseNoQuality">
+        <defName>MEXY_DroneCarrierApparel_TierThree</defName>
+        <label>drone carrier harness III</label>
+        <description>A wearable drone carrier placeholder. It stores drone configuration capacity and energy data for the particle constructor. Its stored drone loadout and behavior settings can be modified at a Milira universal workbench.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Equipment/DroneEq/L3/DroneCarrierL3_Item</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>2</drawSize>
+            <drawOffset>(0,0,0.2)</drawOffset>
+        </graphicData>
+        <recipeMaker>
+            <recipeUsers Inherit="false">
+                <li>MEXY_ParticleConstructor</li>
+            </recipeUsers>
+            <researchPrerequisites Inherit="false">
+                <li>Milira_FloatUnitII</li>
+                <li>MEXY_HighOrderGennary</li>
+                <li>MEXY_SubspaceCutting</li>
+            </researchPrerequisites>
+            <effectWorking></effectWorking>
+            <soundWorking></soundWorking>
+            <skillRequirements Inherit="false">
+                <Crafting>8</Crafting>
+                <Intellectual>8</Intellectual>
+            </skillRequirements>
+        </recipeMaker>
+        <costList>
+            <Milira_SplendidSteel>240</Milira_SplendidSteel>
+            <Milira_SunPlateSteel>25</Milira_SunPlateSteel>
+            <MEXY_GravilatticeAlloy>40</MEXY_GravilatticeAlloy>
+            <MEXY_PsycholuxCrystal>2</MEXY_PsycholuxCrystal>
+            <MEXY_HighEnergyMatterUnit>2</MEXY_HighEnergyMatterUnit>
+            <ComponentSpacer>5</ComponentSpacer>
+        </costList>
+        <statBases>
+            <WorkToMake>30000</WorkToMake>
+        </statBases>
+        <apparel>
+            <wornGraphicPath>MiliraExpandedXY/Equipment/DroneEq/L3/DroneCarrierL3</wornGraphicPath>
+            <wornGraphicData>
+                <renderUtilityAsPack>true</renderUtilityAsPack>
+                <north>
+                    <offset>(0, 0)</offset>
+                    <scale>(2, 2)</scale>
+                </north>
+                <south>
+                    <offset>(0, 0)</offset>
+                    <scale>(2, 2)</scale>
+                </south>
+                <east>
+                    <offset>(0, 0)</offset>
+                    <scale>(2, 2)</scale>
+                </east>
+                <west>
+                    <offset>(0, 0)</offset>
+                    <scale>(2, 2)</scale>
+                </west>
+            </wornGraphicData>
+            <layers>
+                <li>MEXY_FloatingTacticalGear</li>
+            </layers>
+        </apparel>
+        <comps>
+            <li Class="MiliraExpandedXY.Drone.Carrier.CompProperties_DroneCarrierApparel">
+                <capacity>8</capacity>
+                <maxEnergy>4000</maxEnergy>
+                <allowedDroneDefs>
+                    <li>MEXY_DemoDrone_Platform_150_1_2_Def</li>
+                    <li>MEXY_DemoDrone_Platform_200_2_3_Def</li>
+                    <li>MEXY_DemoDrone_Platform_300_3_5_Def</li>
+                    <li>MEXY_DemoDrone_Vector_150_1_2_Def</li>
+                    <li>MEXY_DemoDrone_Vector_200_2_3_Def</li>
+                    <li>MEXY_DemoDrone_Vector_300_3_5_Def</li>
+                </allowedDroneDefs>
+            </li>
+        </comps>
+    </ThingDef>
+
+</Defs>

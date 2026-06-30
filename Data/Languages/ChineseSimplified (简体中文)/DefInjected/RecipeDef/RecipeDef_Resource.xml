@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <MEXY_Synthetizing_GravilatticeAlloy.label>锻造重力织引钢</MEXY_Synthetizing_GravilatticeAlloy.label>
+    <MEXY_Synthetizing_GravilatticeAlloy.description>锻造重力织引钢。</MEXY_Synthetizing_GravilatticeAlloy.description>
+    <MEXY_Synthetizing_GravilatticeAlloy.jobString>正在锻造重力织引钢。</MEXY_Synthetizing_GravilatticeAlloy.jobString>
+
+    <MEXY_Synthetizing_PsycholuxCrystal.label>合成启明晶核</MEXY_Synthetizing_PsycholuxCrystal.label>
+    <MEXY_Synthetizing_PsycholuxCrystal.description>合成启明晶核。</MEXY_Synthetizing_PsycholuxCrystal.description>
+    <MEXY_Synthetizing_PsycholuxCrystal.jobString>正在合成启明晶核。</MEXY_Synthetizing_PsycholuxCrystal.jobString>
+
+    <MEXY_Synthetizing_OverloadCrystal.label>合成过载晶核</MEXY_Synthetizing_OverloadCrystal.label>
+    <MEXY_Synthetizing_OverloadCrystal.description>合成过载晶核</MEXY_Synthetizing_OverloadCrystal.description>
+    <MEXY_Synthetizing_OverloadCrystal.jobString>正在合成过载晶核。</MEXY_Synthetizing_OverloadCrystal.jobString>
+
+    <MEXY_Synthetizing_GravilatticeAlloyHC.label>锻造重力织引钢</MEXY_Synthetizing_GravilatticeAlloyHC.label>
+    <MEXY_Synthetizing_GravilatticeAlloyHC.description>锻造重力织引钢。</MEXY_Synthetizing_GravilatticeAlloyHC.description>
+    <MEXY_Synthetizing_GravilatticeAlloyHC.jobString>正在锻造重力织引钢。</MEXY_Synthetizing_GravilatticeAlloyHC.jobString>
+
+    <MEXY_Synthetizing_PsycholuxCrystalHC.label>合成启明晶核</MEXY_Synthetizing_PsycholuxCrystalHC.label>
+    <MEXY_Synthetizing_PsycholuxCrystalHC.description>合成启明晶核。</MEXY_Synthetizing_PsycholuxCrystalHC.description>
+    <MEXY_Synthetizing_PsycholuxCrystalHC.jobString>正在合成启明晶核。</MEXY_Synthetizing_PsycholuxCrystalHC.jobString>
+
+    <MEXY_Synthetizing_OverloadCrystalHC.label>合成过载晶核</MEXY_Synthetizing_OverloadCrystalHC.label>
+    <MEXY_Synthetizing_OverloadCrystalHC.description>合成过载晶核</MEXY_Synthetizing_OverloadCrystalHC.description>
+    <MEXY_Synthetizing_OverloadCrystalHC.jobString>正在合成过载晶核。</MEXY_Synthetizing_OverloadCrystalHC.jobString>
+
+</LanguageData>

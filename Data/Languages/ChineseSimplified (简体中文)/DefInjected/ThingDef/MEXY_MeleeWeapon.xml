@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <MEXY_RiftEdge.label>裂隙锋刃</MEXY_RiftEdge.label>
+  <MEXY_RiftEdge.description>一把以相位塑能技术锻造的近战武器。塑能刃命中目标后会将创伤映射到命中部位对应的内部部位；充能攻击会把创伤级联到所有对应内部部位。</MEXY_RiftEdge.description>
+  <MEXY_RiftEdge.tools.shaping_blade.label>塑能刃</MEXY_RiftEdge.tools.shaping_blade.label>
+</LanguageData>

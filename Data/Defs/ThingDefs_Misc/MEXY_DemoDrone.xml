@@ -1,0 +1,554 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef Name="MEXY_DemoDroneBase" ParentName="EtherealThingBase" Abstract="True">
+        <thingClass>MiliraExpandedXY.Drone.Demo.MEXY_DemoDrone</thingClass>
+        <selectable>false</selectable>
+        <tickerType>Normal</tickerType>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <drawerType>RealtimeOnly</drawerType>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Effect/GreatSwordEffect</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.35,1.35</drawSize>
+        </graphicData>
+    </ThingDef>
+
+
+    <ThingDef ParentName="MEXY_DemoDroneBase">
+        <defName>MEXY_DemoDrone_Platform_150_1_2_Def</defName>
+        <label>Matter I</label>
+        <description>Configurable drone platform with 1 combat efficiency, 1 upgrade energy cost multiplier, 2 execute module optimization slots, and 2 decision optimization slots.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Drone/DroneMatA1</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.75,1.75</drawSize>
+        </graphicData>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="MiliraExpandedXY.Drone.Demo.CompProperties_DemoDroneRuntime">
+                <allowEditorDroneListAdd>true</allowEditorDroneListAdd>
+                <ownerFormationInnerPriority>300</ownerFormationInnerPriority>
+                <editorBuildCostList>
+                    <Milira_SplendidSteel>45</Milira_SplendidSteel>
+                    <Milira_SunPlateSteel>3</Milira_SunPlateSteel>
+                    <MEXY_StandardMatterUnit>10</MEXY_StandardMatterUnit>
+                    <ComponentIndustrial>1</ComponentIndustrial>
+                </editorBuildCostList>
+                <editorRefundList>
+                    <Milira_SplendidSteel>45</Milira_SplendidSteel>
+                    <Milira_SunPlateSteel>3</Milira_SunPlateSteel>
+                    <MEXY_StandardMatterUnit>10</MEXY_StandardMatterUnit>
+                    <ComponentIndustrial>1</ComponentIndustrial>
+                </editorRefundList>
+                <bodyGlowTexPath>MiliraExpandedXY/Drone/DroneMatA1G</bodyGlowTexPath>
+                <bodyGlowAlpha>0.8</bodyGlowAlpha>
+                <bodyGlowScale>1.02</bodyGlowScale>
+                <droneColor>(1, 1, 0.3686275, 1)</droneColor>
+                <autoPierceBladeHeadPivot>0,0,0.85</autoPierceBladeHeadPivot>
+                <autoPierceBladeHeadDrawSize>1.75,7</autoPierceBladeHeadDrawSize>
+                <combatEfficiency>0.3667</combatEfficiency>
+                <upgradePowerCostMultiplier>0.9</upgradePowerCostMultiplier>
+                <executeModuleOptimizationSlots>2</executeModuleOptimizationSlots>
+                <decisionOptimizationSlots>2</decisionOptimizationSlots>
+                <jetMainDrawSize>1.2,1.68</jetMainDrawSize>
+                <jetRcsDrawSize>1,1</jetRcsDrawSize>
+                <jetMainPixelPosition>256,358</jetMainPixelPosition>
+                <muzzlePixelPosition>256,70</muzzlePixelPosition>
+                <muzzleFlashAlpha>1</muzzleFlashAlpha>
+                <muzzleFlashScaleMultiplier>0.8,1</muzzleFlashScaleMultiplier>
+                <jetRcsLeftFrontPixelPosition>240,170</jetRcsLeftFrontPixelPosition>
+                <jetRcsRightFrontPixelPosition>272,170</jetRcsRightFrontPixelPosition>
+                <jetRcsLeftRearPixelPosition>235,320</jetRcsLeftRearPixelPosition>
+                <jetRcsRightRearPixelPosition>277,320</jetRcsRightRearPixelPosition>
+                <defaultInstalledExecuteModuleIds />
+                <decisionUnits />
+            </li>
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_DemoDroneBase">
+        <defName>MEXY_DemoDrone_Platform_200_2_3_Def</defName>
+        <label>Matter II</label>
+        <description>Configurable drone platform with 1.212132 combat efficiency, 0.749364 upgrade energy cost multiplier, 2 execute module optimization slots, and 3 decision optimization slots.</description>
+        <researchPrerequisites>
+            <li>MEXY_CompiledIntelligence</li>
+        </researchPrerequisites>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Drone/DroneMatA2</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.75,1.75</drawSize>
+        </graphicData>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="MiliraExpandedXY.Drone.Demo.CompProperties_DemoDroneRuntime">
+                <allowEditorDroneListAdd>true</allowEditorDroneListAdd>
+                <ownerFormationInnerPriority>200</ownerFormationInnerPriority>
+                <editorBuildCostList>
+                    <Milira_SplendidSteel>90</Milira_SplendidSteel>
+                    <Milira_SunPlateSteel>7</Milira_SunPlateSteel>
+                    <MEXY_GravilatticeAlloy>4</MEXY_GravilatticeAlloy>
+                    <MEXY_StandardMatterUnit>20</MEXY_StandardMatterUnit>
+                    <ComponentIndustrial>4</ComponentIndustrial>
+                </editorBuildCostList>
+                <editorRefundList>
+                    <Milira_SplendidSteel>90</Milira_SplendidSteel>
+                    <Milira_SunPlateSteel>7</Milira_SunPlateSteel>
+                    <MEXY_GravilatticeAlloy>4</MEXY_GravilatticeAlloy>
+                    <MEXY_StandardMatterUnit>20</MEXY_StandardMatterUnit>
+                    <ComponentIndustrial>4</ComponentIndustrial>
+                </editorRefundList>
+                <bodyGlowTexPath>MiliraExpandedXY/Drone/DroneMatA2G</bodyGlowTexPath>
+                <bodyGlowAlpha>0.8</bodyGlowAlpha>
+                <bodyGlowScale>1.02</bodyGlowScale>
+                <droneColor>(1, 1, 0.3686275, 1)</droneColor>
+                <autoPierceBladeHeadPivot>0,0,0.8</autoPierceBladeHeadPivot>
+                <autoPierceBladeHeadDrawSize>2.05,7</autoPierceBladeHeadDrawSize>
+                <combatEfficiency>0.8333</combatEfficiency>
+                <upgradePowerCostMultiplier>0.8</upgradePowerCostMultiplier>
+                <executeModuleOptimizationSlots>2</executeModuleOptimizationSlots>
+                <decisionOptimizationSlots>3</decisionOptimizationSlots>
+                <jetMainDrawSize>1.7,2.1</jetMainDrawSize>
+                <jetRcsDrawSize>1,1.25</jetRcsDrawSize>
+                <jetMainPixelPosition>256,400</jetMainPixelPosition>
+                <muzzlePixelPosition>256,40</muzzlePixelPosition>
+                <muzzleFlashAlpha>1</muzzleFlashAlpha>
+                <muzzleFlashScaleMultiplier>1,1.25</muzzleFlashScaleMultiplier>
+                <jetRcsLeftFrontPixelPosition>224,230</jetRcsLeftFrontPixelPosition>
+                <jetRcsRightFrontPixelPosition>288,230</jetRcsRightFrontPixelPosition>
+                <jetRcsLeftRearPixelPosition>210,380</jetRcsLeftRearPixelPosition>
+                <jetRcsRightRearPixelPosition>302,380</jetRcsRightRearPixelPosition>
+                <defaultInstalledExecuteModuleIds />
+                <decisionUnits />
+            </li>
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_DemoDroneBase">
+        <defName>MEXY_DemoDrone_Platform_300_3_5_Def</defName>
+        <label>Matter III</label>
+        <description>Configurable drone platform with 1.367423 combat efficiency, 0.625198 upgrade energy cost multiplier, 3 execute module optimization slots, and 5 decision optimization slots.</description>
+        <researchPrerequisites>
+            <li>MEXY_HighEnergyPlatform</li>
+        </researchPrerequisites>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Drone/DroneMatA3</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.5,1.5</drawSize>
+        </graphicData>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="MiliraExpandedXY.Drone.Demo.CompProperties_DemoDroneRuntime">
+                <allowEditorDroneListAdd>true</allowEditorDroneListAdd>
+                <ownerFormationInnerPriority>100</ownerFormationInnerPriority>
+                <editorBuildCostList>
+                    <Milira_SplendidSteel>140</Milira_SplendidSteel>
+                    <Milira_SunPlateSteel>14</Milira_SunPlateSteel>
+                    <MEXY_GravilatticeAlloy>14</MEXY_GravilatticeAlloy>
+                    <MEXY_StandardMatterUnit>30</MEXY_StandardMatterUnit>
+                    <ComponentSpacer>2</ComponentSpacer>
+                </editorBuildCostList>
+                <editorRefundList>
+                    <Milira_SplendidSteel>140</Milira_SplendidSteel>
+                    <Milira_SunPlateSteel>14</Milira_SunPlateSteel>
+                    <MEXY_GravilatticeAlloy>14</MEXY_GravilatticeAlloy>
+                    <MEXY_StandardMatterUnit>30</MEXY_StandardMatterUnit>
+                    <ComponentSpacer>2</ComponentSpacer>
+                </editorRefundList>
+                <bodyGlowTexPath>MiliraExpandedXY/Drone/DroneMatA3G</bodyGlowTexPath>
+                <bodyGlowAlpha>0.8</bodyGlowAlpha>
+                <bodyGlowScale>1.02</bodyGlowScale>
+                <droneColor>(1, 1, 0.3686275, 1)</droneColor>
+                <autoPierceBladeHeadPivot>0,0,0.75</autoPierceBladeHeadPivot>
+                <autoPierceBladeHeadDrawSize>2.5,7</autoPierceBladeHeadDrawSize>
+                <combatEfficiency>1.5</combatEfficiency>
+                <upgradePowerCostMultiplier>0.7</upgradePowerCostMultiplier>
+                <executeModuleOptimizationSlots>3</executeModuleOptimizationSlots>
+                <decisionOptimizationSlots>5</decisionOptimizationSlots>
+                <jetMainDrawSize>2.5,2.5</jetMainDrawSize>
+                <jetRcsDrawSize>1,1.5</jetRcsDrawSize>
+                <jetMainPixelPosition>256,412</jetMainPixelPosition>
+                <muzzlePixelPosition>256,0</muzzlePixelPosition>
+                <muzzleFlashAlpha>1</muzzleFlashAlpha>
+                <muzzleFlashScaleMultiplier>1.2,1.5</muzzleFlashScaleMultiplier>
+                <jetRcsLeftFrontPixelPosition>185,245</jetRcsLeftFrontPixelPosition>
+                <jetRcsRightFrontPixelPosition>327,245</jetRcsRightFrontPixelPosition>
+                <jetRcsLeftRearPixelPosition>185,350</jetRcsLeftRearPixelPosition>
+                <jetRcsRightRearPixelPosition>327,350</jetRcsRightRearPixelPosition>
+                <jetMainTrailTailColor>(1, 0.72, 0.22, 1)</jetMainTrailTailColor>
+                <jetMainTrailHeadColor>(1, 0.96, 0.78, 1)</jetMainTrailHeadColor>
+                <defaultInstalledExecuteModuleIds />
+                <decisionUnits />
+            </li>
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_DemoDroneBase">
+        <defName>MEXY_DemoDrone_Vector_150_1_2_Def</defName>
+        <label>Vector I</label>
+        <description>Configurable drone platform with 1.212132 combat efficiency, 0.749364 upgrade energy cost multiplier, 2x base energy consumption, 2 execute module optimization slots, and 2 decision optimization slots.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Drone/DroneMatC1</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.75,1.75</drawSize>
+        </graphicData>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="MiliraExpandedXY.Drone.Demo.CompProperties_DemoDroneRuntime">
+                <allowEditorDroneListAdd>true</allowEditorDroneListAdd>
+                <ownerFormationInnerPriority>300</ownerFormationInnerPriority>
+                <editorBuildCostList>
+                    <Milira_SplendidSteel>15</Milira_SplendidSteel>
+                    <Milira_SunPlateSteel>1</Milira_SunPlateSteel>
+                    <MEXY_StandardMatterUnit>5</MEXY_StandardMatterUnit>
+                    <Milira_SunLightFuel>4</Milira_SunLightFuel>
+                    <MEXY_HighEnergyMatterUnit>1</MEXY_HighEnergyMatterUnit>
+                    <ComponentIndustrial>1</ComponentIndustrial>
+                </editorBuildCostList>
+                <editorRefundList>
+                    <Milira_SplendidSteel>15</Milira_SplendidSteel>
+                    <Milira_SunPlateSteel>1</Milira_SunPlateSteel>
+                    <MEXY_StandardMatterUnit>5</MEXY_StandardMatterUnit>
+                    <Milira_SunLightFuel>4</Milira_SunLightFuel>
+                    <MEXY_HighEnergyMatterUnit>1</MEXY_HighEnergyMatterUnit>
+                    <ComponentIndustrial>1</ComponentIndustrial>
+                </editorRefundList>
+                <bodyGlowTexPath>MiliraExpandedXY/Drone/DroneMatC1G</bodyGlowTexPath>
+                <bodyGlowAlpha>0.8</bodyGlowAlpha>
+                <bodyGlowScale>1.02</bodyGlowScale>
+                <droneColor>(1, 0.1960784, 0.1019608, 1)</droneColor>
+                <autoPierceBladeHeadPivot>0,0,0.85</autoPierceBladeHeadPivot>
+                <autoPierceBladeHeadDrawSize>1.75,7</autoPierceBladeHeadDrawSize>
+                <combatEfficiency>0.4</combatEfficiency>
+                <upgradePowerCostMultiplier>0.8</upgradePowerCostMultiplier>
+                <energyConsumptionMultiplier>2</energyConsumptionMultiplier>
+                <executeModuleOptimizationSlots>2</executeModuleOptimizationSlots>
+                <decisionOptimizationSlots>2</decisionOptimizationSlots>
+                <jetFlameTexPath>MiliraExpandedXY/Effect/drone/jetflamebasered</jetFlameTexPath>
+                <jetMainDrawSize>1.2,1.68</jetMainDrawSize>
+                <jetRcsDrawSize>1,1</jetRcsDrawSize>
+                <jetMainPixelPosition>256,358</jetMainPixelPosition>
+                <muzzlePixelPosition>256,70</muzzlePixelPosition>
+                <muzzleFlashAlpha>1</muzzleFlashAlpha>
+                <muzzleFlashScaleMultiplier>0.8,1</muzzleFlashScaleMultiplier>
+                <jetRcsLeftFrontPixelPosition>240,170</jetRcsLeftFrontPixelPosition>
+                <jetRcsRightFrontPixelPosition>272,170</jetRcsRightFrontPixelPosition>
+                <jetRcsLeftRearPixelPosition>225,345</jetRcsLeftRearPixelPosition>
+                <jetRcsRightRearPixelPosition>287,345</jetRcsRightRearPixelPosition>
+                <jetMainTrailTailColor>(1, 0.16, 0.08, 1)</jetMainTrailTailColor>
+                <jetMainTrailHeadColor>(1, 0.72, 0.65, 1)</jetMainTrailHeadColor>
+                <defaultInstalledExecuteModuleIds />
+                <decisionUnits />
+            </li>
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_DemoDroneBase">
+        <defName>MEXY_DemoDrone_Vector_200_2_3_Def</defName>
+        <label>Vector II</label>
+        <description>Configurable drone platform with 1.335410 combat efficiency, 0.647735 upgrade energy cost multiplier, 2x base energy consumption, 2 execute module optimization slots, and 3 decision optimization slots.</description>
+        <researchPrerequisites>
+            <li>MEXY_CompiledIntelligence</li>
+        </researchPrerequisites>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Drone/DroneMatC2</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.75,1.75</drawSize>
+        </graphicData>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="MiliraExpandedXY.Drone.Demo.CompProperties_DemoDroneRuntime">
+                <allowEditorDroneListAdd>true</allowEditorDroneListAdd>
+                <ownerFormationInnerPriority>200</ownerFormationInnerPriority>
+                <editorBuildCostList>
+                    <Milira_SplendidSteel>50</Milira_SplendidSteel>
+                    <Milira_SunPlateSteel>5</Milira_SunPlateSteel>
+                    <MEXY_GravilatticeAlloy>3</MEXY_GravilatticeAlloy>
+                    <MEXY_StandardMatterUnit>10</MEXY_StandardMatterUnit>
+                    <Milira_SunLightFuel>20</Milira_SunLightFuel>
+                    <MEXY_HighEnergyMatterUnit>1</MEXY_HighEnergyMatterUnit>
+                    <ComponentIndustrial>3</ComponentIndustrial>
+                </editorBuildCostList>
+                <editorRefundList>
+                    <Milira_SplendidSteel>50</Milira_SplendidSteel>
+                    <Milira_SunPlateSteel>5</Milira_SunPlateSteel>
+                    <MEXY_GravilatticeAlloy>3</MEXY_GravilatticeAlloy>
+                    <MEXY_StandardMatterUnit>10</MEXY_StandardMatterUnit>
+                    <Milira_SunLightFuel>20</Milira_SunLightFuel>
+                    <MEXY_HighEnergyMatterUnit>1</MEXY_HighEnergyMatterUnit>
+                    <ComponentIndustrial>3</ComponentIndustrial>
+                </editorRefundList>
+                <bodyGlowTexPath>MiliraExpandedXY/Drone/DroneMatC2G</bodyGlowTexPath>
+                <bodyGlowAlpha>0.8</bodyGlowAlpha>
+                <bodyGlowScale>1.02</bodyGlowScale>
+                <droneColor>(1, 0.1960784, 0.1019608, 1)</droneColor>
+                <autoPierceBladeHeadPivot>0,0,0.8</autoPierceBladeHeadPivot>
+                <autoPierceBladeHeadDrawSize>2.05,7</autoPierceBladeHeadDrawSize>
+                <combatEfficiency>1</combatEfficiency>
+                <upgradePowerCostMultiplier>0.6</upgradePowerCostMultiplier>
+                <energyConsumptionMultiplier>2</energyConsumptionMultiplier>
+                <executeModuleOptimizationSlots>2</executeModuleOptimizationSlots>
+                <decisionOptimizationSlots>3</decisionOptimizationSlots>
+                <jetFlameTexPath>MiliraExpandedXY/Effect/drone/jetflamebasered</jetFlameTexPath>
+                <jetMainDrawSize>1.7,2.1</jetMainDrawSize>
+                <jetRcsDrawSize>1,1.25</jetRcsDrawSize>
+                <jetMainPixelPosition>256,400</jetMainPixelPosition>
+                <muzzlePixelPosition>256,70</muzzlePixelPosition>
+                <muzzleFlashAlpha>1</muzzleFlashAlpha>
+                <muzzleFlashScaleMultiplier>1,1.25</muzzleFlashScaleMultiplier>
+                <jetRcsLeftFrontPixelPosition>230,200</jetRcsLeftFrontPixelPosition>
+                <jetRcsRightFrontPixelPosition>282,200</jetRcsRightFrontPixelPosition>
+                <jetRcsLeftRearPixelPosition>212,380</jetRcsLeftRearPixelPosition>
+                <jetRcsRightRearPixelPosition>300,380</jetRcsRightRearPixelPosition>
+                <jetMainTrailTailColor>(1, 0.16, 0.08, 1)</jetMainTrailTailColor>
+                <jetMainTrailHeadColor>(1, 0.72, 0.65, 1)</jetMainTrailHeadColor>
+                <defaultInstalledExecuteModuleIds />
+                <decisionUnits />
+            </li>
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_DemoDroneBase">
+        <defName>MEXY_DemoDrone_Vector_300_3_5_Def</defName>
+        <label>Vector III</label>
+        <description>Configurable drone platform with 1.497494 combat efficiency, 0.545659 upgrade energy cost multiplier, 2x base energy consumption, 3 execute module optimization slots, and 5 decision optimization slots.</description>
+        <researchPrerequisites>
+            <li>MEXY_HighEnergyPlatform</li>
+        </researchPrerequisites>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Drone/DroneMatC3</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.5,1.5</drawSize>
+        </graphicData>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="MiliraExpandedXY.Drone.Demo.CompProperties_DemoDroneRuntime">
+                <allowEditorDroneListAdd>true</allowEditorDroneListAdd>
+                <ownerFormationInnerPriority>100</ownerFormationInnerPriority>
+                <editorBuildCostList>
+                    <Milira_SplendidSteel>80</Milira_SplendidSteel>
+                    <Milira_SunPlateSteel>10</Milira_SunPlateSteel>
+                    <MEXY_GravilatticeAlloy>9</MEXY_GravilatticeAlloy>
+                    <MEXY_StandardMatterUnit>20</MEXY_StandardMatterUnit>
+                    <Milira_SunLightFuel>36</Milira_SunLightFuel>
+                    <MEXY_HighEnergyMatterUnit>3</MEXY_HighEnergyMatterUnit>
+                    <ComponentIndustrial>2</ComponentIndustrial>
+                    <ComponentSpacer>1</ComponentSpacer>
+                </editorBuildCostList>
+                <editorRefundList>
+                    <Milira_SplendidSteel>80</Milira_SplendidSteel>
+                    <Milira_SunPlateSteel>10</Milira_SunPlateSteel>
+                    <MEXY_GravilatticeAlloy>9</MEXY_GravilatticeAlloy>
+                    <MEXY_StandardMatterUnit>20</MEXY_StandardMatterUnit>
+                    <Milira_SunLightFuel>36</Milira_SunLightFuel>
+                    <MEXY_HighEnergyMatterUnit>3</MEXY_HighEnergyMatterUnit>
+                    <ComponentIndustrial>2</ComponentIndustrial>
+                    <ComponentSpacer>1</ComponentSpacer>
+                </editorRefundList>
+                <bodyGlowTexPath>MiliraExpandedXY/Drone/DroneMatC3G</bodyGlowTexPath>
+                <bodyGlowAlpha>0.8</bodyGlowAlpha>
+                <bodyGlowScale>1.02</bodyGlowScale>
+                <droneColor>(1, 0.1960784, 0.1019608, 1)</droneColor>
+                <autoPierceBladeHeadPivot>0,0,0.75</autoPierceBladeHeadPivot>
+                <autoPierceBladeHeadDrawSize>2.5,7</autoPierceBladeHeadDrawSize>
+                <combatEfficiency>2</combatEfficiency>
+                <upgradePowerCostMultiplier>0.4</upgradePowerCostMultiplier>
+                <energyConsumptionMultiplier>2</energyConsumptionMultiplier>
+                <executeModuleOptimizationSlots>3</executeModuleOptimizationSlots>
+                <decisionOptimizationSlots>5</decisionOptimizationSlots>
+                <jetFlameTexPath>MiliraExpandedXY/Effect/drone/jetflamebasered</jetFlameTexPath>
+                <jetMainDrawSize>2.5,2.5</jetMainDrawSize>
+                <jetRcsDrawSize>1,1.5</jetRcsDrawSize>
+                <jetMainPixelPosition>256,438</jetMainPixelPosition>
+                <muzzlePixelPosition>256,-20</muzzlePixelPosition>
+                <muzzleFlashAlpha>1</muzzleFlashAlpha>
+                <muzzleFlashScaleMultiplier>1.2,1.5</muzzleFlashScaleMultiplier>
+                <jetRcsLeftFrontPixelPosition>200,100</jetRcsLeftFrontPixelPosition>
+                <jetRcsRightFrontPixelPosition>312,100</jetRcsRightFrontPixelPosition>
+                <jetRcsLeftRearPixelPosition>200,400</jetRcsLeftRearPixelPosition>
+                <jetRcsRightRearPixelPosition>312,400</jetRcsRightRearPixelPosition>
+                <jetMainTrailTailColor>(1, 0.16, 0.08, 1)</jetMainTrailTailColor>
+                <jetMainTrailHeadColor>(1, 0.72, 0.65, 1)</jetMainTrailHeadColor>
+                <defaultInstalledExecuteModuleIds />
+                <decisionUnits />
+            </li>
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_DemoDroneBase">
+        <defName>MEXY_DemoDrone_Platform_100_1_2_Def</defName>
+        <label>Gravity I</label>
+        <description>Configurable drone platform with 0.835683 combat efficiency, 1.308837 upgrade energy cost multiplier, 2 execute module optimization slots, and 2 decision optimization slots.</description>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Drone/DroneMatB1</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.35,1.35</drawSize>
+        </graphicData>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="MiliraExpandedXY.Drone.Demo.CompProperties_DemoDroneRuntime">
+                <allowEditorDroneListAdd>true</allowEditorDroneListAdd>
+                <ownerFormationInnerPriority>300</ownerFormationInnerPriority>
+                <editorBuildCostList>
+                    <Milira_SplendidSteel>10</Milira_SplendidSteel>
+                    <MEXY_GravilatticeAlloy>2</MEXY_GravilatticeAlloy>
+                    <MEXY_StandardMatterUnit>10</MEXY_StandardMatterUnit>
+                </editorBuildCostList>
+                <editorRefundList>
+                    <Milira_SplendidSteel>10</Milira_SplendidSteel>
+                    <MEXY_GravilatticeAlloy>2</MEXY_GravilatticeAlloy>
+                    <MEXY_StandardMatterUnit>10</MEXY_StandardMatterUnit>
+                </editorRefundList>
+                <bodyGlowTexPath>MiliraExpandedXY/Drone/DroneMatB1G</bodyGlowTexPath>
+                <bodyGlowAlpha>0.32</bodyGlowAlpha>
+                <bodyGlowScale>1.02</bodyGlowScale>
+                <droneColor>(0.1960784, 1, 1, 1)</droneColor>
+                <autoPierceBladeHeadPivot>0,0,0.85</autoPierceBladeHeadPivot>
+                <autoPierceBladeHeadDrawSize>1.75,7</autoPierceBladeHeadDrawSize>
+                <combatEfficiency>0.25</combatEfficiency>
+                <upgradePowerCostMultiplier>1</upgradePowerCostMultiplier>
+                <executeModuleOptimizationSlots>2</executeModuleOptimizationSlots>
+                <decisionOptimizationSlots>2</decisionOptimizationSlots>
+                <jetFlameTexPath>MiliraExpandedXY/Effect/drone/jetflamebaseblue</jetFlameTexPath>
+                <jetMainDrawSize>1.2,1.68</jetMainDrawSize>
+                <jetRcsDrawSize>1,1</jetRcsDrawSize>
+                <jetMainPixelPosition>256,358</jetMainPixelPosition>
+                <muzzlePixelPosition>256,130</muzzlePixelPosition>
+                <muzzleFlashAlpha>1</muzzleFlashAlpha>
+                <muzzleFlashScaleMultiplier>0.8,1.1</muzzleFlashScaleMultiplier>
+                <jetRcsLeftFrontPixelPosition>230,200</jetRcsLeftFrontPixelPosition>
+                <jetRcsRightFrontPixelPosition>282,200</jetRcsRightFrontPixelPosition>
+                <jetRcsLeftRearPixelPosition>220,355</jetRcsLeftRearPixelPosition>
+                <jetRcsRightRearPixelPosition>292,355</jetRcsRightRearPixelPosition>
+                <jetMainTrailTailColor>(0.08, 0.65, 1, 1)</jetMainTrailTailColor>
+                <jetMainTrailHeadColor>(0.65, 0.98, 1, 1)</jetMainTrailHeadColor>
+                <defaultInstalledExecuteModuleIds />
+                <decisionUnits />
+            </li>
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_DemoDroneBase">
+        <defName>MEXY_DemoDrone_Platform_150_2_3_Def</defName>
+        <label>Gravity II</label>
+        <description>Configurable drone platform with 1.067082 combat efficiency, 0.907270 upgrade energy cost multiplier, 2 execute module optimization slots, and 3 decision optimization slots.</description>
+        <researchPrerequisites>
+            <li>MEXY_MindThread</li>
+        </researchPrerequisites>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Drone/DroneMatB2</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.35,1.35</drawSize>
+        </graphicData>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="MiliraExpandedXY.Drone.Demo.CompProperties_DemoDroneRuntime">
+                <allowEditorDroneListAdd>true</allowEditorDroneListAdd>
+                <ownerFormationInnerPriority>200</ownerFormationInnerPriority>
+                <editorBuildCostList>
+                    <Milira_SplendidSteel>20</Milira_SplendidSteel>
+                    <MEXY_GravilatticeAlloy>7</MEXY_GravilatticeAlloy>
+                    <MEXY_StandardMatterUnit>25</MEXY_StandardMatterUnit>
+                    <MEXY_PsycholuxCrystal>1</MEXY_PsycholuxCrystal>
+                    <ComponentIndustrial>2</ComponentIndustrial>
+                </editorBuildCostList>
+                <editorRefundList>
+                    <Milira_SplendidSteel>20</Milira_SplendidSteel>
+                    <MEXY_GravilatticeAlloy>7</MEXY_GravilatticeAlloy>
+                    <MEXY_StandardMatterUnit>25</MEXY_StandardMatterUnit>
+                    <MEXY_PsycholuxCrystal>1</MEXY_PsycholuxCrystal>
+                    <ComponentIndustrial>2</ComponentIndustrial>
+                </editorRefundList>
+                <bodyGlowTexPath>MiliraExpandedXY/Drone/DroneMatB2G</bodyGlowTexPath>
+                <bodyGlowAlpha>0.32</bodyGlowAlpha>
+                <bodyGlowScale>1.02</bodyGlowScale>
+                <droneColor>(0.1960784, 1, 1, 1)</droneColor>
+                <autoPierceBladeHeadPivot>0,0,0.75</autoPierceBladeHeadPivot>
+                <autoPierceBladeHeadDrawSize>2.05,7</autoPierceBladeHeadDrawSize>
+                <combatEfficiency>0.6</combatEfficiency>
+                <upgradePowerCostMultiplier>0.8</upgradePowerCostMultiplier>
+                <executeModuleOptimizationSlots>2</executeModuleOptimizationSlots>
+                <decisionOptimizationSlots>3</decisionOptimizationSlots>
+                <jetFlameTexPath>MiliraExpandedXY/Effect/drone/jetflamebaseblue</jetFlameTexPath>
+                <jetMainDrawSize>1.7,2.1</jetMainDrawSize>
+                <jetRcsDrawSize>1,1.25</jetRcsDrawSize>
+                <jetMainPixelPosition>256,400</jetMainPixelPosition>
+                <muzzlePixelPosition>256,135</muzzlePixelPosition>
+                <muzzleFlashAlpha>1</muzzleFlashAlpha>
+                <muzzleFlashScaleMultiplier>1.1,1.4</muzzleFlashScaleMultiplier>
+                <jetRcsLeftFrontPixelPosition>220,220</jetRcsLeftFrontPixelPosition>
+                <jetRcsRightFrontPixelPosition>292,220</jetRcsRightFrontPixelPosition>
+                <jetRcsLeftRearPixelPosition>220,355</jetRcsLeftRearPixelPosition>
+                <jetRcsRightRearPixelPosition>292,355</jetRcsRightRearPixelPosition>
+                <jetMainTrailTailColor>(0.08, 0.65, 1, 1)</jetMainTrailTailColor>
+                <jetMainTrailHeadColor>(0.65, 0.98, 1, 1)</jetMainTrailHeadColor>
+                <defaultInstalledExecuteModuleIds />
+                <decisionUnits />
+            </li>
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="MEXY_DemoDroneBase">
+        <defName>MEXY_DemoDrone_Platform_200_3_5_Def</defName>
+        <label>Gravity III</label>
+        <description>Configurable drone platform with 1.259808 combat efficiency, 0.707118 upgrade energy cost multiplier, 3 execute module optimization slots, and 5 decision optimization slots.</description>
+        <researchPrerequisites>
+            <li>MEXY_AdvancedMentalProjection</li>
+        </researchPrerequisites>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Drone/DroneMatB3</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.35,1.35</drawSize>
+        </graphicData>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="MiliraExpandedXY.Drone.Demo.CompProperties_DemoDroneRuntime">
+                <allowEditorDroneListAdd>true</allowEditorDroneListAdd>
+                <ownerFormationInnerPriority>100</ownerFormationInnerPriority>
+                <editorBuildCostList>
+                    <Milira_SplendidSteel>30</Milira_SplendidSteel>
+                    <MEXY_GravilatticeAlloy>12</MEXY_GravilatticeAlloy>
+                    <MEXY_StandardMatterUnit>35</MEXY_StandardMatterUnit>
+                    <MEXY_HighEnergyMatterUnit>2</MEXY_HighEnergyMatterUnit>
+                    <MEXY_PsycholuxCrystal>2</MEXY_PsycholuxCrystal>
+                    <ComponentSpacer>1</ComponentSpacer>
+                </editorBuildCostList>
+                <editorRefundList>
+                    <Milira_SplendidSteel>30</Milira_SplendidSteel>
+                    <MEXY_GravilatticeAlloy>12</MEXY_GravilatticeAlloy>
+                    <MEXY_StandardMatterUnit>35</MEXY_StandardMatterUnit>
+                    <MEXY_HighEnergyMatterUnit>2</MEXY_HighEnergyMatterUnit>
+                    <MEXY_PsycholuxCrystal>2</MEXY_PsycholuxCrystal>
+                    <ComponentSpacer>1</ComponentSpacer>
+                </editorRefundList>
+                <bodyGlowTexPath>MiliraExpandedXY/Drone/DroneMatB3G</bodyGlowTexPath>
+                <bodyGlowAlpha>0.32</bodyGlowAlpha>
+                <bodyGlowScale>1.02</bodyGlowScale>
+                <droneColor>(0.1960784, 1, 1, 1)</droneColor>
+                <autoPierceBladeHeadPivot>0,0,0.7</autoPierceBladeHeadPivot>
+                <autoPierceBladeHeadDrawSize>2.5,7</autoPierceBladeHeadDrawSize>
+                <combatEfficiency>1.15</combatEfficiency>
+                <upgradePowerCostMultiplier>0.7</upgradePowerCostMultiplier>
+                <executeModuleOptimizationSlots>3</executeModuleOptimizationSlots>
+                <decisionOptimizationSlots>5</decisionOptimizationSlots>
+                <jetFlameTexPath>MiliraExpandedXY/Effect/drone/jetflamebaseblue</jetFlameTexPath>
+                <jetMainDrawSize>2.5,2.5</jetMainDrawSize>
+                <jetRcsDrawSize>1,1.5</jetRcsDrawSize>
+                <jetMainPixelPosition>256,412</jetMainPixelPosition>
+                <muzzlePixelPosition>256,0</muzzlePixelPosition>
+                <muzzleFlashAlpha>1</muzzleFlashAlpha>
+                <muzzleFlashScaleMultiplier>1.2,1.5</muzzleFlashScaleMultiplier>
+                <jetRcsLeftFrontPixelPosition>190,110</jetRcsLeftFrontPixelPosition>
+                <jetRcsRightFrontPixelPosition>322,110</jetRcsRightFrontPixelPosition>
+                <jetRcsLeftRearPixelPosition>212,330</jetRcsLeftRearPixelPosition>
+                <jetRcsRightRearPixelPosition>300,330</jetRcsRightRearPixelPosition>
+                <jetMainTrailTailColor>(0.08, 0.65, 1, 1)</jetMainTrailTailColor>
+                <jetMainTrailHeadColor>(0.65, 0.98, 1, 1)</jetMainTrailHeadColor>
+                <defaultInstalledExecuteModuleIds />
+                <decisionUnits />
+            </li>
+        </comps>
+    </ThingDef>
+
+</Defs>
+

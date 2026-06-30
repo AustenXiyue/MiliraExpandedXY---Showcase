@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <MEXY_SolarErosion.label>日焰烧蚀</MEXY_SolarErosion.label>
+    <MEXY_SolarErosion.description>被极端高温态的攻击命中后引发的全身性衰竭和失能。</MEXY_SolarErosion.description>
+
+    <MEXY_NeuroOverload.label>精神过载</MEXY_NeuroOverload.label>
+    <MEXY_NeuroOverload.description>精神系统传导了超出其承受能力的过量能量后引发的短暂精神衰弱。</MEXY_NeuroOverload.description>
+    
+    <MEXY_ResurrectionAftermath.label>复活后遗症</MEXY_ResurrectionAftermath.label>
+    <MEXY_ResurrectionAftermath.description>该生命体被复活后，因精神体和身体的不协调从而导致的短暂精神衰弱。</MEXY_ResurrectionAftermath.description>
+
+    <MEXY_VisualDisruption.label>视觉扰乱</MEXY_VisualDisruption.label>
+    <MEXY_VisualDisruption.description>该生命体的视觉与战斗校准被逐步扰乱，严重时会完全失去视觉能力。</MEXY_VisualDisruption.description>
+
+    <MEXY_MotorSuppression.label>空间失调</MEXY_MotorSuppression.label>
+    <MEXY_MotorSuppression.description>该生命体对周围空间的感知被外部干扰打断并持续扰乱，导致头晕目眩，难以正确协调身体。</MEXY_MotorSuppression.description>
+
+    <MiliraExpandedXY_PreventDeath.label>上界守护</MiliraExpandedXY_PreventDeath.label>
+    <MiliraExpandedXY_PreventDeath.description>智能护盾正在监控意识体和身体状态。</MiliraExpandedXY_PreventDeath.description>
+
+    <MiliraExpandedXY_DeathDenial.label>死亡拒止</MiliraExpandedXY_DeathDenial.label>
+    <MiliraExpandedXY_DeathDenial.description>护盾核心剥离外部结构后转换至虚像体，挂载于意识体上，持续维持意识体的存活并持续修复致命的身体损伤。</MiliraExpandedXY_DeathDenial.description>
+
+    <MEXY_ShieldBoostSequelae.label>谐振余波</MEXY_ShieldBoostSequelae.label>
+    <MEXY_ShieldBoostSequelae.description>在进行了高强度精神共振后，需要一段时间回复精神失调和衰弱。</MEXY_ShieldBoostSequelae.description>
+    
+    <MiliraExpandedXY_RageMelee.label>精神共振-狂热</MiliraExpandedXY_RageMelee.label>
+    <MiliraExpandedXY_RageMelee.description>意识体的精神频率已经和护盾核心同步，外部调频机构如潮汐般引发精神浪涌，过载的压力由护盾承担\n\n持续击杀单位可以延长共振时长，减少护盾过载冷却，并提升攻击速度和移动速度。</MiliraExpandedXY_RageMelee.description>
+    
+    <MiliraExpandedXY_RageRanged.label>精神共振-冷静</MiliraExpandedXY_RageRanged.label>
+    <MiliraExpandedXY_RageRanged.description>意识体的精神频率已经和护盾核心同步，外部调频机构如潮汐般引发精神浪涌，过载的压力由护盾承担\n\n持续击杀单位可以延长共振时长，减少护盾过载冷却，并加快瞄准速度。</MiliraExpandedXY_RageRanged.description>
+    
+    <MiliraExpandedXY_Solringen_Buff.label>太阳之轮-宁静</MiliraExpandedXY_Solringen_Buff.label>
+    <MiliraExpandedXY_Solringen_Buff.description>来自太阳之轮的超级意识体通过温和灵能，提升工作效率并改善精神的运转。</MiliraExpandedXY_Solringen_Buff.description>
+    
+    <MiliraExpandedXY_Solringen_BuffCombat.label>太阳之轮-谐振</MiliraExpandedXY_Solringen_BuffCombat.label>
+    <MiliraExpandedXY_Solringen_BuffCombat.description>来自太阳之轮的超级意识体通过剧烈灵能，强化战斗能力，但会带来一定的负担。</MiliraExpandedXY_Solringen_BuffCombat.description>
+    
+    <MiliraExpandedXY_Solringen_DeBuffCombat.label>太阳之轮-压制</MiliraExpandedXY_Solringen_DeBuffCombat.label>
+    <MiliraExpandedXY_Solringen_DeBuffCombat.description>来自太阳之轮的超级意识体对所有敌对的单位的意识体进行压制。</MiliraExpandedXY_Solringen_DeBuffCombat.description>
+    
+    <MEXY_ScytheMark.label>死兆印记</MEXY_ScytheMark.label>
+    <MEXY_ScytheMark.description>精神体被战镰撕出了缺口，后续受到的精神伤害会更加致命。</MEXY_ScytheMark.description>
+    <MEXY_DeathOmen.label>死兆将至</MEXY_DeathOmen.label>
+    <MEXY_DeathOmen.description>致命的死兆正在目标的精神场中积攒。当死兆彻底降临时，死亡会立刻到来。</MEXY_DeathOmen.description>
+    
+    <MEXY_BladeII_PreventMove.label>移动禁锢</MEXY_BladeII_PreventMove.label>
+    <MEXY_BladeII_PreventMove.description>精神体在遭到冲击和被动空间转移后，短时间内丧失移动能力。</MEXY_BladeII_PreventMove.description>
+
+    <!-- Crystal Hediffs -->
+    <MEXY_RapidRegeneration.label>超速再生</MEXY_RapidRegeneration.label>
+    <MEXY_RapidRegeneration.description>大量的生命能量融入了该生命体的身体中，在能量耗尽前会以惊人的速度重塑该生命体所受到的一切伤害。</MEXY_RapidRegeneration.description>
+
+    <MEXY_Invincible.label>天界守护</MEXY_Invincible.label>
+    <MEXY_Invincible.description>神谕能量凝聚在该生命体的体表，抵挡一切外来的伤害-在持续时间结束前，该生命体不会受到任何伤害。</MEXY_Invincible.description>
+
+    <MEXY_DamageAbsorber.label>天界守护</MEXY_DamageAbsorber.label>
+    <MEXY_DamageAbsorber.description>神谕能量凝聚在该生命体的体表，抵挡一切外来的伤害-在能量耗尽前，该生命体不会受到任何伤害。</MEXY_DamageAbsorber.description>
+
+    <MEXY_DronePersonalShield.label>无人机个体护盾</MEXY_DronePersonalShield.label>
+    <MEXY_DronePersonalShield.description>由无人机持续维持的个体护盾，会在无人机保持维护距离时拦截来袭伤害。</MEXY_DronePersonalShield.description>
+
+    <MEXY_DronePsychicShroud.label>无人机心灵遮蔽</MEXY_DronePsychicShroud.label>
+    <MEXY_DronePsychicShroud.description>由无人机持续维持的心灵遮蔽，在个体护盾生效期间压制目标的心灵敏感度。</MEXY_DronePsychicShroud.description>
+
+    <MEXY_VitalityRestored.label>活力充盈</MEXY_VitalityRestored.label>
+    <MEXY_VitalityRestored.description>生命能量填补了该生命体一切所需的生理需求，现在该生命体感到活力无穷。</MEXY_VitalityRestored.description>
+
+    <MEXY_MiracleBionic.label>机能涌现</MEXY_MiracleBionic.label>
+    <MEXY_MiracleBionic.description>大量的生命能量注入了该生命体的脏器和免疫系统内，现在该生命体免疫绝大多数外来疾病，并且会以较快的速度对现存的疾病产生免疫。</MEXY_MiracleBionic.description>
+
+    <MEXY_SonicSuppression.label>音爆压制</MEXY_SonicSuppression.label>
+    <MEXY_SonicSuppression.description>共振扰乱压制了听觉、精细操作和灵能稳定性。</MEXY_SonicSuppression.description>
+
+    <MEXY_LongSwordMeleeDodgeSuppression.label>长剑压迫</MEXY_LongSwordMeleeDodgeSuppression.label>
+    <MEXY_LongSwordMeleeDodgeSuppression.description>灵能控制场钉住了目标的行动节奏，使其几乎无法闪避近战攻击。</MEXY_LongSwordMeleeDodgeSuppression.description>
+
+    <MEXY_EssencePodResurrectionComa.label>源质复生恍惚</MEXY_EssencePodResurrectionComa.label>
+    <MEXY_EssencePodResurrectionComa.description>经由源质培育复活后的深度恢复性昏迷。</MEXY_EssencePodResurrectionComa.description>
+
+    <MEXY_SoulAscensionSynchronizer.label>&#28789;&#39746;&#19978;&#34892;&#21516;&#27493;&#35013;&#32622;</MEXY_SoulAscensionSynchronizer.label>
+    <MEXY_SoulAscensionSynchronizer.description>&#28789;&#39746;&#19978;&#34892;&#21516;&#27493;&#35013;&#32622;&#24050;&#26893;&#20837;&#27492;&#29983;&#21629;&#20307;&#65292;&#31283;&#23450;&#20854;&#24847;&#35782;&#24182;&#25552;&#21319;&#25216;&#33021;&#23398;&#20064;&#36895;&#24230;&#12290;</MEXY_SoulAscensionSynchronizer.description>
+
+    <MEXY_GeneOveractivation.label>基因过度活化</MEXY_GeneOveractivation.label>
+    <MEXY_GeneOveractivation.description>该生命体的基因在综合采样后进入过度活化状态。状态持续期间无法再次进行基因采样，且饥饿下降速度提高 25%。</MEXY_GeneOveractivation.description>
+    <MEXY_DroneCarrierHediff.label>共振芯片</MEXY_DroneCarrierHediff.label>
+    <MEXY_DroneCarrierHediff.description>共振芯片已植入此生命体，会将启灵神经等级转化为重力无人机槽位，并使用精神力作为重力无人机能量。其搭载的无人机配置与行为设置可以在米莉拉通用工作台处修改。</MEXY_DroneCarrierHediff.description>
+
+</LanguageData>

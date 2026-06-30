@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: caravan move speed factor -->
+  <MEXY_PsyonicTunerMaxCharge.label>调谐器-最大容量</MEXY_PsyonicTunerMaxCharge.label>
+  <!-- EN: the speed factor of this creature provide in caravan. -->
+  <MEXY_PsyonicTunerMaxCharge.description>调谐器能够存储的最大容量</MEXY_PsyonicTunerMaxCharge.description>
+  
+  <!-- EN: field force resistance -->
+  <MEXY_PsyonicTunerChargeRate.label>调谐器-充能速率</MEXY_PsyonicTunerChargeRate.label>
+  <!-- EN: This creature's resistance to field force displacement effects. -->
+  <MEXY_PsyonicTunerChargeRate.description>调谐器的充能速度基础乘数</MEXY_PsyonicTunerChargeRate.description>
+  
+  <!-- EN: mech repair speed -->
+  <MEXY_CognitionOverdriveBonus.label>涌浪单元-伤害增幅</MEXY_CognitionOverdriveBonus.label>
+  <!-- EN: A multiplier on how fast this creature can repair mechanoids. -->
+  <MEXY_CognitionOverdriveBonus.description>米莉拉灵能战技额外伤害</MEXY_CognitionOverdriveBonus.description>
+  
+  <!-- EN: projectile armor penetration multiplier -->
+  <MEXY_CognitionOverdriveCost.label>涌浪单元-额外消耗</MEXY_CognitionOverdriveCost.label>
+  <!-- EN: the armor penetration of projectile fired by this creature will multiplied by this factor. -->
+  <MEXY_CognitionOverdriveCost.description>米莉拉灵能战技额外消耗</MEXY_CognitionOverdriveCost.description>
+  
+  <!-- EN: projectile armor penetration multiplier -->
+  <MEXY_MeleeAttackCooldown.label>近战攻击冷却乘数</MEXY_MeleeAttackCooldown.label>
+  <!-- EN: the armor penetration of projectile fired by this creature will multiplied by this factor. -->
+  <MEXY_MeleeAttackCooldown.description>近战攻击后的冷却市场乘数</MEXY_MeleeAttackCooldown.description>
+  
+  <!-- EN: projectile armor penetration multiplier -->
+  <MEXY_MassCarryingMultiplier.label>远行队携带重量乘数</MEXY_MassCarryingMultiplier.label>
+  <!-- EN: the armor penetration of projectile fired by this creature will multiplied by this factor. -->
+  <MEXY_MassCarryingMultiplier.description>在基础携带重量的基础上进行相乘</MEXY_MassCarryingMultiplier.description>
+  
+  <!-- EN: projectile armor penetration multiplier -->
+  <MEXY_MassCarryingIncrease.label>远行队携带重量</MEXY_MassCarryingIncrease.label>
+  <!-- EN: the armor penetration of projectile fired by this creature will multiplied by this factor. -->
+  <MEXY_MassCarryingIncrease.description>影响远行队的基础携带重量能力</MEXY_MassCarryingIncrease.description>
+  
+  <!-- EN: projectile armor penetration multiplier -->
+  <MEXY_EnergyRefillCost.label>调谐器回复花费</MEXY_EnergyRefillCost.label>
+  <!-- EN: the armor penetration of projectile fired by this creature will multiplied by this factor. -->
+  <MEXY_EnergyRefillCost.description>回复该武器充能所消耗的调谐器能量</MEXY_EnergyRefillCost.description>
+  
+</LanguageData>

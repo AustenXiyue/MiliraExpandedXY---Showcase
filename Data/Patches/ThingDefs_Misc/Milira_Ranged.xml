@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThingDef[defName="Milira_PlasmaPistol"]/statBases</xpath>
+        <value>
+            <MEXY_EnergyRefillCost>0.4</MEXY_EnergyRefillCost>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThingDef[defName="Milira_PlasmaRifle"]/statBases</xpath>
+        <value>
+            <MEXY_EnergyRefillCost>0.65</MEXY_EnergyRefillCost>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThingDef[defName="Milira_PlasmaCannon"]/statBases</xpath>
+        <value>
+            <MEXY_EnergyRefillCost>12</MEXY_EnergyRefillCost>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThingDef[defName="Milira_PlasmaMG"]/statBases</xpath>
+        <value>
+            <MEXY_EnergyRefillCost>0.125</MEXY_EnergyRefillCost>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThingDef[defName="Milira_PlasmaPulseSniperRifle"]/statBases</xpath>
+        <value>
+            <MEXY_EnergyRefillCost>6</MEXY_EnergyRefillCost>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThingDef[defName="Milian_ParticleSMG"]/statBases</xpath>
+        <value>
+            <MEXY_EnergyRefillCost>3</MEXY_EnergyRefillCost>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThingDef[defName="Milian_ParticleDiffusionBlaster"]/statBases</xpath>
+        <value>
+            <MEXY_EnergyRefillCost>0.17</MEXY_EnergyRefillCost>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThingDef[defName="Milian_ParticleLMG"]/statBases</xpath>
+        <value>
+            <MEXY_EnergyRefillCost>0.135</MEXY_EnergyRefillCost>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThingDef[defName="Milian_ParticleLongRangeSniper"]/statBases</xpath>
+        <value>
+            <MEXY_EnergyRefillCost>3</MEXY_EnergyRefillCost>
+        </value>
+    </Operation>
+
+</Patch>

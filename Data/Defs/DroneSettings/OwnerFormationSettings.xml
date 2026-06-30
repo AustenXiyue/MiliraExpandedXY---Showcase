@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <MiliraExpandedXY.Drone.Decision.Tactics.Sessions.OwnerFormationSettingsDef>
+    <defName>MEXY_OwnerFormationSettings_Default</defName>
+    <label>owner formation settings</label>
+
+    <innerXOffset>0.75</innerXOffset>
+    <innerZOffset>0</innerZOffset>
+    <middleXOffset>1</middleXOffset>
+    <middleZOffset>1</middleZOffset>
+    <outerXOffset>1.75</outerXOffset>
+    <outerZOffset>0.5</outerZOffset>
+    <extraStartXOffset>2.5</extraStartXOffset>
+    <extraXStep>0.75</extraXStep>
+    <extraZOffsetA>1</extraZOffsetA>
+    <extraZOffsetB>0.5</extraZOffsetB>
+    <sideYawOffsetDeg>15</sideYawOffsetDeg>
+  </MiliraExpandedXY.Drone.Decision.Tactics.Sessions.OwnerFormationSettingsDef>
+
+</Defs>

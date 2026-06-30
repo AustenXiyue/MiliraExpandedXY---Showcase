@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+    <defName>MEXY_DroneTacticEditor_MaintainOwnerInvisibility</defName>
+    <label>Maintain Owner Invisibility</label>
+    <tacticId>MaintainOwnerInvisibility</tacticId>
+    <computingUnitCost>1</computingUnitCost>
+    <fields>
+      <li>
+        <key>tactic.ownerInvisibility.refreshIntervalTicks</key>
+        <label>Refresh Interval Ticks</label>
+        <fieldType>Int</fieldType>
+        <defaultValue>30</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>99999</maxValue>
+      </li>
+      <li>
+        <key>tactic.ownerInvisibility.hediffLifetimeTicks</key>
+        <label>Invisibility Lifetime Ticks</label>
+        <fieldType>Int</fieldType>
+        <defaultValue>120</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>99999</maxValue>
+      </li>
+      <li>
+        <key>tactic.ownerInvisibility.maxRefreshDistanceCells</key>
+        <label>Max Refresh Distance</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>2.2</defaultValue>
+        <minValue>0.1</minValue>
+        <maxValue>999</maxValue>
+      </li>
+    </fields>
+  </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+</Defs>

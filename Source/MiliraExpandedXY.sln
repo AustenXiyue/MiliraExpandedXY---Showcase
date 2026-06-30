@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiliraExpandedXY", "MiliraExpandedXY\MiliraExpandedXY.csproj", "{199023F3-2027-4F27-8C32-2EA50A4C22DD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiliraExpandedXYCE", "MiliraExpandedXYCE\MiliraExpandedXYCE.csproj", "{DB1DEB4F-2277-41BA-B577-480BDB26AAE8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{199023F3-2027-4F27-8C32-2EA50A4C22DD}.Debug|Any CPU.ActiveCfg = Release|Any CPU
+		{199023F3-2027-4F27-8C32-2EA50A4C22DD}.Debug|Any CPU.Build.0 = Release|Any CPU
+		{199023F3-2027-4F27-8C32-2EA50A4C22DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{199023F3-2027-4F27-8C32-2EA50A4C22DD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DB1DEB4F-2277-41BA-B577-480BDB26AAE8}.Debug|Any CPU.ActiveCfg = Release|Any CPU
+		{DB1DEB4F-2277-41BA-B577-480BDB26AAE8}.Debug|Any CPU.Build.0 = Release|Any CPU
+		{DB1DEB4F-2277-41BA-B577-480BDB26AAE8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB1DEB4F-2277-41BA-B577-480BDB26AAE8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

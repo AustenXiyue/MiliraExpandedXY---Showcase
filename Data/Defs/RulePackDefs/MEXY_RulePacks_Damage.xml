@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!-->星核坍缩<-->
+    <RulePackDef>
+        <defName>MEXY_Damage_StarCoreExplosion</defName>
+        <rulePack>
+            <rulesStrings>
+                <li>damaged_past->shredded</li>         
+                <!-- 被撕碎 -->
+                <li>damaged_past->charred</li>               
+                <!-- 被炭化 -->
+                <li>damaged_past->melted</li>                
+                <!-- 被熔化 -->
+
+                <!-- 摧毁描述（彻底毁灭） -->
+                <li>destroyed_past(p=4)->vaporized</li>      
+                <!-- 被汽化 -->
+                <li>destroyed_past(p=3)->incinerated</li>    
+                <!-- 被焚毁 -->
+                <li>destroyed_past->disintegrated</li>       
+                <!-- 被分解/解体 -->
+                <li>destroyed_past->obliterated</li>         
+                <!-- 被彻底摧毁 -->
+            </rulesStrings>
+        </rulePack>
+    </RulePackDef>
+    <!-->原核共振<-->
+    <RulePackDef>
+        <defName>Damage_AtomicResonance</defName>
+        <rulePack>
+            <rulesStrings>
+                <!-- 伤害描述（受影响后） -->
+                <li>damaged_past(p=3)->resonated violently</li>     
+                <!-- 发生剧烈共振 -->
+                <li>damaged_past(p=3)->shuddered</li>               
+                <!-- 剧烈震颤 -->
+                <li>damaged_past->fractured</li>                    
+                <!-- 出现裂痕 -->
+                <li>damaged_past->destabilized</li>                 
+                <!-- 被干扰稳定性 -->
+                <li>damaged_past->compromised structurally</li>     
+                <!-- 结构被破坏 -->
+
+                <!-- 摧毁描述（完全瓦解） -->
+                <li>destroyed_past(p=4)->collapsed at the atomic level</li>  
+                <!-- 原子级崩塌 -->
+                <li>destroyed_past(p=4)->atomized through resonance</li>     
+                <!-- 被共振汽化为原子 -->
+                <li>destroyed_past->disassembled molecularly</li>            
+                <!-- 分解为分子 -->
+                <li>destroyed_past->disrupted beyond recovery</li>           
+                <!-- 无法修复的破坏 -->
+                <li>destroyed_past->reduced to particulate matter</li>       
+                <!-- 还原为微粒物质 -->
+            </rulesStrings>
+        </rulePack>
+    </RulePackDef>
+
+</Defs>

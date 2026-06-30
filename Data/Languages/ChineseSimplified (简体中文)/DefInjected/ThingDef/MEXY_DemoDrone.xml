@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <MEXY_DemoDrone_Platform_150_1_2_Def.label>质量I型</MEXY_DemoDrone_Platform_150_1_2_Def.label>
+  <MEXY_DemoDrone_Platform_200_2_3_Def.label>质量II型</MEXY_DemoDrone_Platform_200_2_3_Def.label>
+  <MEXY_DemoDrone_Platform_300_3_5_Def.label>质量III型</MEXY_DemoDrone_Platform_300_3_5_Def.label>
+
+  <MEXY_DemoDrone_Vector_150_1_2_Def.label>矢量I型</MEXY_DemoDrone_Vector_150_1_2_Def.label>
+  <MEXY_DemoDrone_Vector_200_2_3_Def.label>矢量II型</MEXY_DemoDrone_Vector_200_2_3_Def.label>
+  <MEXY_DemoDrone_Vector_300_3_5_Def.label>矢量III型</MEXY_DemoDrone_Vector_300_3_5_Def.label>
+
+  <MEXY_DemoDrone_Platform_100_1_2_Def.label>重力I型</MEXY_DemoDrone_Platform_100_1_2_Def.label>
+  <MEXY_DemoDrone_Platform_150_2_3_Def.label>重力II型</MEXY_DemoDrone_Platform_150_2_3_Def.label>
+  <MEXY_DemoDrone_Platform_200_3_5_Def.label>重力III型</MEXY_DemoDrone_Platform_200_3_5_Def.label>
+
+</LanguageData>

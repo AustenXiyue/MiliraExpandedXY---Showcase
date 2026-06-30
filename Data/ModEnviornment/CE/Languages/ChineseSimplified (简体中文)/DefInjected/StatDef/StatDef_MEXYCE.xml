@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  
+  <MEXY_CarryWeightConvertToBulk.label>负重与体积转换比</MEXY_CarryWeightConvertToBulk.label>
+  
+  <MEXY_CarryWeightConvertToBulk.description>按比例将可携带的重量容量转换为可携带的体积容量</MEXY_CarryWeightConvertToBulk.description>
+  
+</LanguageData>

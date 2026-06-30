@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <MEXY_PsyonicTuner>Psionic Tuner</MEXY_PsyonicTuner>
+    <MEXY_SmartShieldCore>Smart Shield</MEXY_SmartShieldCore>
+    <MEXY_WeaponCharge>Weapon Charge</MEXY_WeaponCharge>
+  
+    <MEXY_Default_Tag>Default</MEXY_Default_Tag>
+    <MEXY_NormalMode_Label>Normal Mode</MEXY_NormalMode_Label>
+    <MEXY_RiftEdge_Pierce_Tag>Pierce</MEXY_RiftEdge_Pierce_Tag>
+    <MEXY_RiftEdge_Pierce_Label>Pierce Mode</MEXY_RiftEdge_Pierce_Label>
+    <MEXY_RiftEdge_Blade_Tag>Blade</MEXY_RiftEdge_Blade_Tag>
+    <MEXY_RiftEdge_Blade_Label>Blade Mode</MEXY_RiftEdge_Blade_Label>
+    <MEXY_RiftEdge_Decay_Tag>Decay</MEXY_RiftEdge_Decay_Tag>
+    <MEXY_RiftEdge_Decay_Label>Waste Energy Mode</MEXY_RiftEdge_Decay_Label>
+    <MEXY_ConcentratePower_Tag>AP</MEXY_ConcentratePower_Tag>
+    <MEXY_ConcentratePower_Label>Focused Mode</MEXY_ConcentratePower_Label>
+    <MEXY_ExplosionBullet_Tag>Burst</MEXY_ExplosionBullet_Tag>
+    <MEXY_ExplosionBullet_Label>Explosive Mode</MEXY_ExplosionBullet_Label>
+    <MEXY_StromShot_Tag>Rapid</MEXY_StromShot_Tag>
+    <MEXY_StromShot_Label>Suppression Mode</MEXY_StromShot_Label>
+    <MEXY_RailStrike_Tag>Rail</MEXY_RailStrike_Tag>
+    <MEXY_RailStrike_Label>Orbital Strike Mode</MEXY_RailStrike_Label>
+    <MEXY_FoldedSpace_Normal_Tag>Trail</MEXY_FoldedSpace_Normal_Tag>
+    <MEXY_FoldedSpace_Normal_Label>Gravity Trail Mode</MEXY_FoldedSpace_Normal_Label>
+    <MEXY_FoldedSpace_Focused_Tag>Focus</MEXY_FoldedSpace_Focused_Tag>
+    <MEXY_FoldedSpace_Focused_Label>Focused Round Mode</MEXY_FoldedSpace_Focused_Label>
+    <MEXY_FoldedSpace_Programmed_Tag>Map</MEXY_FoldedSpace_Programmed_Tag>
+    <MEXY_FoldedSpace_Programmed_Label>Programmed Impedance Mode</MEXY_FoldedSpace_Programmed_Label>
+    <MEXY_PsiTuner_Term_Charge>Charge</MEXY_PsiTuner_Term_Charge>
+    <MEXY_PsiTuner_Term_Restore>Restore</MEXY_PsiTuner_Term_Restore>
+    <MEXY_PsiTuner_Term_Cleanse>Cleanse</MEXY_PsiTuner_Term_Cleanse>
+    <MEXY_PsiTuner_Term_Greater>Above</MEXY_PsiTuner_Term_Greater>
+    <MEXY_PsiTuner_Term_Lower>Below</MEXY_PsiTuner_Term_Lower>
+    <MEXY_PsiTuner_Term_Ready>Ready</MEXY_PsiTuner_Term_Ready>
+    <MEXY_PsiTuner_Term_Cooldown>Cooling Down</MEXY_PsiTuner_Term_Cooldown>
+    <MEXY_PsiTuner_Term_Boosting>Overclocking</MEXY_PsiTuner_Term_Boosting>
+    <MEXY_PsiTuner_Term_NeuroLink>Psionic Resonance Active</MEXY_PsiTuner_Term_NeuroLink>
+    <MEXY_PsiTuner_Term_Seconds>seconds</MEXY_PsiTuner_Term_Seconds>
+    <MEXY_SharedCharge_NotEnough>Insufficient Charge</MEXY_SharedCharge_NotEnough>
+    <MEXY_Resurrection_InvalidTarget>Cannot target mechanoids or hostile units</MEXY_Resurrection_InvalidTarget>
+    <MEXY_PsiTuner_ThresHold_Des>
+<![CDATA[<b>Tuner · {0}{1}</b>
+The conversion ratio between {0} and tuner charge is <b>1:{2}</b>.
+
+<b>Left Click:</b>
+Set "{0}{1} threshold". When the wearer's {0} {3} this threshold, the tuner will automatically consume charge to {1} {0} until reaching the set target.
+
+<b>Right Click:</b>
+When enabled, the tuner continuously consumes charge to {1} {0} and maintain it at {4}.
+        ]]>
+    </MEXY_PsiTuner_ThresHold_Des>
+    <MEXY_PsiTuner_ChargeBar_Des>
+<![CDATA[<b>{0} · {1}</b>
+Restores <b>{2}</b> charge points per second.
+        ]]>
+    </MEXY_PsiTuner_ChargeBar_Des>
+    <MEXY_WeaponMode_Des>
+<![CDATA[<b>Weapon Mode</b>
+Left click to select weapon mode.
+        ]]>
+    </MEXY_WeaponMode_Des>
+    <MEXY_PsiTuner_ShieldBoost_Des>
+<![CDATA[<b>Shield Overclock</b>
+Current Status: {0}
+Overclock Time Remaining: {1}
+Cooldown Time Remaining: {2} seconds
+Left click to select shield overclock mode.
+
+<b>Basic Mode</b>
+When activated, shield capacity doubles and immediately restores to full shield value. After the overclock period ends, the shield enters a cooldown period where capacity is 10% of default and recovery speed is reduced to 10%.
+Basic Overclock Duration: {3} seconds
+Basic Cooldown Duration: {4} seconds
+
+<b>Psionic Overload</b>
+When activated, shield capacity doubles and immediately restores to full shield value. Additionally, the smart shield links to the wearer's psyche, synchronizing the wearer's psyche for overload. The wearer can extend the duration of psionic overload and shield overclock by continuously killing units, and can also reduce the cooldown time after overclock ends.
+        ]]>
+    </MEXY_PsiTuner_ShieldBoost_Des>
+
+  <!-- Teleport Gizmo -->
+  <MEXY_TeleportPawn>Teleport Pawn</MEXY_TeleportPawn>
+  <MEXY_TeleportPawn_Desc>Select a friendly pawn to teleport along with nearby items within 2 tiles. Costs {0} charges.</MEXY_TeleportPawn_Desc>
+  <MEXY_TeleportStarted>Preparing to teleport {PAWN} to {DESTINATION}...</MEXY_TeleportStarted>
+
+  <!-- Guardshield Gizmo -->
+  <MEXY_PlaceGuardshield>Place Guardshield</MEXY_PlaceGuardshield>
+  <MEXY_PlaceGuardshield_Desc>Place a protective guardshield at the target location. The shield intercepts projectiles within a 4.9 tile radius for 15 seconds. Costs {0} charges.</MEXY_PlaceGuardshield_Desc>
+  <MEXY_GuardshieldPlacement_Started>Preparing to place guardshield at {DESTINATION}...</MEXY_GuardshieldPlacement_Started>
+  <MEXY_GuardshieldPlacement_Success>Guardshield successfully placed at {DESTINATION}.</MEXY_GuardshieldPlacement_Success>
+  <MEXY_GuardshieldPlacement_Failed_InvalidLocation>Cannot place guardshield: invalid location.</MEXY_GuardshieldPlacement_Failed_InvalidLocation>
+  <MEXY_GuardshieldPlacement_Failed_AlreadyExists>Cannot place guardshield: another guardshield already exists at this location.</MEXY_GuardshieldPlacement_Failed_AlreadyExists>
+  <MEXY_GuardshieldPlacement_Failed_Blocked>Cannot place guardshield: location is blocked by a building.</MEXY_GuardshieldPlacement_Failed_Blocked>
+  <MEXY_GuardshieldPlacement_Failed_Generic>Failed to place guardshield.</MEXY_GuardshieldPlacement_Failed_Generic>
+
+  <!-- Damage Absorber Gizmo -->
+  <MEXY_GrantDamageAbsorber>Grant Shield</MEXY_GrantDamageAbsorber>
+  <MEXY_GrantDamageAbsorber_Desc>Grant a damage absorber shield to a friendly pawn. The shield can absorb {1} damage before being depleted. Costs {0} charges.</MEXY_GrantDamageAbsorber_Desc>
+  <MEXY_DamageAbsorber_Started>Preparing to grant shield to {0} ({1} damage absorption)...</MEXY_DamageAbsorber_Started>
+  <MEXY_DamageAbsorber_Success>Shield successfully granted to {0} (can absorb {1} damage).</MEXY_DamageAbsorber_Success>
+  <MEXY_DamageAbsorber_Failed_Generic>Failed to grant shield.</MEXY_DamageAbsorber_Failed_Generic>
+
+  <!-- Eidolon Sigil Regeneration Gizmo -->
+  <MEXY_EidolonSigil_Regeneration>Grant Regeneration</MEXY_EidolonSigil_Regeneration>
+  <MEXY_EidolonSigil_Regeneration_Desc>Grant rapid regeneration to a friendly pawn. The pawn will rapidly heal {1} HP worth of injuries over time. Costs {0} charges.</MEXY_EidolonSigil_Regeneration_Desc>
+  <MEXY_EidolonSigil_RegenerationGranted>Rapid regeneration granted to {0} ({1} HP healing capacity).</MEXY_EidolonSigil_RegenerationGranted>
+
+  <!-- Eidolon Sigil Bandage Wounds Gizmo -->
+  <MEXY_EidolonSigil_BandageWounds>Bandage Wounds</MEXY_EidolonSigil_BandageWounds>
+  <MEXY_EidolonSigil_BandageWounds_Desc>Remotely tend to all wounds of a friendly pawn with medical quality ranging from {1} to {2}. Costs {0} charges.</MEXY_EidolonSigil_BandageWounds_Desc>
+  <MEXY_EidolonSigil_WoundsBandaged>{1} wounds on {0} have been tended with quality ranging from {2} to {3}.</MEXY_EidolonSigil_WoundsBandaged>
+  <MEXY_EidolonSigil_NoWoundsToTend>{0} has no wounds that require tending.</MEXY_EidolonSigil_NoWoundsToTend>
+
+  <!-- Eidolon Sigil Restore Vitality Gizmo -->
+  <MEXY_EidolonSigil_RestoreVitality>Restore Vitality</MEXY_EidolonSigil_RestoreVitality>
+  <MEXY_EidolonSigil_RestoreVitality_Desc>Completely restore a friendly pawn's hunger and sleep, and grant a +{1} mood bonus lasting {2} hours. Costs {0} charges.</MEXY_EidolonSigil_RestoreVitality_Desc>
+  <MEXY_EidolonSigil_VitalityRestored>{0}'s vitality has been fully restored, granting +{1} mood for {2} hours.</MEXY_EidolonSigil_VitalityRestored>
+
+  <!-- Eidolon Sigil Accelerate Crops Gizmo -->
+  <MEXY_EidolonSigil_AccelerateCrops>Accelerate Crops</MEXY_EidolonSigil_AccelerateCrops>
+  <MEXY_EidolonSigil_AccelerateCrops_Desc>Accelerate crop growth in a {1}-tile radius. Distributes {2} days of growth among all crops in the area. Costs {0} charges.</MEXY_EidolonSigil_AccelerateCrops_Desc>
+  <MEXY_EidolonSigil_CropsAccelerated>Accelerated {0} crops with {1} total days of growth (avg. {2} days per crop).</MEXY_EidolonSigil_CropsAccelerated>
+  <MEXY_EidolonSigil_NoCropsInArea>No crops found in the target area.</MEXY_EidolonSigil_NoCropsInArea>
+
+  <!-- Resurrect Gizmo -->
+  <MEXY_OracleAmulet_Resurrect>Resurrect</MEXY_OracleAmulet_Resurrect>
+  <MEXY_OracleAmulet_Resurrect_Desc>Resurrect a deceased friendly unit, pulling their soul back from death. The resurrected unit will have temporary weakness. Costs {0} charges.</MEXY_OracleAmulet_Resurrect_Desc>
+  <MEXY_ResurrectStarted>Preparing to resurrect {PAWN}...</MEXY_ResurrectStarted>
+  <MEXY_ResurrectSuccess>{0} has been successfully resurrected.</MEXY_ResurrectSuccess>
+  <MEXY_ResurrectFailed_Generic>Resurrection failed.</MEXY_ResurrectFailed_Generic>
+
+  <!-- Miracle Enhancement Surgery -->
+  <MEXY_MiracleBionicSurgery_Success>Miracle enhancement surgery completed successfully. The patient now has enhanced biological functions for 15 days.</MEXY_MiracleBionicSurgery_Success>
+  
+  <!-- Super Regeneration Surgery -->
+  <MEXY_SuperRegenerationSurgery_Success>Super regeneration surgery completed successfully. The patient now has extraordinary healing capacity of 1000 points.</MEXY_SuperRegenerationSurgery_Success>
+  
+  <!-- Chronic Disease Cure Surgery -->
+  <MEXY_ChronicDiseaseCureSurgery_Success>{0} has successfully cured {1}'s chronic diseases: {2}.</MEXY_ChronicDiseaseCureSurgery_Success>
+  <MEXY_ChronicDiseaseCureSurgery_NoChronicDiseases>{0} has no chronic diseases to cure.</MEXY_ChronicDiseaseCureSurgery_NoChronicDiseases>
+
+  <!-- Miracle Comprehensive Cure Surgery -->
+  <MEXY_MiracleCure_CuredCrumbledMind>Successfully cured {0}'s crumbled mind condition.</MEXY_MiracleCure_CuredCrumbledMind>
+  <MEXY_MiracleCure_CuredCrumblingMind>Successfully cured {0}'s crumbling mind condition.</MEXY_MiracleCure_CuredCrumblingMind>
+  <MEXY_MiracleCure_NoConditionToCure>{0} has no health conditions that can be cured by this surgery.</MEXY_MiracleCure_NoConditionToCure>
+
+  <!-- Gene Cultivator -->
+  <MEXY_GeneCultivator_RecipeLabel>Cultivate {0} xenogerm</MEXY_GeneCultivator_RecipeLabel>
+  <MEXY_GeneCultivator_RecipeDesc>Cultivate an implantable xenogerm containing the {0} gene. Requires {1} life essence units stored in the cultivator, then takes {2} to grow.</MEXY_GeneCultivator_RecipeDesc>
+  <MEXY_GeneCultivator_RecipeJob>Cultivating {0} xenogerm.</MEXY_GeneCultivator_RecipeJob>
+  <MEXY_GeneCultivator_OpenPicker>Cultivate xenogerm</MEXY_GeneCultivator_OpenPicker>
+  <MEXY_GeneCultivator_OpenPickerDesc>Open the gene cultivation selector. Selected genes are grown into one implantable xenogerm.</MEXY_GeneCultivator_OpenPickerDesc>
+  <MEXY_GeneCultivator_AlreadyCultivating>The gene cultivator is already growing a xenogerm.</MEXY_GeneCultivator_AlreadyCultivating>
+  <MEXY_GeneCultivator_NoFuelTank>The gene cultivator has no life essence fuel tank.</MEXY_GeneCultivator_NoFuelTank>
+  <MEXY_GeneCultivator_NoCultivableGenes>No cultivable genes are available.</MEXY_GeneCultivator_NoCultivableGenes>
+  <MEXY_GeneCultivator_NotEnoughLifeEssence>Not enough life essence. Requires {0} life essence units.</MEXY_GeneCultivator_NotEnoughLifeEssence>
+  <MEXY_GeneCultivator_Started>Started cultivating {0} gene(s), consuming {1} life essence. Estimated growth time: {2}.</MEXY_GeneCultivator_Started>
+  <MEXY_GeneCultivator_Completed>Cultivated xenogerm complete with {0} gene(s).</MEXY_GeneCultivator_Completed>
+  <MEXY_GeneCultivator_InspectCultivating>Cultivating {0} gene(s): {1} remaining ({2} complete)</MEXY_GeneCultivator_InspectCultivating>
+  <MEXY_GeneCultivator_PausedNoPower>Cultivation paused: no power.</MEXY_GeneCultivator_PausedNoPower>
+  <MEXY_GeneCultivator_PickerTitle>Gene cultivation</MEXY_GeneCultivator_PickerTitle>
+  <MEXY_GeneCultivator_PickerSubtitle>Selected genes: {0}. Life essence cost: {1}. Estimated time: {2}.</MEXY_GeneCultivator_PickerSubtitle>
+  <MEXY_GeneCultivator_PickerSelectionHeader>Selected: {0} / Cost: {1} / Time: {2}</MEXY_GeneCultivator_PickerSelectionHeader>
+  <MEXY_GeneCultivator_PickerConfirm>Cultivate</MEXY_GeneCultivator_PickerConfirm>
+  <MEXY_GeneCultivator_SelectedGeneLine>{0}  Cost {1}  Time {2}</MEXY_GeneCultivator_SelectedGeneLine>
+  <MEXY_GeneCultivator_CostTooltip><![CDATA[<b>{0}</b>
+Base cost: {1}
+Never-discovered penalty: +{2}
+Past save records: {3}
+Past save cost discount: -{4}
+Discovered in this save: {5}
+Base time: {6}
+
+Final cost: {7}
+Final time: {8}]]></MEXY_GeneCultivator_CostTooltip>
+  <MEXY_GeneCultivator_DetailCostInfo>Cost {0} / Time {1}</MEXY_GeneCultivator_DetailCostInfo>
+  <MEXY_GeneCultivator_Conflict>{0} conflicts with {1}.</MEXY_GeneCultivator_Conflict>
+  <MEXY_GeneCultivator_Yes>yes</MEXY_GeneCultivator_Yes>
+  <MEXY_GeneCultivator_No>no</MEXY_GeneCultivator_No>
+  <MEXY_CultivatedXenogerm_XenotypeName>Cultivated xenogerm ({0} genes)</MEXY_CultivatedXenogerm_XenotypeName>
+  <MEXY_GeneCultivator_LifeEssenceCostLabel>Consumes</MEXY_GeneCultivator_LifeEssenceCostLabel>
+  <MEXY_GeneCultivator_LifeEssenceCostDesc>Life essence consumed from the gene cultivator's internal fuel tank when cultivation starts.</MEXY_GeneCultivator_LifeEssenceCostDesc>
+
+  <!-- Bio Cultivation Module -->
+  <MEXY_BioCultivation_SelectAnimal>Select animal</MEXY_BioCultivation_SelectAnimal>
+  <MEXY_BioCultivation_SelectAnimalDesc>Select a Codex-recorded animal to cultivate inside this module.</MEXY_BioCultivation_SelectAnimalDesc>
+  <MEXY_BioCultivation_ToggleMode>Mode: {0}</MEXY_BioCultivation_ToggleMode>
+  <MEXY_BioCultivation_ToggleModeDesc>Toggle between slaughter mode and byproduct mode.</MEXY_BioCultivation_ToggleModeDesc>
+  <MEXY_BioCultivation_Mode_Slaughter>Slaughter</MEXY_BioCultivation_Mode_Slaughter>
+  <MEXY_BioCultivation_Mode_Products>Byproducts</MEXY_BioCultivation_Mode_Products>
+  <MEXY_BioCultivation_GrowthMode_Maintain>Maintain</MEXY_BioCultivation_GrowthMode_Maintain>
+  <MEXY_BioCultivation_GrowthMode_Grow>Growth</MEXY_BioCultivation_GrowthMode_Grow>
+  <MEXY_BioCultivation_GrowthMode_Force>Force</MEXY_BioCultivation_GrowthMode_Force>
+  <MEXY_BioCultivation_NoAnimalSelected>No animal selected.</MEXY_BioCultivation_NoAnimalSelected>
+  <MEXY_BioCultivation_InspectAnimal>Cultivating: {0}</MEXY_BioCultivation_InspectAnimal>
+  <MEXY_BioCultivation_InspectMode>Mode: {0}</MEXY_BioCultivation_InspectMode>
+  <MEXY_BioCultivation_InspectMetabolism>Metabolism speed: {0}</MEXY_BioCultivation_InspectMetabolism>
+  <MEXY_BioCultivation_InspectDailyFuel>Daily life essence use: {0}</MEXY_BioCultivation_InspectDailyFuel>
+  <MEXY_BioCultivation_InspectGrowth>Growth: {0} ({1} days remaining at current metabolism)</MEXY_BioCultivation_InspectGrowth>
+  <MEXY_BioCultivation_InspectAdult>Adult specimen ready.</MEXY_BioCultivation_InspectAdult>
+  <MEXY_BioCultivation_InspectForcedMaintain>Running in maintain mode because power is unavailable.</MEXY_BioCultivation_InspectForcedMaintain>
+  <MEXY_BioCultivation_PausedNoPower>Paused: no power.</MEXY_BioCultivation_PausedNoPower>
+  <MEXY_BioCultivation_PausedNoFuel>Paused: not enough life essence.</MEXY_BioCultivation_PausedNoFuel>
+  <MEXY_BioCultivation_NoProducts>This animal has no regular byproducts.</MEXY_BioCultivation_NoProducts>
+  <MEXY_BioCultivation_NoProductsModeBlocked>{0} has no regular byproducts, so byproduct mode cannot be enabled.</MEXY_BioCultivation_NoProductsModeBlocked>
+  <MEXY_BioCultivation_CodexUnavailable>Codex is unavailable.</MEXY_BioCultivation_CodexUnavailable>
+  <MEXY_BioCultivation_InvalidGrowth>No valid juvenile-to-adult growth cycle</MEXY_BioCultivation_InvalidGrowth>
+  <MEXY_BioCultivation_NoEligibleAnimals>No eligible Codex animals.</MEXY_BioCultivation_NoEligibleAnimals>
+  <MEXY_BioCultivation_SelectedAnimal>Selected {0} for cultivation.</MEXY_BioCultivation_SelectedAnimal>
+  <MEXY_BioCultivation_SlaughterComplete>{0} cultivation cycle complete. Adult products ejected.</MEXY_BioCultivation_SlaughterComplete>
+  <MEXY_BioCultivation_AdultReady>{0} has reached adulthood inside the cultivation module.</MEXY_BioCultivation_AdultReady>
+  <MEXY_BioCultivation_PickerTitle>Bio cultivation selection</MEXY_BioCultivation_PickerTitle>
+  <MEXY_BioCultivation_PickerNoPending>Select an animal entry, then confirm.</MEXY_BioCultivation_PickerNoPending>
+  <MEXY_BioCultivation_PickerPending>Will switch to: {0}</MEXY_BioCultivation_PickerPending>
+  <MEXY_BioCultivation_PickerConfirm>Confirm</MEXY_BioCultivation_PickerConfirm>
+  <MEXY_BioCultivation_PickerCancel>Cancel</MEXY_BioCultivation_PickerCancel>
+  <MEXY_BioCultivation_PickerClear>Clear</MEXY_BioCultivation_PickerClear>
+  <MEXY_BioCultivation_PickerInvalidSelection>No valid animal entry selected.</MEXY_BioCultivation_PickerInvalidSelection>
+  <MEXY_BioCultivation_ClearedAnimal>Bio cultivation module selection cleared.</MEXY_BioCultivation_ClearedAnimal>
+  <MEXY_BioCultivation_GizmoSelect>Select</MEXY_BioCultivation_GizmoSelect>
+  <MEXY_BioCultivation_GizmoIdle>Bio cultivation module idle</MEXY_BioCultivation_GizmoIdle>
+  <MEXY_BioCultivation_GizmoHeader>{0} / metabolism {1} / yield {2}</MEXY_BioCultivation_GizmoHeader>
+  <MEXY_BioCultivation_GizmoMode>Mode: {0}</MEXY_BioCultivation_GizmoMode>
+  <MEXY_BioCultivation_GizmoDormant>Dormant</MEXY_BioCultivation_GizmoDormant>
+  <MEXY_BioCultivation_GizmoGrowth>Growth {0}</MEXY_BioCultivation_GizmoGrowth>
+  <MEXY_BioCultivation_GizmoProductProgress>Byproduct {0}</MEXY_BioCultivation_GizmoProductProgress>
+  <MEXY_BioCultivation_GizmoNoProductBar>No byproducts</MEXY_BioCultivation_GizmoNoProductBar>
+  <MEXY_BioCultivation_GizmoAdultReady>Adult ready</MEXY_BioCultivation_GizmoAdultReady>
+  <MEXY_BioCultivation_GizmoProducts>Products: {0}</MEXY_BioCultivation_GizmoProducts>
+  <MEXY_BioCultivation_GizmoNoSelectionProducts>Products: none selected</MEXY_BioCultivation_GizmoNoSelectionProducts>
+  <MEXY_BioCultivation_GizmoDiscoveryNever>Discovery state: never discovered. Base metabolism is 50%.</MEXY_BioCultivation_GizmoDiscoveryNever>
+  <MEXY_BioCultivation_GizmoDiscoveryGlobal>Discovery state: discovered in another save. Base metabolism is 100%.</MEXY_BioCultivation_GizmoDiscoveryGlobal>
+  <MEXY_BioCultivation_GizmoDiscoveryLocal>Discovery state: discovered in this save. Base metabolism is 200%.</MEXY_BioCultivation_GizmoDiscoveryLocal>
+  <MEXY_BioCultivation_GizmoDiscoveryRecords>Discovery records: {0}. Product yield: {1}.</MEXY_BioCultivation_GizmoDiscoveryRecords>
+  <MEXY_BioCultivation_GizmoSlaughterProducts>Slaughter products: {0}</MEXY_BioCultivation_GizmoSlaughterProducts>
+  <MEXY_BioCultivation_GizmoByproducts>Byproducts: {0}</MEXY_BioCultivation_GizmoByproducts>
+  <MEXY_BioCultivation_GizmoSelectTooltip>Open the Codex animal selector. Confirming a new animal resets the current cultivation cycle.</MEXY_BioCultivation_GizmoSelectTooltip>
+  <MEXY_BioCultivation_GizmoOutputModeTooltip>Current output mode: {0}. Slaughter converts adults into meat and leather, then starts another cycle. Byproducts keeps adults alive and periodically ejects milk, wool, or eggs.</MEXY_BioCultivation_GizmoOutputModeTooltip>
+  <MEXY_BioCultivation_GizmoGrowthModeTooltip>Current cultivation mode: {0}. Maintain sets metabolism and life essence use to 0%, and uses 0W. Growth uses normal power. Force doubles metabolism and growth/byproduct speed, uses 150% power, then adds 50% life essence use. If power is unavailable, Growth and Force temporarily run as Maintain while this button keeps its selected mode.</MEXY_BioCultivation_GizmoGrowthModeTooltip>
+
+  <!-- Gene Comprehensive Analyzer -->
+  <MEXY_GeneAnalyzer_OpenSampler>Analyze genes</MEXY_GeneAnalyzer_OpenSampler>
+  <MEXY_GeneAnalyzer_OpenSamplerDesc>Open the gene sampling interface for the loaded body.</MEXY_GeneAnalyzer_OpenSamplerDesc>
+  <MEXY_GeneAnalyzer_LoadCorpse>Load corpse</MEXY_GeneAnalyzer_LoadCorpse>
+  <MEXY_GeneAnalyzer_LoadCorpseDesc>Queue a corpse for gene analysis.</MEXY_GeneAnalyzer_LoadCorpseDesc>
+  <MEXY_GeneAnalyzer_LoadPawn>Load pawn</MEXY_GeneAnalyzer_LoadPawn>
+  <MEXY_GeneAnalyzer_LoadPawnDesc>Queue a player pawn or anesthetized hostile pawn for gene analysis.</MEXY_GeneAnalyzer_LoadPawnDesc>
+  <MEXY_GeneAnalyzer_Eject>Eject contents</MEXY_GeneAnalyzer_Eject>
+  <MEXY_GeneAnalyzer_EjectDesc>Eject the loaded body before sampling starts.</MEXY_GeneAnalyzer_EjectDesc>
+  <MEXY_GeneAnalyzer_InspectHeld>Loaded: {0}</MEXY_GeneAnalyzer_InspectHeld>
+  <MEXY_GeneAnalyzer_InspectSampling>Sampling {0} ({1}/{2}): {3} remaining ({4} complete)</MEXY_GeneAnalyzer_InspectSampling>
+  <MEXY_GeneAnalyzer_InspectPendingLoad>Pending load: {0}</MEXY_GeneAnalyzer_InspectPendingLoad>
+  <MEXY_GeneAnalyzer_PausedNoPower>Sampling paused: no power.</MEXY_GeneAnalyzer_PausedNoPower>
+  <MEXY_GeneAnalyzer_NoContents>No body loaded.</MEXY_GeneAnalyzer_NoContents>
+  <MEXY_GeneAnalyzer_AlreadySampling>The analyzer is already sampling genes.</MEXY_GeneAnalyzer_AlreadySampling>
+  <MEXY_GeneAnalyzer_AlreadyLoaded>The analyzer is already loaded.</MEXY_GeneAnalyzer_AlreadyLoaded>
+  <MEXY_GeneAnalyzer_PendingAlreadyQueued>This analyzer already has a target queued.</MEXY_GeneAnalyzer_PendingAlreadyQueued>
+  <MEXY_GeneAnalyzer_InvalidTarget>Invalid target.</MEXY_GeneAnalyzer_InvalidTarget>
+  <MEXY_GeneAnalyzer_AlreadyRecorded>This pawn's genes are overactivated and cannot be sampled again yet.</MEXY_GeneAnalyzer_AlreadyRecorded>
+  <MEXY_GeneAnalyzer_NoSampleableGenes>No sampleable genes.</MEXY_GeneAnalyzer_NoSampleableGenes>
+  <MEXY_GeneAnalyzer_InvalidPawnFaction>Only player pawns or anesthetized hostile pawns can be loaded alive.</MEXY_GeneAnalyzer_InvalidPawnFaction>
+  <MEXY_GeneAnalyzer_BiotechRequired>Biotech is required.</MEXY_GeneAnalyzer_BiotechRequired>
+  <MEXY_GeneAnalyzer_NotEnoughLifeEssence>Not enough life essence. Requires {0} life essence units.</MEXY_GeneAnalyzer_NotEnoughLifeEssence>
+  <MEXY_GeneAnalyzer_SamplingStarted>Started sampling {0} gene(s), consuming {1} life essence. Estimated time: {2}.</MEXY_GeneAnalyzer_SamplingStarted>
+  <MEXY_GeneAnalyzer_GeneRecorded>Gene sample recorded: {0}.</MEXY_GeneAnalyzer_GeneRecorded>
+  <MEXY_GeneAnalyzer_CorpseConsumed>{0}'s corpse was consumed by gene sampling.</MEXY_GeneAnalyzer_CorpseConsumed>
+  <MEXY_GeneAnalyzer_PawnCompleted>{0}'s gene sample has been recorded, causing temporary gene overactivation.</MEXY_GeneAnalyzer_PawnCompleted>
+  <MEXY_GeneAnalyzer_Loaded>{0} has been loaded into the gene analyzer.</MEXY_GeneAnalyzer_Loaded>
+  <MEXY_GeneAnalyzer_PendingQueued>{0} is queued for loading into {1}.</MEXY_GeneAnalyzer_PendingQueued>
+  <MEXY_GeneAnalyzer_NoEligibleCorpses>No eligible corpses.</MEXY_GeneAnalyzer_NoEligibleCorpses>
+  <MEXY_GeneAnalyzer_NoEligiblePawns>No eligible pawns.</MEXY_GeneAnalyzer_NoEligiblePawns>
+  <MEXY_GeneAnalyzer_FloatMenuEnter>Enter {0} for gene sampling</MEXY_GeneAnalyzer_FloatMenuEnter>
+  <MEXY_GeneAnalyzer_FloatMenuLoadCorpse>Load corpse into {0}...</MEXY_GeneAnalyzer_FloatMenuLoadCorpse>
+  <MEXY_GeneAnalyzer_FloatMenuLoadPawn>Load pawn into {0}...</MEXY_GeneAnalyzer_FloatMenuLoadPawn>
+  <MEXY_GeneAnalyzer_PickerTitle>Gene sampling</MEXY_GeneAnalyzer_PickerTitle>
+  <MEXY_GeneAnalyzer_PickerSubtitle>Selected genes: {0}. Life essence cost: {1}.</MEXY_GeneAnalyzer_PickerSubtitle>
+  <MEXY_GeneAnalyzer_PickerSelectionHeader>Selected: {0} / Cost: {1}</MEXY_GeneAnalyzer_PickerSelectionHeader>
+  <MEXY_GeneAnalyzer_PickerNoSelection>Select one or more gene entries.</MEXY_GeneAnalyzer_PickerNoSelection>
+  <MEXY_GeneAnalyzer_PickerConfirm>Sample</MEXY_GeneAnalyzer_PickerConfirm>
+  <MEXY_GeneAnalyzer_PickerClear>Clear</MEXY_GeneAnalyzer_PickerClear>
+  <MEXY_GeneAnalyzer_PickerCancel>Cancel</MEXY_GeneAnalyzer_PickerCancel>
+
+  <!-- Essence Cultivation Pod -->
+  <MEXY_EssencePod_StartHealing>Start healing cycle</MEXY_EssencePod_StartHealing>
+  <MEXY_EssencePod_StartHealingDesc>Seal a pawn inside the pod for a {1} healing cycle. Consumes {0} life essence units and cures the worst health condition, equivalent to one healer mech serum.</MEXY_EssencePod_StartHealingDesc>
+  <MEXY_EssencePod_StartResurrection>Resurrect corpse</MEXY_EssencePod_StartResurrection>
+  <MEXY_EssencePod_StartResurrectionDesc>Select a corpse to cultivate for {1}. Consumes {0} life essence units and resurrects the pawn when complete.</MEXY_EssencePod_StartResurrectionDesc>
+  <MEXY_EssencePod_NotEnoughLifeEssence>Not enough life essence. Requires {0} life essence units.</MEXY_EssencePod_NotEnoughLifeEssence>
+  <MEXY_EssencePod_AlreadyWorking>The pod is already running a cultivation cycle.</MEXY_EssencePod_AlreadyWorking>
+  <MEXY_EssencePod_InvalidTarget>Invalid target.</MEXY_EssencePod_InvalidTarget>
+  <MEXY_EssencePod_NoHealableCondition>No health condition can be cured by healer mech serum.</MEXY_EssencePod_NoHealableCondition>
+  <MEXY_EssencePod_NoEligiblePawns>No eligible pawns.</MEXY_EssencePod_NoEligiblePawns>
+  <MEXY_EssencePod_NoEligibleHaulers>No eligible haulers.</MEXY_EssencePod_NoEligibleHaulers>
+  <MEXY_EssencePod_HealingStarted>{0} has entered the essence cultivation pod for healing.</MEXY_EssencePod_HealingStarted>
+  <MEXY_EssencePod_ResurrectionStarted>{0}'s corpse has been loaded into the essence cultivation pod.</MEXY_EssencePod_ResurrectionStarted>
+  <MEXY_EssencePod_HealingCompleted>{0}'s healing cycle is complete.</MEXY_EssencePod_HealingCompleted>
+  <MEXY_EssencePod_InspectCycle>{0} {1}: {2} remaining ({3} complete)</MEXY_EssencePod_InspectCycle>
+  <MEXY_EssencePod_PausedNoPower>Cycle paused: no power.</MEXY_EssencePod_PausedNoPower>
+  <MEXY_EssencePod_Mode_Healing>Healing</MEXY_EssencePod_Mode_Healing>
+  <MEXY_EssencePod_Mode_Resurrection>Resurrecting</MEXY_EssencePod_Mode_Resurrection>
+  <MEXY_EssencePod_Mode_HealingPawn>healing load</MEXY_EssencePod_Mode_HealingPawn>
+  <MEXY_EssencePod_Mode_ResurrectionCorpse>resurrection load</MEXY_EssencePod_Mode_ResurrectionCorpse>
+  <MEXY_EssencePod_InspectPendingLoad>Pending {0}: {1}</MEXY_EssencePod_InspectPendingLoad>
+  <MEXY_EssencePod_PendingQueued>{0} is queued for loading into {1}.</MEXY_EssencePod_PendingQueued>
+  <MEXY_EssencePod_PendingAlreadyQueued>This pod already has a target queued.</MEXY_EssencePod_PendingAlreadyQueued>
+  <MEXY_EssencePod_FloatMenuEnterHealing>Enter {0} for healing</MEXY_EssencePod_FloatMenuEnterHealing>
+  <MEXY_EssencePod_FloatMenuHaulCorpse>Load corpse into {0}...</MEXY_EssencePod_FloatMenuHaulCorpse>
+  <MEXY_EssencePod_FloatMenuHaulDownedPawn>Load incapacitated pawn into {0}...</MEXY_EssencePod_FloatMenuHaulDownedPawn>
+  <MEXY_EssencePod_NoEligibleCorpses>No eligible corpses.</MEXY_EssencePod_NoEligibleCorpses>
+  <MEXY_EssencePod_NoEligibleDownedPawns>No eligible incapacitated pawns.</MEXY_EssencePod_NoEligibleDownedPawns>
+  <MEXY_EssencePod_ResurrectionLetterTitle>Essence resurrection side effects</MEXY_EssencePod_ResurrectionLetterTitle>
+  <MEXY_EssencePod_ResurrectionLetterText>{0} has been resurrected through essence cultivation. Body damage at the start of cultivation was {1}; all skills lost experience in that proportion. Resurrection trance will last {2}.</MEXY_EssencePod_ResurrectionLetterText>
+  <MEXY_EssencePod_GizmoHealButton>Heal</MEXY_EssencePod_GizmoHealButton>
+  <MEXY_EssencePod_GizmoResurrectButton>Resurrect</MEXY_EssencePod_GizmoResurrectButton>
+  <MEXY_EssencePod_GizmoIdle>Essence cultivation pod idle</MEXY_EssencePod_GizmoIdle>
+  <MEXY_EssencePod_GizmoActive>{0}: {1}</MEXY_EssencePod_GizmoActive>
+  <MEXY_EssencePod_GizmoPending>Pending {0}: {1}</MEXY_EssencePod_GizmoPending>
+  <MEXY_EssencePod_GizmoRemaining>Remaining: {0}</MEXY_EssencePod_GizmoRemaining>
+  <MEXY_EssencePod_GizmoMemoryLoss>Memory loss: {0}</MEXY_EssencePod_GizmoMemoryLoss>
+  <MEXY_EssencePod_GizmoMemoryLossPrevented>Memory loss: 0% (ascension synchronizer implanted)</MEXY_EssencePod_GizmoMemoryLossPrevented>
+  <MEXY_EssencePod_GizmoQueued>Queued for loading</MEXY_EssencePod_GizmoQueued>
+  <MEXY_EssencePod_GizmoReady>Ready / cycle {0}</MEXY_EssencePod_GizmoReady>
+  <MEXY_EssencePod_GizmoHealProgress>Healing {0}</MEXY_EssencePod_GizmoHealProgress>
+  <MEXY_EssencePod_GizmoResurrectionProgress>Resurrection {0}</MEXY_EssencePod_GizmoResurrectionProgress>
+  <MEXY_EssencePod_GizmoHealQueued>Healing target queued</MEXY_EssencePod_GizmoHealQueued>
+  <MEXY_EssencePod_GizmoResurrectionQueued>Resurrection target queued</MEXY_EssencePod_GizmoResurrectionQueued>
+  <MEXY_EssencePod_GizmoHealReady>Heal: {0} essence / {1}</MEXY_EssencePod_GizmoHealReady>
+  <MEXY_EssencePod_GizmoResurrectionReady>Resurrect: {0} essence / {1}</MEXY_EssencePod_GizmoResurrectionReady>
+
+  <!-- Resurrection -->
+  <MEXY_Resurrection_SkillLoss>{0} lost {1} level(s) in {2} due to resurrection.</MEXY_Resurrection_SkillLoss>
+  <MEXY_Resurrection_SkillLoss_Letter_Title>Resurrection Side Effects</MEXY_Resurrection_SkillLoss_Letter_Title>
+
+</LanguageData>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    
+    <!-- Crystal Core Surgery - Immunity Enhancement -->
+    <MEXY_MiracleBionicSurgery.label>晶核手术-免疫提升</MEXY_MiracleBionicSurgery.label>
+    <MEXY_MiracleBionicSurgery.description>将奇迹晶核的能量融入到器官和免疫系统中，大幅度提升免疫速度和对外来疾病的免疫力。晶体能量在体内形成保护屏障，在加速自然愈合过程的同时，赋予对大多数病原体的临时免疫力。</MEXY_MiracleBionicSurgery.description>
+    <MEXY_MiracleBionicSurgery.jobString>正在进行晶核免疫提升手术。</MEXY_MiracleBionicSurgery.jobString>
+    
+    <!-- Crystal Core Surgery - Rapid Recovery -->
+    <MEXY_RapidRegenerationSurgery.label>晶核手术-超速回复</MEXY_RapidRegenerationSurgery.label>
+    <MEXY_RapidRegenerationSurgery.description>将奇迹晶核内的能量输导进入体内，带来快速回复效果。相比于简单的战地传输，这种注入方式可以最大限度的减少能量损失，带来更强的恢复效果。</MEXY_RapidRegenerationSurgery.description>
+    <MEXY_RapidRegenerationSurgery.jobString>正在进行晶核超速回复手术。</MEXY_RapidRegenerationSurgery.jobString>
+    
+    <!-- Crystal Core Surgery - Disease Cure -->
+    <MEXY_ChronicDiseaseCureSurgery.label>晶核手术-疾病治愈</MEXY_ChronicDiseaseCureSurgery.label>
+    <MEXY_ChronicDiseaseCureSurgery.description>运用奇迹晶核内充盈的生命能量，治愈用常规手段无法处理的慢性病。晶体生命力深入渗透受影响的组织，逆转退化过程并恢复最佳细胞功能。该程序可以消除诸如腰背疼痛、体弱、白内障、痴呆症以及其他退化性疾病。</MEXY_ChronicDiseaseCureSurgery.description>
+    <MEXY_ChronicDiseaseCureSurgery.jobString>正在进行晶核疾病治愈手术。</MEXY_ChronicDiseaseCureSurgery.jobString>
+    
+    <!-- Crystal Core Surgery - Miracle Healing -->
+    <MEXY_MiracleCureSurgery.label>晶核手术-奇迹疗愈</MEXY_MiracleCureSurgery.label>
+    <MEXY_MiracleCureSurgery.description>运用奇迹晶核内充盈的生命能量，治愈包括心智崩毁在内的几乎一切身体缺陷。</MEXY_MiracleCureSurgery.description>
+    <MEXY_MiracleCureSurgery.jobString>正在进行晶核奇迹疗愈手术。</MEXY_MiracleCureSurgery.jobString>
+    
+    <MEXY_SoulAscensionSynchronizerSurgery.label>&#26893;&#20837;&#28789;&#39746;&#19978;&#34892;&#21516;&#27493;&#35013;&#32622;</MEXY_SoulAscensionSynchronizerSurgery.label>
+    <MEXY_SoulAscensionSynchronizerSurgery.description>&#26893;&#20837;&#28789;&#39746;&#19978;&#34892;&#21516;&#27493;&#35013;&#32622;&#65292;&#31283;&#23450;&#30149;&#20154;&#30340;&#24847;&#35782;&#24182;&#22312;&#28304;&#36136;&#22521;&#32946;&#22797;&#27963;&#26102;&#20445;&#30041;&#25216;&#33021;&#35760;&#24518;&#12290;</MEXY_SoulAscensionSynchronizerSurgery.description>
+    <MEXY_SoulAscensionSynchronizerSurgery.jobString>&#27491;&#22312;&#26893;&#20837;&#28789;&#39746;&#19978;&#34892;&#21516;&#27493;&#35013;&#32622;&#12290;</MEXY_SoulAscensionSynchronizerSurgery.jobString>
+    <MEXY_MakeResonanceImplant.label>制作共振芯片</MEXY_MakeResonanceImplant.label>
+    <MEXY_MakeResonanceImplant.description>制造可通过手术植入的共振芯片，将启灵神经共振转化为重力无人机的专用载机容量。</MEXY_MakeResonanceImplant.description>
+    <MEXY_MakeResonanceImplant.jobString>正在制作共振芯片。</MEXY_MakeResonanceImplant.jobString>
+    <MEXY_InstallResonanceImplantSurgery.label>植入共振芯片</MEXY_InstallResonanceImplantSurgery.label>
+    <MEXY_InstallResonanceImplantSurgery.description>植入共振芯片，将启灵神经共振转化为重力无人机的专用载机容量。</MEXY_InstallResonanceImplantSurgery.description>
+    <MEXY_InstallResonanceImplantSurgery.jobString>正在植入共振芯片。</MEXY_InstallResonanceImplantSurgery.jobString>
+
+</LanguageData>

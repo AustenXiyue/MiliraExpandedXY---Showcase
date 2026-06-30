@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <MiliraExpandedXY.LuxPlumeSkill_AbilityDef ParentName="MEXY_Luxplume_PawnFlyer_Base">
+        <defName>MEXY_ScytheSlash_LuxPlume</defName>
+        <label>Soulstrike of Gunn</label>
+        <description>Form an energy scythe imbued with potent psychic energy; on impact, the target’s psychic field is torn open.</description>
+        <iconPath>MiliraExpandedXY/UI/Skill/ScytheSlash</iconPath>
+        <level>2</level>
+        <cooldownTicksRange>120</cooldownTicksRange>
+        <displayOrder>240</displayOrder>
+        <statBases>
+            <Ability_EntropyGain>45</Ability_EntropyGain>
+            <Ability_PsyfocusCost>0.2</Ability_PsyfocusCost>
+        </statBases>
+        <verbProperties>
+            <warmupTime>0.1</warmupTime>
+            <range>40.1</range>
+            <requireLineOfSight>false</requireLineOfSight>
+        </verbProperties>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_ScytheSlash_CompAbilityEffect"></li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.AbilityVerb_ModExtension">
+                <PawnFlyer>MEXY_ScytheSlash_PawnFlyer</PawnFlyer>
+                <RequirePawnAbleToStand>false</RequirePawnAbleToStand>
+                <ignoreRange>true</ignoreRange>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_AbilityLeaf_Default</nodePresetDef>
+                <mainNodeKey>MEXY_Ability_Main_LuxScythe</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_Scythe</specificNodeKey>
+
+                <stableKey>Ability.Scythe</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>EntropyGain</fieldId>
+                        <type>Float</type>
+                        <defaultFloat>30</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>psyFocusConsumption</fieldId>
+                        <type>Percent</type>
+                        <defaultFloat>0.13</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </MiliraExpandedXY.LuxPlumeSkill_AbilityDef>
+    <MiliraExpandedXY.LuxPlumeSkill_AbilityDef ParentName="MEXY_Luxplume_PawnFlyer_Base">
+        <defName>MEXY_ScytheChain_LuxPlume</defName>
+        <label>Death-Omen Chain of Gunn</label>
+        <description>Briefly overload and project psychic energy toward the target area, scanning and locking onto all sentient entities. Then phase-invert and rapidly move to each locked target, injecting destabilized psychic energy into their fields—the more tears, the greater the damage.</description>
+        <iconPath>MiliraExpandedXY/UI/Skill/ScytheLux</iconPath>
+        <level>6</level>
+        <cooldownTicksRange>360</cooldownTicksRange>
+        <displayOrder>241</displayOrder>
+        <statBases>
+            <Ability_EntropyGain>0</Ability_EntropyGain>
+            <Ability_PsyfocusCost>0</Ability_PsyfocusCost>
+        </statBases>
+        <verbProperties>
+            <warmupTime>0.1</warmupTime>
+            <range>40.1</range>
+        </verbProperties>
+        <comps>
+            <li Class="MiliraExpandedXY.CompProperties_ScytheLux_CompAbilityEffect">
+                <psychic>true</psychic>
+            </li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.AbilityVerb_ModExtension">
+                <PawnFlyer>MEXY_ScytheChain_PawnFlyer</PawnFlyer>
+                <RequirePawnAbleToStand>false</RequirePawnAbleToStand>
+            </li>
+            <li Class="MiliraExpandedXY.MEXY_SettingsNodeExtension">
+                <nodePresetDef>MEXY_NodePreset_Ability_AbilityLeaf_Default</nodePresetDef>
+                <mainNodeKey>MEXY_Ability_Main_LuxScythe</mainNodeKey>
+                <specificNodeKey>MEXY_Ability_Specific_LuxPlume_ScytheLux</specificNodeKey>
+
+                <stableKey>Ability.ScytheLux</stableKey>
+                <fields>
+                    <li>
+                        <fieldId>EntropyGain</fieldId>
+                        <type>Float</type>
+                        <defaultFloat>0</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                    <li>
+                        <fieldId>psyFocusConsumption</fieldId>
+                        <type>Percent</type>
+                        <defaultFloat>0</defaultFloat>
+                        <hasDefaultChanged>true</hasDefaultChanged>
+                    </li>
+                </fields>
+            </li>
+        </modExtensions>
+    </MiliraExpandedXY.LuxPlumeSkill_AbilityDef>
+</Defs> 

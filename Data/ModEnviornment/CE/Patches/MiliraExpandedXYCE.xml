@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/StatDef[defName="CarryBulk"]/parts</xpath>
+        <value>
+            <li Class="MiliraExpandedXYCE.StatPart_BulkFromHediff" />
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MEXY_Luxplume_Array_Prototype"]/statBases</xpath>
+        <value>
+            <Bulk>5</Bulk>
+            <WornBulk>1</WornBulk>
+            <ArmorRating_Sharp>0</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0</ArmorRating_Blunt>
+            <ArmorRating_Heat>0</ArmorRating_Heat>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MEXY_Luxplume_Array"]/statBases</xpath>
+        <value>
+            <Bulk>5</Bulk>
+            <WornBulk>1</WornBulk>
+            <ArmorRating_Sharp>0</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0</ArmorRating_Blunt>
+            <ArmorRating_Heat>0</ArmorRating_Heat>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MEXY_Psyonic_Tuner_Prototype"]/statBases</xpath>
+        <value>
+            <Bulk>5</Bulk>
+            <WornBulk>1</WornBulk>
+            <ArmorRating_Sharp>0</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0</ArmorRating_Blunt>
+            <ArmorRating_Heat>0</ArmorRating_Heat>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MEXY_Psyonic_Tuner"]/statBases</xpath>
+        <value>
+            <Bulk>5</Bulk>
+            <WornBulk>1</WornBulk>
+            <ArmorRating_Sharp>0</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0</ArmorRating_Blunt>
+            <ArmorRating_Heat>0</ArmorRating_Heat>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MEXY_CognitiveDelugeRegulator"]/statBases</xpath>
+        <value>
+            <Bulk>5</Bulk>
+            <WornBulk>1</WornBulk>
+            <ArmorRating_Sharp>0</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0</ArmorRating_Blunt>
+            <ArmorRating_Heat>0</ArmorRating_Heat>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MEXY_ShieldCore_Melee"]/statBases</xpath>
+        <value>
+            <Bulk>5</Bulk>
+            <WornBulk>1</WornBulk>
+            <ArmorRating_Sharp>0</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0</ArmorRating_Blunt>
+            <ArmorRating_Heat>0</ArmorRating_Heat>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MEXY_ShieldCore_Ranged"]/statBases</xpath>
+        <value>
+            <Bulk>5</Bulk>
+            <WornBulk>1</WornBulk>
+            <ArmorRating_Sharp>0</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0</ArmorRating_Blunt>
+            <ArmorRating_Heat>0</ArmorRating_Heat>
+        </value>
+    </Operation>
+
+
+
+
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MEXY_Space_Folder_Prototype"]/statBases</xpath>
+        <value>
+            <Bulk>5</Bulk>
+            <WornBulk>1</WornBulk>
+            <ArmorRating_Sharp>0</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0</ArmorRating_Blunt>
+            <ArmorRating_Heat>0</ArmorRating_Heat>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MEXY_Space_Folder_Prototype"]/equippedStatOffsets</xpath>
+        <value>
+            <CarryWeight>200</CarryWeight>
+            <MEXY_CarryWeightConvertToBulk>0.1</MEXY_CarryWeightConvertToBulk>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MEXY_Space_Folder_I"]/statBases</xpath>
+        <value>
+            <Bulk>5</Bulk>
+            <WornBulk>1</WornBulk>
+            <ArmorRating_Sharp>0</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0</ArmorRating_Blunt>
+            <ArmorRating_Heat>0</ArmorRating_Heat>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MEXY_Space_Folder_I"]/equippedStatOffsets</xpath>
+        <value>
+            <CarryWeight>400</CarryWeight>
+            <MEXY_CarryWeightConvertToBulk>0.25</MEXY_CarryWeightConvertToBulk>
+            <ReloadSpeed>0.33</ReloadSpeed>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MEXY_Space_Folder_II"]/statBases</xpath>
+        <value>
+            <Bulk>5</Bulk>
+            <WornBulk>1</WornBulk>
+            <ArmorRating_Sharp>0</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0</ArmorRating_Blunt>
+            <ArmorRating_Heat>0</ArmorRating_Heat>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MEXY_Space_Folder_II"]/equippedStatOffsets</xpath>
+        <value>
+            <CarryWeight>750</CarryWeight>
+            <MEXY_CarryWeightConvertToBulk>0.5</MEXY_CarryWeightConvertToBulk>
+            <ReloadSpeed>0.75</ReloadSpeed>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MEXY_Space_Folder_III"]/statBases</xpath>
+        <value>
+            <Bulk>5</Bulk>
+            <WornBulk>1</WornBulk>
+            <ArmorRating_Sharp>0</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0</ArmorRating_Blunt>
+            <ArmorRating_Heat>0</ArmorRating_Heat>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MEXY_Space_Folder_III"]/equippedStatOffsets</xpath>
+        <value>
+            <CarryWeight>1500</CarryWeight>
+            <MEXY_CarryWeightConvertToBulk>1</MEXY_CarryWeightConvertToBulk>
+            <ReloadSpeed>1.5</ReloadSpeed>
+        </value>
+    </Operation>
+
+
+
+</Patch>

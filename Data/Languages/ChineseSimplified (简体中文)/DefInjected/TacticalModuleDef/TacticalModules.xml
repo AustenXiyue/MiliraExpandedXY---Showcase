@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MEXY_TacticalModule_RefractiveField.label>屈光立场</MEXY_TacticalModule_RefractiveField.label>
+  <MEXY_TacticalModule_RefractiveField.description>持续扭曲佩戴者周围的感知，启用期间刷新心灵隐身效果。</MEXY_TacticalModule_RefractiveField.description>
+  <MEXY_TacticalModule_Exoskeleton.label>塑能外骨骼</MEXY_TacticalModule_Exoskeleton.label>
+  <MEXY_TacticalModule_Exoskeleton.description>以塑形能量强化佩戴者身体机能，提升移动与近战输出，并防止因受击而减速。</MEXY_TacticalModule_Exoskeleton.description>
+  <MEXY_TacticalModule_MindStabilizer.label>思维稳定器</MEXY_TacticalModule_MindStabilizer.label>
+  <MEXY_TacticalModule_MindStabilizer.description>压制情绪波动并加速战斗思考，提升射击精度、瞄准速度并锁定心情。</MEXY_TacticalModule_MindStabilizer.description>
+  <MEXY_TacticalModule_Detector.label>侦测模块</MEXY_TacticalModule_Detector.label>
+  <MEXY_TacticalModule_Detector.description>周期性扫描周围空间，迫使敌对隐形单位显形并使其眩晕。</MEXY_TacticalModule_Detector.description>
+  <MEXY_TacticalModule_Healing.label>治愈</MEXY_TacticalModule_Healing.label>
+  <MEXY_TacticalModule_Healing.description>消耗已装填的生命源质，在接触目标并短暂激活后为其施加 50 点部位血量恢复储备。</MEXY_TacticalModule_Healing.description>
+  <MEXY_TacticalModule_Requiem.label>安魂曲</MEXY_TacticalModule_Requiem.label>
+  <MEXY_TacticalModule_Requiem.description>迫使目标区域附近的敌对非机械族陷入可被伤害打断的深眠。</MEXY_TacticalModule_Requiem.description>
+  <MEXY_TacticalModule_Veil.label>帷幕</MEXY_TacticalModule_Veil.label>
+  <MEXY_TacticalModule_Veil.description>在两个选择点之间拉出烟幕，最大距离 20 格。</MEXY_TacticalModule_Veil.description>
+  <MEXY_TacticalModule_Dawn.label>晨曦</MEXY_TacticalModule_Dawn.label>
+  <MEXY_TacticalModule_Dawn.description>制造持续约 6 小时的大范围战术光源，并周期性迫使范围内隐形单位显形。</MEXY_TacticalModule_Dawn.description>
+  <MEXY_TacticalModule_Edict.label>敕令</MEXY_TacticalModule_Edict.label>
+  <MEXY_TacticalModule_Edict.description>指定一个敌对目标，迫使其陷入 24 小时昏迷。</MEXY_TacticalModule_Edict.description>
+  <MEXY_TacticalModule_Omen.label>末兆</MEXY_TacticalModule_Omen.label>
+  <MEXY_TacticalModule_Omen.description>让目标区域内的敌对非机械族随机陷入恐慌或敌我不分的狂暴状态。</MEXY_TacticalModule_Omen.description>
+  <MEXY_TacticalModule_Skyfire.label>天火</MEXY_TacticalModule_Skyfire.label>
+  <MEXY_TacticalModule_Skyfire.description>制造一片不会扩散的战术火焰，烧毁尸体并灼烧站在其中的目标。</MEXY_TacticalModule_Skyfire.description>
+</LanguageData>

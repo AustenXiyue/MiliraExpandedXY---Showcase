@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+        <defName>MEXY_DroneTacticEditor_AoeHediff</defName>
+        <label>AoE Hediff</label>
+        <tacticId>AoeHediff</tacticId>
+        <computingUnitCost>1</computingUnitCost>
+        <fields />
+    </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+
+
+    <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+        <defName>MEXY_DroneTacticEditor_IdleWanderNearOwner</defName>
+        <label>Idle Wander Near Owner</label>
+        <tacticId>IdleWanderNearOwner</tacticId>
+        <computingUnitCost>1</computingUnitCost>
+        <fields />
+    </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+
+    <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+        <defName>MEXY_DroneTacticEditor_LongSwordControl</defName>
+        <label>Long Sword Control</label>
+        <tacticId>LongSwordControl</tacticId>
+        <computingUnitCost>1</computingUnitCost>
+        <fields />
+    </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+
+</Defs>

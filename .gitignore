@@ -1,0 +1,6 @@
+**/obj/Debug/**
+**/obj/Release/**
+**/obj/**
+**/Assemblies/*.dll
+Build/Obfuscated/1.6/Assemblies/Mapping.txt
+Source/.vs/**

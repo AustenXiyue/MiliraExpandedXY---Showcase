@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ScenarioDef>
+        <defName>MEXY_Scenarios</defName>
+        <label>Milira Vanguard (Expanded)</label>
+        <description>A forward colonial expedition dispatched from Cradol.</description>  
+        <scenario>
+            <summary>A forward colonial expedition dispatched from Cradol.</summary>
+            <playerFaction>
+                <def>PlayerFaction</def>
+                <factionDef>Milira_PlayerFaction</factionDef>
+            </playerFaction>
+            <parts>
+
+                <!-- Config pages -->
+                <li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
+                    <def>ConfigurePawnsKindDefs</def>
+                    <pawnChoiceCount>8</pawnChoiceCount>
+                    <leftBehindPawnKind>Milira_Mechanitor_ForScenario</leftBehindPawnKind>
+                    <kindCounts>
+                        <li>
+                            <kindDef>Milira_Mechanitor_ForScenario</kindDef>
+                            <count>1</count>
+                            <requiredAtStart>true</requiredAtStart>
+                        </li>
+                    </kindCounts>
+                </li>
+
+                <!-- Player starting stuff spawn method-->
+                <li Class="ScenPart_PlayerPawnsArriveMethod">
+                    <def>PlayerPawnsArriveMethod</def>
+                    <method>Standing</method>
+                </li>
+
+                <li Class="Milira.ScenPart_StartingMilian">
+                    <def>StartingMech</def>
+                    <mechKind>Milian_Mechanoid_KnightII</mechKind>
+                    <overseenByPlayerPawnChance>1</overseenByPlayerPawnChance>
+                </li>
+
+                <!-- Player starting things -->
+                <li Class="ScenPart_StartingThing_Defined">          
+                    <!--充电站-->
+                    <def>StartingThing_Defined</def>
+                    <thingDef>Milian_Recharger</thingDef>
+                    <count>1</count>
+                </li>
+                <li Class="ScenPart_StartingThing_Defined">          
+                    <!--充电站-->
+                    <def>StartingThing_Defined</def>
+                    <thingDef>Milira_UniversalBench</thingDef>
+                    <count>1</count>
+                </li>
+                <li Class="ScenPart_StartingThing_Defined">
+                    <def>StartingThing_Defined</def>
+                    <thingDef>MiliraExpandedXY_PortableMatterDecomposer</thingDef>
+                    <count>1</count>
+                </li>
+                <li Class="ScenPart_StartingThing_Defined">
+                    <def>StartingThing_Defined</def>
+                    <thingDef>MiliraExpandedXY_PortableMatterRecomposer</thingDef>
+                    <count>1</count>
+                </li>
+                <li Class="ScenPart_StartingThing_Defined">          
+                    <!--日盘钢-->
+                    <def>StartingThing_Defined</def>
+                    <thingDef>Milira_SunPlateSteel</thingDef>
+                    <count>150</count>
+                </li>
+                <li Class="ScenPart_StartingThing_Defined">          
+                    <!--日凌晶-->
+                    <def>StartingThing_Defined</def>
+                    <thingDef>Milira_SolarCrystal</thingDef>
+                    <count>25</count>
+                </li>
+                <li Class="ScenPart_StartingThing_Defined">          
+                    <!--零部件-->
+                    <def>StartingThing_Defined</def>
+                    <thingDef>ComponentIndustrial</thingDef>
+                    <count>25</count>
+                </li>
+                <li Class="ScenPart_StartingThing_Defined">          
+                    <!--燃料-->
+                    <def>StartingThing_Defined</def>
+                    <thingDef>Milira_SunLightFuel</thingDef>
+                    <count>100</count>
+                </li>
+                <li Class="ScenPart_StartingThing_Defined">          
+                    <!--食物-->
+                    <def>StartingThing_Defined</def>
+                    <thingDef>MealSurvivalPack</thingDef>
+                    <count>20</count>
+                </li>
+                <li Class="ScenPart_StartingThing_Defined">          
+                    <!--医药-->
+                    <def>StartingThing_Defined</def>
+                    <thingDef>MedicineIndustrial</thingDef>
+                    <count>20</count>
+                </li>
+                <li Class="ScenPart_StartingThing_Defined">          
+                    <!--启明晶核-->
+                    <def>StartingThing_Defined</def>
+                    <thingDef>MEXY_PsycholuxCrystal</thingDef>
+                    <count>3</count>
+                </li>
+                <li Class="ScenPart_StartingThing_Defined">          
+                    <!--睡袋-->
+                    <def>StartingThing_Defined</def>
+                    <thingDef>Bedroll</thingDef>
+                    <stuff>Cloth</stuff>
+                    <count>1</count>
+                </li>
+
+                <li Class="ScenPart_StartingThing_Defined">          
+                    <!--兜帽-->
+                    <def>StartingThing_Defined</def>
+                    <thingDef>Milira_Hood</thingDef>
+                    <stuff>Milira_Feather</stuff>
+                    <quality>Good</quality>
+                    <count>1</count>
+                </li>
+
+                <li Class="ScenPart_StartingThing_Defined">          
+                    <!--小离子浮游单元背包-->
+                    <def>StartingThing_Defined</def>
+                    <thingDef>Milira_FloatUnitPack</thingDef>
+                    <count>1</count>
+                </li>
+                <li Class="ScenPart_StartingThing_Defined">          
+                    <!--小离子浮游单元背包-->
+                    <def>StartingThing_Defined</def>
+                    <thingDef>MEXY_Psyonic_Tuner_Prototype</thingDef>
+                    <count>1</count>
+                </li>
+                <li Class="ScenPart_StartingThing_Defined">          
+                    <!--小离子浮游单元背包-->
+                    <def>StartingThing_Defined</def>
+                    <thingDef>MEXY_Luxplume_Array_Prototype</thingDef>
+                    <count>1</count>
+                </li>
+
+
+                <!-- Scatter some things near player start -->
+                <li Class="ScenPart_ScatterThingsNearPlayerStart">
+                    <def>ScatterThingsNearPlayerStart</def>
+                    <thingDef>Steel</thingDef>
+                    <count>320</count>
+                </li>
+                <li Class="ScenPart_ScatterThingsNearPlayerStart">
+                    <def>ScatterThingsNearPlayerStart</def>
+                    <thingDef>WoodLog</thingDef>
+                    <count>500</count>
+                </li>
+                <li Class="ScenPart_ScatterThingsNearPlayerStart">
+                    <def>ScatterThingsNearPlayerStart</def>
+                    <thingDef>Plasteel</thingDef>
+                    <count>240</count>
+                </li>
+
+                <!-- Scatter some things anywhere -->
+                <li Class="ScenPart_ScatterThingsAnywhere">
+                    <def>ScatterThingsAnywhere</def>
+                    <thingDef>ShipChunk</thingDef>
+                    <allowRoofed>false</allowRoofed>
+                    <count>8</count>
+                </li>
+                <li Class="ScenPart_ScatterThingsAnywhere">
+                    <def>ScatterThingsAnywhere</def>
+                    <thingDef>Steel</thingDef>
+                    <count>220</count>
+                </li>
+        
+                <!-- 禁止开局机械芯片 -->
+                <li Class="ScenPart_DisableMapGen">
+                    <def>DisableExostriderRemains</def>
+                </li>
+
+            </parts>
+        </scenario>
+
+
+
+    </ScenarioDef>
+
+</Defs>

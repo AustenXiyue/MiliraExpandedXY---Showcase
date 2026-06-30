@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+    <defName>MEXY_DroneTacticEditor_CraftingAssist</defName>
+    <label>Crafting Assist</label>
+    <description>Assists the owner's active crafting bill only while the owner is working at the bill table.</description>
+    <tacticId>CraftingAssist</tacticId>
+    <computingUnitCost>1</computingUnitCost>
+    <fields>
+      <li>
+        <key>module.craftingBeam.warmupTicks</key>
+        <label>Warmup Ticks</label>
+        <fieldType>Int</fieldType>
+        <defaultValue>15</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>999</maxValue>
+        <scope>ExecuteModule</scope>
+      </li>
+      <li>
+        <key>module.craftingBeam.workPerTick</key>
+        <label>Work Per Tick</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>10</defaultValue>
+        <minValue>0</minValue>
+        <maxValue>999</maxValue>
+        <scope>ExecuteModule</scope>
+      </li>
+      <li>
+        <key>module.craftingBeam.workIntervalTicks</key>
+        <label>Work Interval Ticks</label>
+        <fieldType>Int</fieldType>
+        <defaultValue>10</defaultValue>
+        <minValue>1</minValue>
+        <maxValue>999</maxValue>
+        <scope>ExecuteModule</scope>
+      </li>
+      <li>
+        <key>module.craftingBeam.beamWidth</key>
+        <label>Beam Width</label>
+        <fieldType>Float</fieldType>
+        <defaultValue>0.225</defaultValue>
+        <minValue>0.01</minValue>
+        <maxValue>3</maxValue>
+        <scope>ExecuteModule</scope>
+      </li>
+    </fields>
+  </MiliraExpandedXY.Drone.Decision.Xml.DroneTacticEditorDef>
+</Defs>

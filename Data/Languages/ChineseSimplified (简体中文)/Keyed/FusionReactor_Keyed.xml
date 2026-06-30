@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <MEXY_FusionReactor_CurrentPower>当前功率：{0} W</MEXY_FusionReactor_CurrentPower>
+  <MEXY_FusionReactor_CurrentEfficiency>转化效率：{0} Wd/单位</MEXY_FusionReactor_CurrentEfficiency>
+  <MEXY_FusionReactor_EstimatedDepletion>预计燃料耗尽时间：{0}</MEXY_FusionReactor_EstimatedDepletion>
+  <MEXY_FusionReactor_StateIgnited>状态：已点火</MEXY_FusionReactor_StateIgnited>
+  <MEXY_FusionReactor_StateOffline>状态：离线</MEXY_FusionReactor_StateOffline>
+  <MEXY_FusionReactor_SwitchedOff>状态：已关闭</MEXY_FusionReactor_SwitchedOff>
+  <MEXY_FusionReactor_ShuttingDown>状态：正在关机</MEXY_FusionReactor_ShuttingDown>
+  <MEXY_FusionReactor_StarvedCountdown>缺料保底停机倒计时：{0}</MEXY_FusionReactor_StarvedCountdown>
+
+  <MEXY_FusionReactor_StatusGizmoLabel>聚变反应堆状态</MEXY_FusionReactor_StatusGizmoLabel>
+  <MEXY_FusionReactor_StatusDesc>当前功率：{0} W\n目标功率：{1} W\n转化效率：{2} Wd/单位\n预计燃料耗尽时间：{3}\n点火燃料储量：{4}/{5}</MEXY_FusionReactor_StatusDesc>
+  <MEXY_FusionReactor_IgnitionFuelStored>点火燃料储量：{0}/{1}</MEXY_FusionReactor_IgnitionFuelStored>
+  <MEXY_FusionReactor_IgnitionFuelCompact>高能 {0}/{1}</MEXY_FusionReactor_IgnitionFuelCompact>
+  <MEXY_FusionReactor_StandardFuelCompact>标准 {0}/{1}</MEXY_FusionReactor_StandardFuelCompact>
+  <MEXY_FusionReactor_AutoLoadAllowed>允许</MEXY_FusionReactor_AutoLoadAllowed>
+  <MEXY_FusionReactor_AutoLoadForbidden>禁止</MEXY_FusionReactor_AutoLoadForbidden>
+  <MEXY_FusionReactor_AutoLoadIgnitionFuelTooltip>高能物质单元自动装填：{0}。\n点击切换。</MEXY_FusionReactor_AutoLoadIgnitionFuelTooltip>
+  <MEXY_FusionReactor_AutoLoadStandardFuelTooltip>标准物质单元自动装填：{0}。\n点击切换。</MEXY_FusionReactor_AutoLoadStandardFuelTooltip>
+  <MEXY_FusionReactor_IgnitionFuelLoadRequestedInspect>已请求装载点火燃料</MEXY_FusionReactor_IgnitionFuelLoadRequestedInspect>
+  <MEXY_FusionReactor_ToggleLightAnchorCenterLabel>显示光源中心</MEXY_FusionReactor_ToggleLightAnchorCenterLabel>
+  <MEXY_FusionReactor_ToggleLightAnchorCenterDesc>在聚变反应堆光源中心格上切换一个彩色标记。</MEXY_FusionReactor_ToggleLightAnchorCenterDesc>
+
+  <MEXY_FusionReactor_IgniteLabel>点火反应堆</MEXY_FusionReactor_IgniteLabel>
+  <MEXY_FusionReactor_IgniteButtonLabel>点火</MEXY_FusionReactor_IgniteButtonLabel>
+  <MEXY_FusionReactor_IgniteDesc>从反应堆点火仓消耗 {0} 个高能物质单元进行点火。\n当前点火燃料：{1}/{2}。\n点火后反应堆将以 2000 W 起步并逐步逼近目标功率。</MEXY_FusionReactor_IgniteDesc>
+  <MEXY_FusionReactor_NoIgnitionFuel>反应堆点火仓内的高能物质单元不足。</MEXY_FusionReactor_NoIgnitionFuel>
+  <MEXY_FusionReactor_IgnitedMessage>聚变反应堆点火成功。</MEXY_FusionReactor_IgnitedMessage>
+  <MEXY_FusionReactor_ExtinguishedMessage>聚变反应堆因长期缺料而熄火。</MEXY_FusionReactor_ExtinguishedMessage>
+  <MEXY_FusionReactor_ShutdownLabel>关机</MEXY_FusionReactor_ShutdownLabel>
+  <MEXY_FusionReactor_ShutdownDesc>关闭聚变反应堆并停止发电。</MEXY_FusionReactor_ShutdownDesc>
+  <MEXY_FusionReactor_ShutdownMessage>聚变反应堆已关机。</MEXY_FusionReactor_ShutdownMessage>
+
+  <MEXY_FusionReactor_DecreasePowerLabel>- 功率</MEXY_FusionReactor_DecreasePowerLabel>
+  <MEXY_FusionReactor_DecreasePowerDesc>目标功率降低 {0} W（按住 Shift 为 {1} W）。</MEXY_FusionReactor_DecreasePowerDesc>
+  <MEXY_FusionReactor_IncreasePowerLabel>+ 功率</MEXY_FusionReactor_IncreasePowerLabel>
+  <MEXY_FusionReactor_IncreasePowerDesc>目标功率提高 {0} W（按住 Shift 为 {1} W）。</MEXY_FusionReactor_IncreasePowerDesc>
+  <MEXY_FusionReactor_PowerMenuLabel>功率</MEXY_FusionReactor_PowerMenuLabel>
+  <MEXY_FusionReactor_PowerMenuDesc>打开目标功率控制菜单。\n当前目标：{0} W。</MEXY_FusionReactor_PowerMenuDesc>
+  <MEXY_FusionReactor_PowerMenuCurrent>目标功率：{0} W</MEXY_FusionReactor_PowerMenuCurrent>
+  <MEXY_FusionReactor_PowerSliderSnapHint>拖动滑条时按住 Shift 会自动吸附到每 100 W。</MEXY_FusionReactor_PowerSliderSnapHint>
+  <MEXY_FusionReactor_AdjustPower>{0} W</MEXY_FusionReactor_AdjustPower>
+  <MEXY_FusionReactor_SetTargetPower>设为目标：{0} W</MEXY_FusionReactor_SetTargetPower>
+  <MEXY_FusionReactor_TargetPowerCompact>目标：{0} W</MEXY_FusionReactor_TargetPowerCompact>
+  <MEXY_FusionReactor_PowerCompact>功率：{0}/{1} W</MEXY_FusionReactor_PowerCompact>
+  <MEXY_FusionReactor_EfficiencyBar>效率：{0} / 9000 Wd/单位</MEXY_FusionReactor_EfficiencyBar>
+
+  <MEXY_FusionReactor_NoFuel>无标准物质单元</MEXY_FusionReactor_NoFuel>
+  <MEXY_FusionReactor_Infinite>无限</MEXY_FusionReactor_Infinite>
+  <MEXY_FusionReactor_LoadIgnitionFuelLabel>装载点火燃料</MEXY_FusionReactor_LoadIgnitionFuelLabel>
+  <MEXY_FusionReactor_LoadIgnitionFuelButtonLabel>装载</MEXY_FusionReactor_LoadIgnitionFuelButtonLabel>
+  <MEXY_FusionReactor_LoadIgnitionFuelDesc>请求搬运工将高能物质单元装入反应堆点火仓。\n当前点火燃料：{0}/{1}。</MEXY_FusionReactor_LoadIgnitionFuelDesc>
+  <MEXY_FusionReactor_LoadIgnitionFuelRequested>已请求装载点火燃料。</MEXY_FusionReactor_LoadIgnitionFuelRequested>
+  <MEXY_FusionReactor_LoadIgnitionFuelSuccess>已装入 {0} 个高能物质单元。点火仓：{1}/{2}。</MEXY_FusionReactor_LoadIgnitionFuelSuccess>
+  <MEXY_FusionReactor_LoadIgnitionFuelFailed>未能装入点火燃料。</MEXY_FusionReactor_LoadIgnitionFuelFailed>
+  <MEXY_FusionReactor_CancelLoadIgnitionFuelLabel>取消装载燃料</MEXY_FusionReactor_CancelLoadIgnitionFuelLabel>
+  <MEXY_FusionReactor_CancelLoadIgnitionFuelButtonLabel>取消</MEXY_FusionReactor_CancelLoadIgnitionFuelButtonLabel>
+  <MEXY_FusionReactor_CancelLoadIgnitionFuelDesc>取消当前点火燃料装载请求。\n当前点火燃料：{0}/{1}。</MEXY_FusionReactor_CancelLoadIgnitionFuelDesc>
+  <MEXY_FusionReactor_CancelLoadIgnitionFuelMessage>已取消点火燃料装载请求。</MEXY_FusionReactor_CancelLoadIgnitionFuelMessage>
+  <MEXY_FusionReactor_UnloadIgnitionFuelLabel>卸出点火燃料</MEXY_FusionReactor_UnloadIgnitionFuelLabel>
+  <MEXY_FusionReactor_UnloadIgnitionFuelButtonLabel>卸下</MEXY_FusionReactor_UnloadIgnitionFuelButtonLabel>
+  <MEXY_FusionReactor_UnloadButtonLabel>卸下</MEXY_FusionReactor_UnloadButtonLabel>
+  <MEXY_FusionReactor_UnloadButtonDesc>选择要从反应堆中卸下的物质单元。</MEXY_FusionReactor_UnloadButtonDesc>
+  <MEXY_FusionReactor_UnloadStandardFuelOption>卸下标准物质单元（{0}）</MEXY_FusionReactor_UnloadStandardFuelOption>
+  <MEXY_FusionReactor_UnloadIgnitionFuelOption>卸下高能物质单元（{0}）</MEXY_FusionReactor_UnloadIgnitionFuelOption>
+  <MEXY_FusionReactor_UnloadStandardFuelSuccess>已卸出 {0} 个标准物质单元。</MEXY_FusionReactor_UnloadStandardFuelSuccess>
+  <MEXY_FusionReactor_UnloadStandardFuelNoFuel>没有可卸出的标准物质单元。</MEXY_FusionReactor_UnloadStandardFuelNoFuel>
+  <MEXY_FusionReactor_UnloadStandardFuelFailed>附近没有可用于卸出标准物质单元的格子。</MEXY_FusionReactor_UnloadStandardFuelFailed>
+  <MEXY_FusionReactor_UnloadIgnitionFuelDesc>将点火仓内的 {0} 个高能物质单元卸到反应堆附近。</MEXY_FusionReactor_UnloadIgnitionFuelDesc>
+  <MEXY_FusionReactor_UnloadIgnitionFuelSuccess>已卸出 {0} 个高能物质单元。</MEXY_FusionReactor_UnloadIgnitionFuelSuccess>
+  <MEXY_FusionReactor_UnloadIgnitionFuelFailed>附近没有可用于卸出点火燃料的格子。</MEXY_FusionReactor_UnloadIgnitionFuelFailed>
+  <MEXY_FusionReactor_IgnitionFuelStorageFull>反应堆点火仓已满。</MEXY_FusionReactor_IgnitionFuelStorageFull>
+  <MEXY_FusionReactor_NoIgnitionFuelOnMap>当前地图上没有可用的高能物质单元。</MEXY_FusionReactor_NoIgnitionFuelOnMap>
+</LanguageData>

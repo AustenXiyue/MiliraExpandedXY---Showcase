@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="BuildingBase">
+        <defName>MEXY_EssenceCultivationPod</defName>
+        <label>essence cultivation pod</label>
+        <description>A life essence cultivation chamber. It can suspend a living pawn for a three-day healing cycle equivalent to a healer mech serum, or cultivate a corpse for resurrection.</description>
+        <thingClass>MiliraExpandedXY.Buildings.EssenceCultivationPod_Building</thingClass>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Building/LE/EssenceCultivationPod_Base</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(4.5,4.5)</drawSize>
+        </graphicData>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.Buildings.EssenceCultivationPodGraphicExtension">
+                <tankGraphicData>
+                    <texPath>MiliraExpandedXY/Building/LE/EssenceCultivationPod_Tank</texPath>
+                    <graphicClass>Graphic_Multi</graphicClass>
+                    <drawSize>(4.5,4.5)</drawSize>
+                    <shaderType>Transparent</shaderType>
+                </tankGraphicData>
+                <heldPawnNorthDrawOffset>(0,0,0.2)</heldPawnNorthDrawOffset>
+                <heldPawnEastDrawOffset>(-0.15,0,0.5)</heldPawnEastDrawOffset>
+                <heldPawnSouthDrawOffset>(0,0,0.5)</heldPawnSouthDrawOffset>
+                <heldPawnWestDrawOffset>(0.15,0,0.5)</heldPawnWestDrawOffset>
+                <pawnAltitudeOffset>-0.035</pawnAltitudeOffset>
+                <tankAltitudeOffset>0.035</tankAltitudeOffset>
+                <tankNorthSouthPixelYOffset>75</tankNorthSouthPixelYOffset>
+                <tankEastWestPixelYOffset>54</tankEastWestPixelYOffset>
+            </li>
+        </modExtensions>
+        <uiIconScale>0.85</uiIconScale>
+        <tickerType>Normal</tickerType>
+        <altitudeLayer>Building</altitudeLayer>
+        <passability>PassThroughOnly</passability>
+        <rotatable>true</rotatable>
+        <fillPercent>0.5</fillPercent>
+        <pathCost>35</pathCost>
+        <statBases>
+            <WorkToBuild>30000</WorkToBuild>
+            <MaxHitPoints>1800</MaxHitPoints>
+            <Cleanliness>2</Cleanliness>
+            <Flammability>0</Flammability>
+            <Beauty>2</Beauty>
+            <DeteriorationRate>0.0</DeteriorationRate>
+        </statBases>
+        <size>(3,2)</size>
+        <costList>
+            <Milira_SplendidSteel>160</Milira_SplendidSteel>
+            <Milira_FeatherThread>120</Milira_FeatherThread>
+            <Milira_SolarCrystal>8</Milira_SolarCrystal>
+            <MEXY_LifeEssenceUnit>80</MEXY_LifeEssenceUnit>
+        </costList>
+        <building>
+            <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+            <claimable>true</claimable>
+        </building>
+        <hasInteractionCell>true</hasInteractionCell>
+        <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <designationCategory>Misc</designationCategory>
+        <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+        <researchPrerequisites>
+            <li>MEXY_WeaverOfLife</li>
+        </researchPrerequisites>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>900</basePowerConsumption>
+                <transmitsPower>true</transmitsPower>
+            </li>
+            <li Class="CompProperties_Flickable" />
+            <li Class="CompProperties_Refuelable">
+                <compClass>MiliraExpandedXY.Buildings.CompRefuelable_NoTime</compClass>
+                <fuelCapacity>400</fuelCapacity>
+                <fuelConsumptionRate>0</fuelConsumptionRate>
+                <fuelFilter>
+                    <thingDefs>
+                        <li>MEXY_LifeEssenceUnit</li>
+                    </thingDefs>
+                </fuelFilter>
+                <initialFuelPercent>0</initialFuelPercent>
+                <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+                <autoRefuelPercent>0.25</autoRefuelPercent>
+                <fuelLabel>life essence unit</fuelLabel>
+                <consumeFuelOnlyWhenUsed>false</consumeFuelOnlyWhenUsed>
+                <drawOutOfFuelOverlay>false</drawOutOfFuelOverlay>
+            </li>
+        </comps>
+    </ThingDef>
+
+</Defs>

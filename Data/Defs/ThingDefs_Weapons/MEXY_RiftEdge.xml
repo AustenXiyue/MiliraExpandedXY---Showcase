@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ToolCapacityDef>
+        <defName>MEXY_RiftEdge_ShapingBlade</defName>
+        <label>shaping blade</label>
+    </ToolCapacityDef>
+
+    <ManeuverDef>
+        <defName>MEXY_RiftEdge_ShapingBlade</defName>
+        <requiredCapacity>MEXY_RiftEdge_ShapingBlade</requiredCapacity>
+        <verb>
+            <verbClass>MiliraExpandedXY.Weapons.RiftEdge_MeleeAttackDamage</verbClass>
+            <meleeDamageDef>MEXY_RiftEdge_FocusedSeverance</meleeDamageDef>
+        </verb>
+        <logEntryDef>MeleeAttack</logEntryDef>
+        <combatLogRulesHit>Maneuver_Slash_MeleeHit</combatLogRulesHit>
+        <combatLogRulesDeflect>Maneuver_Slash_MeleeDeflect</combatLogRulesDeflect>
+        <combatLogRulesMiss>Maneuver_Slash_MeleeMiss</combatLogRulesMiss>
+        <combatLogRulesDodge>Maneuver_Slash_MeleeDodge</combatLogRulesDodge>
+    </ManeuverDef>
+
+    <ThingDef ParentName="Milira_PoweredMeleeBase">
+        <defName>MEXY_RiftEdge</defName>
+        <label>rift edge</label>
+        <description>A phase-forged melee weapon that routes the impact of its shaping blade into internal organs. Charged strikes cascade through every internal part under the hit location.</description>
+        <techLevel>Ultra</techLevel>
+        <tickerType>Normal</tickerType>
+        <graphicData>
+            <texPath>MiliraExpandedXY/Weapon/RiftEdge</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.5</drawSize>
+        </graphicData>
+        <uiIconPath>MiliraExpandedXY/Weapon/RiftEdge</uiIconPath>
+        <uiIconScale>1.5</uiIconScale>
+        <equippedAngleOffset>-35</equippedAngleOffset>
+        <generateAllowChance>0</generateAllowChance>
+        <statBases>
+            <MaxHitPoints>180</MaxHitPoints>
+            <DeteriorationRate>0</DeteriorationRate>
+            <Beauty>20</Beauty>
+            <MarketValue>2400</MarketValue>
+            <WorkToMake>45000</WorkToMake>
+            <Mass>3.5</Mass>
+            <Flammability>0</Flammability>
+            <Ancot_WeaponMaxCharge>20</Ancot_WeaponMaxCharge>
+            <Ancot_WeaponChargeTick>300</Ancot_WeaponChargeTick>
+            <Ancot_EnergyWeaponCorrectionFactor>0.5</Ancot_EnergyWeaponCorrectionFactor>
+        </statBases>
+        <costList>
+            <Milira_SunPlateSteel>50</Milira_SunPlateSteel>
+            <MEXY_GravilatticeAlloy>30</MEXY_GravilatticeAlloy>
+            <MEXY_PsycholuxCrystal>2</MEXY_PsycholuxCrystal>
+            <ComponentSpacer>4</ComponentSpacer>
+        </costList>
+        <recipeMaker>
+            <recipeUsers Inherit="false">
+                <li>MEXY_ParticleConstructor</li>
+            </recipeUsers>
+            <researchPrerequisite>MEXY_ShapedEnergyField</researchPrerequisite>
+            <useIngredientsForColor>false</useIngredientsForColor>
+            <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+            <workSkill>Crafting</workSkill>
+            <effectWorking>Milira_SunBlastFurnaceBurning</effectWorking>
+            <soundWorking>MiliraRecipe_SunBlastFurnace</soundWorking>
+            <skillRequirements>
+                <Crafting>15</Crafting>
+                <Intellectual>15</Intellectual>
+            </skillRequirements>
+            <displayPriority>1006</displayPriority>
+        </recipeMaker>
+        <equippedStatOffsets>
+            <MeleeHitChance>5</MeleeHitChance>
+            <MeleeDodgeChance>5</MeleeDodgeChance>
+        </equippedStatOffsets>
+        <weaponTags inherit="false"></weaponTags>
+        <tools>
+            <li>
+                <label>shaping blade</label>
+                <capacities>
+                    <li>MEXY_RiftEdge_ShapingBlade</li>
+                </capacities>
+                <power>10</power>
+                <cooldownTime>0.5</cooldownTime>
+                <armorPenetration>0</armorPenetration>
+            </li>
+        </tools>
+        <comps>
+            <li Class="AncotLibrary.CompProperties_WeaponCharge">
+                <chargePerUse>1</chargePerUse>
+                <resetAfterEmpty>false</resetAfterEmpty>
+                <barColor>(0.71,0.88,0.90,0.8)</barColor>
+            </li>
+        </comps>
+        <modExtensions>
+            <li Class="MiliraExpandedXY.Weapons.RangeWeaponModesExtension">
+                <modes>
+                    <li>
+                        <Tag>MEXY_RiftEdge_Pierce_Tag</Tag>
+                        <Label>MEXY_RiftEdge_Pierce_Label</Label>
+                        <Description>Rift edge pierce mode.</Description>
+                    </li>
+                    <li>
+                        <Tag>MEXY_RiftEdge_Blade_Tag</Tag>
+                        <Label>MEXY_RiftEdge_Blade_Label</Label>
+                        <Description>Rift edge blade mode.</Description>
+                    </li>
+                    <li>
+                        <Tag>MEXY_RiftEdge_Decay_Tag</Tag>
+                        <Label>MEXY_RiftEdge_Decay_Label</Label>
+                        <Description>Rift edge decay mode.</Description>
+                    </li>
+                </modes>
+            </li>
+        </modExtensions>
+    </ThingDef>
+</Defs>
